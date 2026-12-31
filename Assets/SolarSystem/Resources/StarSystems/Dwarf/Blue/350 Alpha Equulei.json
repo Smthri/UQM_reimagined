@@ -1,0 +1,991 @@
+{
+  "id": 350,
+  "name": "Alpha Equulei",
+  "x": 5910,
+  "y": 6624,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Auric",
+      "typeId": 28,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 579,
+      "x": -113,
+      "y": -568,
+      "temperature": 118,
+      "ringClass": 3,
+      "seed": 4257808271,
+      "moons": [],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 478,
+        "radius": 37,
+        "mass": 7,
+        "distance": 113,
+        "temperature": 622,
+        "tilt": 2,
+        "rotation": 283,
+        "weather": 5,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 140,
+            "y": 15,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 32,
+            "y": 11,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 177,
+            "y": 49,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 181,
+            "y": 20,
+            "type": 78,
+            "name": "Gold",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 190,
+            "y": 25,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 104,
+            "y": 66,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 31,
+            "y": 34,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 217,
+            "y": 45,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 146,
+            "y": 40,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 62,
+            "y": 12,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 90,
+            "y": 54,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 83,
+            "y": 60,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 128,
+            "y": 42,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 65,
+            "y": 50,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 102,
+            "y": 18,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 36,
+            "y": 29,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 123.28
+    },
+    {
+      "name": "Planet II",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2322,
+      "x": 674,
+      "y": -2222,
+      "temperature": -78,
+      "ringClass": 1,
+      "seed": 4149346978,
+      "moons": [],
+      "surface": {
+        "gravity": 94,
+        "atmosphere": 0,
+        "radius": 91,
+        "mass": 78,
+        "distance": 454,
+        "temperature": -78,
+        "tilt": 14,
+        "rotation": 194,
+        "weather": 0,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 34,
+            "y": 35,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 16,
+            "category": 1
+          },
+          {
+            "x": 112,
+            "y": 15,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 163,
+            "y": 63,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 108,
+            "y": 18,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 184,
+            "y": 46,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 14,
+            "y": 64,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 104,
+            "y": 46,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 222,
+            "y": 9,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 95,
+            "y": 15,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 120,
+            "y": 57,
+            "type": 30,
+            "name": "Gallium",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 364.22
+    },
+    {
+      "name": "Planet III",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 4573,
+      "x": 447,
+      "y": -4551,
+      "temperature": -134,
+      "ringClass": 1,
+      "seed": 3996713407,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Auric",
+          "typeId": 28,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 35,
+          "x": -25,
+          "y": 24,
+          "temperature": -134,
+          "ringClass": 1,
+          "seed": 1638375,
+          "surface": {
+            "gravity": 45,
+            "atmosphere": 26,
+            "radius": 29,
+            "mass": 4,
+            "distance": 893,
+            "temperature": -134,
+            "tilt": -26,
+            "rotation": 152,
+            "weather": 1,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 79,
+                "y": 9,
+                "type": 78,
+                "name": "Gold",
+                "amount": 13,
+                "category": 5
+              },
+              {
+                "x": 37,
+                "y": 22,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 210,
+                "y": 9,
+                "type": 78,
+                "name": "Gold",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 37,
+                "y": 59,
+                "type": 78,
+                "name": "Gold",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 26,
+                "y": 17,
+                "type": 78,
+                "name": "Gold",
+                "amount": 12,
+                "category": 5
+              },
+              {
+                "x": 13,
+                "y": 11,
+                "type": 78,
+                "name": "Gold",
+                "amount": 17,
+                "category": 5
+              },
+              {
+                "x": 172,
+                "y": 25,
+                "type": 78,
+                "name": "Gold",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 89,
+                "y": 17,
+                "type": 78,
+                "name": "Gold",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 183,
+                "y": 61,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 204,
+                "y": 8,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 147,
+                "y": 60,
+                "type": 78,
+                "name": "Gold",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 138,
+                "y": 18,
+                "type": 78,
+                "name": "Gold",
+                "amount": 20,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Treasure",
+          "typeId": 4,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": 5,
+          "y": 54,
+          "temperature": -134,
+          "ringClass": 1,
+          "seed": 3538949,
+          "surface": {
+            "gravity": 70,
+            "atmosphere": 0,
+            "radius": 34,
+            "mass": 8,
+            "distance": 893,
+            "temperature": -134,
+            "tilt": -4,
+            "rotation": 224,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 154,
+                "y": 11,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 20,
+                "category": 5
+              },
+              {
+                "x": 87,
+                "y": 43,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 121,
+                "y": 42,
+                "type": 46,
+                "name": "Silver",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 164,
+                "y": 34,
+                "type": 46,
+                "name": "Silver",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 109,
+                "y": 12,
+                "type": 46,
+                "name": "Silver",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 121,
+                "y": 48,
+                "type": 46,
+                "name": "Silver",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 101,
+                "y": 57,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 182,
+                "y": 25,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 64,
+                "y": 25,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 165,
+                "y": 57,
+                "type": 78,
+                "name": "Gold",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 83,
+                "y": 10,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 53,
+                "y": 14,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 158,
+                "y": 14,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 66,
+                "y": 52,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 13,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIIc",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 75,
+          "x": -72,
+          "y": -22,
+          "temperature": -134,
+          "ringClass": 1,
+          "seed": 4293590968,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 160,
+            "radius": 25,
+            "mass": 1,
+            "distance": 893,
+            "temperature": -134,
+            "tilt": 8,
+            "rotation": 260,
+            "weather": 2,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 169,
+                "y": 44,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 58,
+                "y": 35,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 190,
+                "y": 8,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 222,
+                "y": 35,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 83,
+                "y": 35,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 83,
+                "y": 48,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 231,
+                "y": 35,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 15,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet IIId",
+          "type": "Halide",
+          "typeId": 12,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 95,
+          "x": -10,
+          "y": -95,
+          "temperature": -134,
+          "ringClass": 1,
+          "seed": 4288806902,
+          "surface": {
+            "gravity": 16,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 1,
+            "distance": 893,
+            "temperature": -134,
+            "tilt": 21,
+            "rotation": 286,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 233,
+                "y": 57,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 14,
+                "category": 1
+              },
+              {
+                "x": 121,
+                "y": 13,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 14,
+                "category": 1
+              },
+              {
+                "x": 24,
+                "y": 58,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 10,
+                "category": 1
+              },
+              {
+                "x": 164,
+                "y": 28,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 12,
+                "category": 1
+              },
+              {
+                "x": 40,
+                "y": 49,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 12,
+                "category": 1
+              },
+              {
+                "x": 233,
+                "y": 12,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 10,
+                "category": 1
+              },
+              {
+                "x": 65,
+                "y": 8,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 8,
+                "category": 1
+              },
+              {
+                "x": 62,
+                "y": 21,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 8,
+                "category": 1
+              },
+              {
+                "x": 171,
+                "y": 23,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 6,
+                "category": 1
+              },
+              {
+                "x": 29,
+                "y": 41,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 156,
+                "y": 19,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 6,
+                "category": 1
+              },
+              {
+                "x": 141,
+                "y": 10,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 7,
+                "category": 1
+              },
+              {
+                "x": 213,
+                "y": 58,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 12,
+                "category": 1
+              },
+              {
+                "x": 29,
+                "y": 30,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 11,
+                "category": 1
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 78,
+        "atmosphere": 65535,
+        "radius": 372,
+        "mass": 1081,
+        "distance": 893,
+        "temperature": -134,
+        "tilt": -9,
+        "rotation": 97,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 617.94
+    },
+    {
+      "name": "Planet IV",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5457,
+      "x": -3859,
+      "y": -3859,
+      "temperature": -146,
+      "ringClass": 1,
+      "seed": 4042125549,
+      "moons": [],
+      "surface": {
+        "gravity": 8,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 1,
+        "distance": 1066,
+        "temperature": -146,
+        "tilt": -10,
+        "rotation": 212,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 216,
+            "y": 32,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 221,
+            "y": 26,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 210,
+            "y": 14,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 30,
+            "y": 22,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 198,
+            "y": 43,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 128,
+            "y": 9,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 709.27
+    },
+    {
+      "name": "Planet V",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7626,
+      "x": -7046,
+      "y": -2918,
+      "temperature": -166,
+      "ringClass": 0,
+      "seed": 4103791738,
+      "moons": [],
+      "surface": {
+        "gravity": 8,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 1,
+        "distance": 1489,
+        "temperature": -166,
+        "tilt": 22,
+        "rotation": 46639,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 78,
+            "y": 37,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 120,
+            "y": 46,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 137,
+            "y": 45,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 21,
+            "y": 19,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 102,
+            "y": 16,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 166,
+            "y": 47,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 221,
+            "y": 28,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 53,
+            "y": 24,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 920.83
+    }
+  ]
+}

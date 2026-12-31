@@ -1,0 +1,546 @@
+{
+  "id": 276,
+  "name": "Delta Cassiopeiae",
+  "x": 3875,
+  "y": 5145,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Copper",
+      "typeId": 14,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1684,
+      "x": 0,
+      "y": 1684,
+      "temperature": -136,
+      "ringClass": 1,
+      "seed": 110362624,
+      "moons": [],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 26,
+        "radius": 37,
+        "mass": 7,
+        "distance": 329,
+        "temperature": -136,
+        "tilt": 11,
+        "rotation": 248,
+        "weather": 1,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 231,
+            "y": 19,
+            "type": 28,
+            "name": "Copper",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 55,
+            "y": 45,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 13,
+            "type": 28,
+            "name": "Copper",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 118,
+            "y": 53,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 28,
+            "type": 28,
+            "name": "Copper",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 167,
+            "y": 28,
+            "type": 28,
+            "name": "Copper",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 44,
+            "y": 10,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 30,
+            "y": 22,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 158,
+            "y": 34,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 28,
+            "y": 66,
+            "type": 28,
+            "name": "Copper",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 99,
+            "y": 47,
+            "type": 28,
+            "name": "Copper",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 190,
+            "y": 56,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 52,
+            "y": 52,
+            "type": 28,
+            "name": "Copper",
+            "amount": 11,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 283.49
+    },
+    {
+      "name": "Planet II",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2401,
+      "x": 1855,
+      "y": 1523,
+      "temperature": -158,
+      "ringClass": 0,
+      "seed": 99813183,
+      "moons": [],
+      "surface": {
+        "gravity": 55,
+        "atmosphere": 22,
+        "radius": 94,
+        "mass": 49,
+        "distance": 469,
+        "temperature": -158,
+        "tilt": 17,
+        "rotation": 257,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 100,
+            "y": 16,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 76,
+            "y": 63,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 16,
+            "category": 1
+          },
+          {
+            "x": 34,
+            "y": 26,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 16,
+            "category": 1
+          },
+          {
+            "x": 151,
+            "y": 51,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 114,
+            "y": 47,
+            "type": 73,
+            "name": "Tungsten",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 373.85
+    },
+    {
+      "name": "Planet III",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5386,
+      "x": -4750,
+      "y": 2538,
+      "temperature": -197,
+      "ringClass": 0,
+      "seed": 166391154,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Noble",
+          "typeId": 17,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 75,
+          "x": -36,
+          "y": -67,
+          "temperature": -197,
+          "ringClass": 0,
+          "seed": 4290641884,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 1,
+            "distance": 1052,
+            "temperature": -197,
+            "tilt": 13,
+            "rotation": 171,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 127,
+                "y": 48,
+                "type": 9,
+                "name": "Neon",
+                "amount": 10,
+                "category": 3
+              },
+              {
+                "x": 70,
+                "y": 9,
+                "type": 9,
+                "name": "Neon",
+                "amount": 5,
+                "category": 3
+              },
+              {
+                "x": 186,
+                "y": 33,
+                "type": 85,
+                "name": "Radon",
+                "amount": 10,
+                "category": 3
+              },
+              {
+                "x": 136,
+                "y": 64,
+                "type": 85,
+                "name": "Radon",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 56,
+                "y": 9,
+                "type": 17,
+                "name": "Argon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 161,
+                "y": 62,
+                "type": 17,
+                "name": "Argon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 100,
+                "y": 66,
+                "type": 17,
+                "name": "Argon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 232,
+                "y": 27,
+                "type": 17,
+                "name": "Argon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 77,
+                "y": 18,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 10,
+                "category": 3
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 313,
+        "atmosphere": 65535,
+        "radius": 1495,
+        "mass": 70169,
+        "distance": 1052,
+        "temperature": -197,
+        "tilt": 18,
+        "rotation": 96,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 702.06
+    },
+    {
+      "name": "Planet IV",
+      "type": "Copper",
+      "typeId": 14,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5874,
+      "x": -4154,
+      "y": -4154,
+      "temperature": -200,
+      "ringClass": 0,
+      "seed": 4022792134,
+      "moons": [],
+      "surface": {
+        "gravity": 40,
+        "atmosphere": 22,
+        "radius": 27,
+        "mass": 3,
+        "distance": 1147,
+        "temperature": -200,
+        "tilt": -5,
+        "rotation": 289,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 64,
+            "y": 37,
+            "type": 28,
+            "name": "Copper",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 131,
+            "y": 20,
+            "type": 28,
+            "name": "Copper",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 127,
+            "y": 26,
+            "type": 28,
+            "name": "Copper",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 31,
+            "y": 24,
+            "type": 28,
+            "name": "Copper",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 84,
+            "y": 64,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 210,
+            "y": 38,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 102,
+            "y": 52,
+            "type": 28,
+            "name": "Copper",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 17,
+            "y": 18,
+            "type": 28,
+            "name": "Copper",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 126,
+            "y": 11,
+            "type": 28,
+            "name": "Copper",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 160,
+            "y": 15,
+            "type": 28,
+            "name": "Copper",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 146,
+            "y": 28,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 751.2
+    },
+    {
+      "name": "Planet V",
+      "type": "Magma",
+      "typeId": 48,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7845,
+      "x": 7247,
+      "y": -3002,
+      "temperature": -210,
+      "ringClass": 0,
+      "seed": 4098235471,
+      "moons": [],
+      "surface": {
+        "gravity": 156,
+        "atmosphere": 0,
+        "radius": 109,
+        "mass": 186,
+        "distance": 1532,
+        "temperature": -210,
+        "tilt": -17,
+        "rotation": 196,
+        "weather": 0,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 112,
+            "y": 19,
+            "type": 81,
+            "name": "Lead",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 201,
+            "y": 53,
+            "type": 81,
+            "name": "Lead",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 89,
+            "y": 9,
+            "type": 81,
+            "name": "Lead",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 97,
+            "y": 41,
+            "type": 81,
+            "name": "Lead",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 88,
+            "y": 64,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 941.39
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": 462,
+  "name": "Groombridge",
+  "x": 9960,
+  "y": 9042,
+  "starColor": "White",
+  "starSize": "Giant",
+  "special": "RAINBOW",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Rainbow",
+      "typeId": 32,
+      "size": 1,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 256,
+      "x": 254,
+      "y": 25,
+      "temperature": 3288,
+      "ringClass": 4,
+      "seed": 46341140,
+      "moons": [],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 224,
+        "radius": 107,
+        "mass": 74,
+        "distance": 50,
+        "temperature": 3559,
+        "tilt": -12,
+        "rotation": 211,
+        "weather": 3,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 13,
+            "y": 17,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 22,
+            "category": 6
+          },
+          {
+            "x": 207,
+            "y": 63,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 25,
+            "category": 6
+          },
+          {
+            "x": 225,
+            "y": 53,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 17,
+            "category": 6
+          },
+          {
+            "x": 225,
+            "y": 63,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 25,
+            "category": 6
+          },
+          {
+            "x": 198,
+            "y": 65,
+            "type": 92,
+            "name": "Neptunium",
+            "amount": 18,
+            "category": 6
+          },
+          {
+            "x": 13,
+            "y": 31,
+            "type": 93,
+            "name": "Plutonium",
+            "amount": 20,
+            "category": 6
+          },
+          {
+            "x": 183,
+            "y": 63,
+            "type": 94,
+            "name": "Ozone",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 27,
+            "y": 21,
+            "type": 94,
+            "name": "Ozone",
+            "amount": 23,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 65.23
+    }
+  ]
+}

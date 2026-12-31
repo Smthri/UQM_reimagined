@@ -1,0 +1,274 @@
+{
+  "id": 231,
+  "name": "Alpha Squidi",
+  "x": 2145,
+  "y": 3916,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Treasure",
+      "typeId": 4,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 942,
+      "x": -93,
+      "y": -938,
+      "temperature": -27,
+      "ringClass": 2,
+      "seed": 4233559971,
+      "moons": [],
+      "surface": {
+        "gravity": 71,
+        "atmosphere": 30,
+        "radius": 37,
+        "mass": 10,
+        "distance": 184,
+        "temperature": -5,
+        "tilt": -7,
+        "rotation": 282,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 33,
+            "y": 64,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 15,
+            "y": 54,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 158,
+            "y": 28,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 189,
+            "y": 13,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 124,
+            "y": 18,
+            "type": 46,
+            "name": "Silver",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 209,
+            "y": 53,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 46,
+            "y": 57,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 228,
+            "y": 18,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 167,
+            "y": 65,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 48,
+            "y": 13,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 67,
+            "y": 12,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 198,
+            "y": 47,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 133,
+            "y": 14,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 194,
+            "y": 32,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 119,
+            "y": 44,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 146,
+            "y": 28,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 14,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 174,
+            "y": 22,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 136,
+            "y": 20,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 215,
+            "y": 53,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 211,
+            "y": 10,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 100,
+            "y": 41,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 72,
+            "y": 22,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          }
+        ]
+      },
+      "periodSeconds": 180.2
+    },
+    {
+      "name": "Planet II",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 6983,
+      "x": 5397,
+      "y": 4429,
+      "temperature": -183,
+      "ringClass": 0,
+      "seed": 290264341,
+      "moons": [],
+      "surface": {
+        "gravity": 100,
+        "atmosphere": 0,
+        "radius": 98,
+        "mass": 97,
+        "distance": 1364,
+        "temperature": -183,
+        "tilt": 15,
+        "rotation": 189,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 170,
+            "y": 16,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 106,
+            "y": 31,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 859.69
+    }
+  ]
+}

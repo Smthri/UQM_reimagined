@@ -1,0 +1,75 @@
+{
+  "id": 327,
+  "name": "Lambda Orionis",
+  "x": 2159,
+  "y": 6073,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3311,
+      "x": -3311,
+      "y": 0,
+      "temperature": -175,
+      "ringClass": 0,
+      "seed": 62225,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 2,
+        "distance": 647,
+        "temperature": -175,
+        "tilt": 6,
+        "rotation": 221,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 161,
+            "y": 27,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 46,
+            "y": 12,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 140,
+            "y": 63,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 125,
+            "y": 12,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 480.35
+    }
+  ]
+}

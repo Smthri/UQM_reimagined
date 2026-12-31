@@ -1,0 +1,99 @@
+{
+  "id": 109,
+  "name": "Gamma Raynet",
+  "x": 2791,
+  "y": 1895,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3367,
+      "x": 2799,
+      "y": 1870,
+      "temperature": -241,
+      "ringClass": 0,
+      "seed": 122555119,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 3,
+        "distance": 658,
+        "temperature": -241,
+        "tilt": 7,
+        "rotation": 252,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 230,
+            "y": 19,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 10,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 486.67
+    },
+    {
+      "name": "Planet II",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 4466,
+      "x": -872,
+      "y": 4380,
+      "temperature": -245,
+      "ringClass": 0,
+      "seed": 287112344,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 206,
+        "radius": 34,
+        "mass": 2,
+        "distance": 872,
+        "temperature": -245,
+        "tilt": -29,
+        "rotation": 296,
+        "weather": 2,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 16,
+            "y": 66,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 64,
+            "y": 26,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 10,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 606.63
+    }
+  ]
+}

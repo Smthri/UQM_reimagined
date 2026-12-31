@@ -1,0 +1,98 @@
+{
+  "id": 74,
+  "name": "Beta Sextantis",
+  "x": 4604,
+  "y": 1187,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6534,
+      "x": 4620,
+      "y": 4620,
+      "temperature": -227,
+      "ringClass": 0,
+      "seed": 302780940,
+      "moons": [],
+      "surface": {
+        "gravity": 26,
+        "atmosphere": 188,
+        "radius": 28,
+        "mass": 2,
+        "distance": 1276,
+        "temperature": -227,
+        "tilt": 0,
+        "rotation": 296,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 199,
+            "y": 21,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 57,
+            "y": 30,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 19,
+            "category": 4
+          },
+          {
+            "x": 12,
+            "y": 60,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 17,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 816.26
+    },
+    {
+      "name": "Planet II",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7507,
+      "x": 3538,
+      "y": 6620,
+      "temperature": -230,
+      "ringClass": 0,
+      "seed": 433851858,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 224,
+        "radius": 33,
+        "mass": 4,
+        "distance": 1466,
+        "temperature": -230,
+        "tilt": 9,
+        "rotation": 201,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 909.6
+    }
+  ]
+}

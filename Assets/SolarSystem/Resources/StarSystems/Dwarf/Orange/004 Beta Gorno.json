@@ -1,0 +1,596 @@
+{
+  "id": 4,
+  "name": "Beta Gorno",
+  "x": 2814,
+  "y": 89,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 616,
+      "x": 235,
+      "y": 569,
+      "temperature": -121,
+      "ringClass": 1,
+      "seed": 37290219,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 2,
+        "distance": 120,
+        "temperature": -121,
+        "tilt": 21,
+        "rotation": 230,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 129.38
+    },
+    {
+      "name": "Planet II",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4104,
+      "x": -3173,
+      "y": -2604,
+      "temperature": -215,
+      "ringClass": 0,
+      "seed": 4124373915,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 200,
+        "radius": 35,
+        "mass": 4,
+        "distance": 802,
+        "temperature": -215,
+        "tilt": 0,
+        "rotation": 158,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 106,
+            "y": 23,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 25,
+            "y": 57,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 216,
+            "y": 31,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 43,
+            "y": 21,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 184,
+            "y": 50,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 18,
+            "category": 4
+          },
+          {
+            "x": 65,
+            "y": 33,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 20,
+            "category": 4
+          },
+          {
+            "x": 184,
+            "y": 31,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 155,
+            "y": 9,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 17,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 99,
+            "y": 59,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 151,
+            "y": 47,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 37,
+            "y": 64,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 24,
+            "y": 33,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 72,
+            "y": 28,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 13,
+            "y": 30,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 128,
+            "y": 22,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 160,
+            "y": 26,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 170,
+            "y": 13,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 8,
+            "y": 29,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 190,
+            "y": 22,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 170,
+            "y": 27,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 124,
+            "y": 49,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 190,
+            "y": 33,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 116,
+            "y": 48,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 233,
+            "y": 15,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          }
+        ]
+      },
+      "periodSeconds": 567.92
+    },
+    {
+      "name": "Planet III",
+      "type": "Cyan Gas Giant",
+      "typeId": 51,
+      "size": 2,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 7105,
+      "x": 6968,
+      "y": -1386,
+      "temperature": -229,
+      "ringClass": 0,
+      "seed": 4204141368,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 35,
+          "x": 22,
+          "y": 27,
+          "temperature": -229,
+          "ringClass": 0,
+          "seed": 1769494,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 170,
+            "radius": 25,
+            "mass": 1,
+            "distance": 1388,
+            "temperature": -229,
+            "tilt": 17,
+            "rotation": 264,
+            "weather": 1,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 40,
+                "y": 10,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 7,
+                "category": 0
+              },
+              {
+                "x": 171,
+                "y": 20,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 5,
+                "category": 0
+              },
+              {
+                "x": 224,
+                "y": 25,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 193,
+                "y": 30,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 9,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 196,
+                "y": 10,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 134,
+                "y": 11,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 18,
+                "y": 37,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 183,
+                "y": 25,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 95,
+                "y": 52,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 67,
+                "y": 27,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 229,
+                "y": 44,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 93,
+                "y": 64,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 82,
+                "y": 58,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 101,
+                "y": 65,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 18,
+                "y": 32,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 82,
+                "y": 51,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 204,
+                "y": 28,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 50,
+                "y": 41,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 26,
+                "y": 16,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 25,
+                "y": 33,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 138,
+                "y": 46,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 189,
+                "y": 39,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": 42,
+          "y": -35,
+          "temperature": -229,
+          "ringClass": 0,
+          "seed": 4292673578,
+          "surface": {
+            "gravity": 17,
+            "atmosphere": 168,
+            "radius": 29,
+            "mass": 2,
+            "distance": 1388,
+            "temperature": -229,
+            "tilt": 9,
+            "rotation": 233,
+            "weather": 1,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 129,
+                "y": 32,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 86,
+                "y": 33,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 17,
+                "y": 13,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 12,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 291,
+        "atmosphere": 65535,
+        "radius": 1388,
+        "mass": 56155,
+        "distance": 1388,
+        "temperature": -229,
+        "tilt": -35,
+        "rotation": 137,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 871.38
+    }
+  ]
+}

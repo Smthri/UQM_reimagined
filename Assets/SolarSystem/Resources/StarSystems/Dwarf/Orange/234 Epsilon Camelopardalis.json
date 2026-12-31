@@ -1,0 +1,301 @@
+{
+  "id": 234,
+  "name": "Epsilon Camelopardalis",
+  "x": 5937,
+  "y": 3937,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "SHIP_VAULT",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 619,
+      "x": -617,
+      "y": -61,
+      "temperature": -121,
+      "ringClass": 1,
+      "seed": 4291034519,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Green",
+          "typeId": 13,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": 22,
+          "y": -28,
+          "temperature": -121,
+          "ringClass": 1,
+          "seed": 4293132310,
+          "surface": {
+            "gravity": 38,
+            "atmosphere": 164,
+            "radius": 37,
+            "mass": 5,
+            "distance": 121,
+            "temperature": -121,
+            "tilt": -4,
+            "rotation": 180,
+            "weather": 3,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 13,
+                "y": 53,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 20,
+                "category": 4
+              },
+              {
+                "x": 55,
+                "y": 23,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 13,
+                "category": 4
+              },
+              {
+                "x": 36,
+                "y": 60,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 20,
+                "category": 4
+              },
+              {
+                "x": 221,
+                "y": 14,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 17,
+                "category": 4
+              }
+            ],
+            "energy": [
+              {
+                "x": 28,
+                "y": 43,
+                "name": "Syreen Ship Vault",
+                "model": "syreenvault",
+                "report": "---- REPORT FROM SURFACE ----\n\nWE HAVE FOUND SOME KIND OF VAULT, BUILT INTO THE BEDROCK OF THIS PLANET.\n\nTHE VAULT'S METAL ALLOY IS IMPERVIOUS TO OUR WEAPONS, AND APPEARS TO BE SIMILAR TO THE UR-QUAN'S `ETERNA-TECH' METAL THEY USE TO REINFORCE THEIR DREADNOUGHT SUPER-STRUCTURES.\n\nTHERE IS SOME KIND OF COMPUTER ENTRY SYSTEM, BUT WE CANNOT FATHOM ITS DESIGN. FRUSTRATED AND DISAPPOINTED, WE ARE RETURNING TO THE LANDER.\n\n        ---- END OF REPORT ----",
+                "takeoff": false,
+                "casualties": 0
+              }
+            ],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 87,
+        "atmosphere": 0,
+        "radius": 88,
+        "mass": 67,
+        "distance": 121,
+        "temperature": -121,
+        "tilt": 18,
+        "rotation": 254,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 96,
+            "y": 43,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 19,
+            "category": 1
+          },
+          {
+            "x": 182,
+            "y": 32,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 71,
+            "y": 57,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 144,
+            "y": 18,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 19,
+            "category": 1
+          },
+          {
+            "x": 144,
+            "y": 56,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 18,
+            "category": 1
+          },
+          {
+            "x": 193,
+            "y": 10,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 87,
+            "y": 29,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 105,
+            "y": 53,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 59,
+            "y": 11,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 178,
+            "y": 18,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 36,
+            "y": 26,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 198,
+            "y": 43,
+            "type": 30,
+            "name": "Gallium",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 129.87
+    },
+    {
+      "name": "Planet II",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1305,
+      "x": -828,
+      "y": 1008,
+      "temperature": -169,
+      "ringClass": 0,
+      "seed": 66124996,
+      "moons": [],
+      "surface": {
+        "gravity": 32,
+        "atmosphere": 20,
+        "radius": 31,
+        "mass": 3,
+        "distance": 255,
+        "temperature": -169,
+        "tilt": -31,
+        "rotation": 263,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 20,
+            "y": 51,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 154,
+            "y": 29,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 12,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 27,
+            "y": 41,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 189,
+            "y": 41,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 21,
+            "y": 47,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 147,
+            "y": 63,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 232.36
+    }
+  ]
+}

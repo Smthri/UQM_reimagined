@@ -1,0 +1,551 @@
+{
+  "id": 143,
+  "name": "Beta Sagittarii",
+  "x": 7020,
+  "y": 2395,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 412,
+      "x": -120,
+      "y": -395,
+      "temperature": 7,
+      "ringClass": 2,
+      "seed": 4269145992,
+      "moons": [],
+      "surface": {
+        "gravity": 59,
+        "atmosphere": 26,
+        "radius": 29,
+        "mass": 5,
+        "distance": 80,
+        "temperature": 34,
+        "tilt": 1,
+        "rotation": 272,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 154,
+            "y": 38,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 8,
+            "category": 6
+          },
+          {
+            "x": 228,
+            "y": 55,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 163,
+            "y": 31,
+            "type": 86,
+            "name": "Francium",
+            "amount": 8,
+            "category": 6
+          },
+          {
+            "x": 231,
+            "y": 32,
+            "type": 86,
+            "name": "Francium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 70,
+            "y": 61,
+            "type": 87,
+            "name": "Radium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 12,
+            "y": 32,
+            "type": 87,
+            "name": "Radium",
+            "amount": 15,
+            "category": 6
+          },
+          {
+            "x": 76,
+            "y": 25,
+            "type": 87,
+            "name": "Radium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 163,
+            "y": 34,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 7,
+            "category": 6
+          },
+          {
+            "x": 143,
+            "y": 48,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 198,
+            "y": 31,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 176,
+            "y": 57,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 7,
+            "category": 6
+          },
+          {
+            "x": 26,
+            "y": 42,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 66,
+            "y": 56,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 7,
+            "category": 6
+          },
+          {
+            "x": 117,
+            "y": 56,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 12,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 222,
+            "y": 64,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 60,
+            "y": 33,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 192,
+            "y": 32,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 77,
+            "y": 52,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 182,
+            "y": 10,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 184,
+            "y": 36,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 54,
+            "y": 44,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 122,
+            "y": 38,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 48,
+            "y": 29,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          }
+        ]
+      },
+      "periodSeconds": 94.54
+    },
+    {
+      "name": "Planet II",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1491,
+      "x": -571,
+      "y": -1378,
+      "temperature": -127,
+      "ringClass": 1,
+      "seed": 4204723653,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 1,
+        "distance": 291,
+        "temperature": -127,
+        "tilt": 24,
+        "rotation": 224,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 257.81
+    },
+    {
+      "name": "Planet III",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2244,
+      "x": -2244,
+      "y": 0,
+      "temperature": -154,
+      "ringClass": 0,
+      "seed": 63292,
+      "moons": [],
+      "surface": {
+        "gravity": 28,
+        "atmosphere": 182,
+        "radius": 27,
+        "mass": 2,
+        "distance": 438,
+        "temperature": -154,
+        "tilt": -17,
+        "rotation": 26511,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 174,
+            "y": 20,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 16,
+            "category": 4
+          },
+          {
+            "x": 167,
+            "y": 11,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 67,
+            "y": 37,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 207,
+            "y": 48,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 49,
+            "y": 55,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 61,
+            "y": 27,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 219,
+            "y": 23,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 186,
+            "y": 14,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 216,
+            "y": 58,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 193,
+            "y": 52,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 37,
+            "y": 8,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 18,
+            "y": 27,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 177,
+            "y": 8,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 203,
+            "y": 26,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 184,
+            "y": 21,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 106,
+            "y": 30,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 100,
+            "y": 34,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 22,
+            "y": 36,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 64,
+            "y": 20,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 37,
+            "y": 39,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          }
+        ]
+      },
+      "periodSeconds": 354.64
+    },
+    {
+      "name": "Planet IV",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3251,
+      "x": -635,
+      "y": 3188,
+      "temperature": -174,
+      "ringClass": 0,
+      "seed": 208993669,
+      "moons": [],
+      "surface": {
+        "gravity": 26,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 2,
+        "distance": 635,
+        "temperature": -174,
+        "tilt": 32,
+        "rotation": 181,
+        "weather": 0,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 115,
+            "y": 29,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 105,
+            "y": 22,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 201,
+            "y": 30,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 59,
+            "y": 25,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 145,
+            "y": 44,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 473.54
+    }
+  ]
+}

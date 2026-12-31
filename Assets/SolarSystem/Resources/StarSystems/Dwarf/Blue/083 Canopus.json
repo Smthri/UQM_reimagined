@@ -1,0 +1,83 @@
+{
+  "id": 83,
+  "name": "Canopus",
+  "x": 2187,
+  "y": 1500,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5983,
+      "x": 586,
+      "y": -5955,
+      "temperature": -152,
+      "ringClass": 0,
+      "seed": 3904701002,
+      "moons": [],
+      "surface": {
+        "gravity": 10,
+        "atmosphere": 170,
+        "radius": 33,
+        "mass": 1,
+        "distance": 1169,
+        "temperature": -152,
+        "tilt": -28,
+        "rotation": 191,
+        "weather": 1,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 10,
+            "y": 15,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 211,
+            "y": 35,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 151,
+            "y": 49,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 169,
+            "y": 19,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 164,
+            "y": 35,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 15,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 762.05
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 258,
+  "name": "Epsilon Cygnus",
+  "x": 250,
+  "y": 4583,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 1598,
+      "x": -1530,
+      "y": 463,
+      "temperature": -226,
+      "ringClass": 0,
+      "seed": 30407174,
+      "moons": [],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 7,
+        "distance": 312,
+        "temperature": -226,
+        "tilt": 27,
+        "rotation": 18794,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 16,
+            "y": 65,
+            "type": 99,
+            "name": "Methane",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 13,
+            "y": 14,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 31,
+            "y": 15,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 16,
+            "y": 57,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 272.13
+    },
+    {
+      "name": "Planet II",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 4241,
+      "x": -3918,
+      "y": -1623,
+      "temperature": -245,
+      "ringClass": 0,
+      "seed": 4188663986,
+      "moons": [],
+      "surface": {
+        "gravity": 108,
+        "atmosphere": 0,
+        "radius": 110,
+        "mass": 132,
+        "distance": 828,
+        "temperature": -245,
+        "tilt": 6,
+        "rotation": 27565,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 151,
+            "y": 34,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 39,
+            "y": 38,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 78,
+            "y": 62,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 3,
+            "category": 0
+          },
+          {
+            "x": 139,
+            "y": 43,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 1,
+            "category": 0
+          },
+          {
+            "x": 116,
+            "y": 43,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 33,
+            "y": 19,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 97,
+            "y": 65,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 91,
+            "y": 26,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 3,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 582.66
+    },
+    {
+      "name": "Planet III",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5365,
+      "x": -2529,
+      "y": 4731,
+      "temperature": -248,
+      "ringClass": 0,
+      "seed": 310113823,
+      "moons": [],
+      "surface": {
+        "gravity": 91,
+        "atmosphere": 0,
+        "radius": 91,
+        "mass": 75,
+        "distance": 1048,
+        "temperature": -248,
+        "tilt": 4,
+        "rotation": 234,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 177,
+            "y": 59,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 70,
+            "y": 34,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 33,
+            "y": 66,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 156,
+            "y": 60,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 160,
+            "y": 22,
+            "type": 72,
+            "name": "Tantalum",
+            "amount": 2,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 699.93
+    }
+  ]
+}

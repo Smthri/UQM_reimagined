@@ -1,0 +1,995 @@
+{
+  "id": 449,
+  "name": "Delta Antliae",
+  "x": 3050,
+  "y": 8833,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 797,
+      "x": 563,
+      "y": 563,
+      "temperature": 62,
+      "ringClass": 3,
+      "seed": 36897331,
+      "moons": [],
+      "surface": {
+        "gravity": 36,
+        "atmosphere": 30,
+        "radius": 35,
+        "mass": 4,
+        "distance": 156,
+        "temperature": 84,
+        "tilt": -18,
+        "rotation": 295,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 132,
+            "y": 44,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 17,
+            "y": 37,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 77,
+            "y": 12,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 158,
+            "y": 53,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 77,
+            "y": 8,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 35,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 107,
+            "y": 61,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 182,
+            "y": 63,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 27,
+            "y": 17,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 195,
+            "y": 8,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 16,
+            "y": 13,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 26,
+            "y": 26,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 9,
+            "y": 30,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 126,
+            "y": 29,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 18,
+            "y": 16,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 204,
+            "y": 20,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 47,
+            "y": 18,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 8,
+            "y": 12,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 156,
+            "y": 17,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 18,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 187,
+            "y": 47,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 27,
+            "y": 44,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 81,
+            "y": 53,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 36,
+            "y": 37,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 195,
+            "y": 37,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 48,
+            "y": 31,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 68,
+            "y": 50,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 34,
+            "y": 20,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 49,
+            "y": 30,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 42,
+            "y": 37,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 45,
+            "y": 23,
+            "type": 7,
+            "name": "Deluxe Blob",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 80
+          },
+          {
+            "x": 169,
+            "y": 43,
+            "type": 7,
+            "name": "Deluxe Blob",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 80
+          },
+          {
+            "x": 20,
+            "y": 55,
+            "type": 7,
+            "name": "Deluxe Blob",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 80
+          },
+          {
+            "x": 131,
+            "y": 28,
+            "type": 7,
+            "name": "Deluxe Blob",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 80
+          },
+          {
+            "x": 84,
+            "y": 38,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          }
+        ]
+      },
+      "periodSeconds": 158.17
+    },
+    {
+      "name": "Planet II",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1726,
+      "x": -1095,
+      "y": -1335,
+      "temperature": -46,
+      "ringClass": 2,
+      "seed": 4207541177,
+      "moons": [],
+      "surface": {
+        "gravity": 84,
+        "atmosphere": 24,
+        "radius": 82,
+        "mass": 57,
+        "distance": 337,
+        "temperature": -46,
+        "tilt": 15,
+        "rotation": 295,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 194,
+            "y": 27,
+            "type": 25,
+            "name": "Iron",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 207,
+            "y": 47,
+            "type": 25,
+            "name": "Iron",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 23,
+            "y": 63,
+            "type": 25,
+            "name": "Iron",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 154,
+            "y": 12,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 224,
+            "y": 43,
+            "type": 49,
+            "name": "Tin",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 14,
+            "y": 31,
+            "type": 49,
+            "name": "Tin",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 54,
+            "type": 49,
+            "name": "Tin",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 92,
+            "y": 16,
+            "type": 81,
+            "name": "Lead",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 132,
+            "y": 56,
+            "type": 81,
+            "name": "Lead",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 70,
+            "y": 51,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 2,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 115,
+            "y": 57,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 227,
+            "y": 17,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 130,
+            "y": 37,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 11,
+            "y": 8,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 118,
+            "y": 15,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 107,
+            "y": 26,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 158,
+            "y": 29,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 39,
+            "y": 12,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 194,
+            "y": 50,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 179,
+            "y": 36,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          }
+        ]
+      },
+      "periodSeconds": 288.99
+    },
+    {
+      "name": "Planet III",
+      "type": "Cyan Gas Giant",
+      "typeId": 51,
+      "size": 2,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 4870,
+      "x": -4847,
+      "y": -478,
+      "temperature": -139,
+      "ringClass": 1,
+      "seed": 4263701777,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": 5,
+          "y": -55,
+          "temperature": -139,
+          "ringClass": 1,
+          "seed": 4291362821,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 180,
+            "radius": 30,
+            "mass": 2,
+            "distance": 951,
+            "temperature": -139,
+            "tilt": 8,
+            "rotation": 250,
+            "weather": 2,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 32,
+                "y": 26,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 5,
+                "category": 0
+              },
+              {
+                "x": 124,
+                "y": 13,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 150,
+                "y": 44,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 184,
+                "y": 38,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 6,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 75,
+          "x": 71,
+          "y": 21,
+          "temperature": -139,
+          "ringClass": 1,
+          "seed": 1376327,
+          "surface": {
+            "gravity": 14,
+            "atmosphere": 160,
+            "radius": 25,
+            "mass": 1,
+            "distance": 951,
+            "temperature": -139,
+            "tilt": -23,
+            "rotation": 217,
+            "weather": 2,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 65,
+                "y": 20,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 5,
+                "category": 0
+              },
+              {
+                "x": 199,
+                "y": 19,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 7,
+                "category": 0
+              },
+              {
+                "x": 57,
+                "y": 50,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 68,
+                "y": 34,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 7,
+                "category": 0
+              },
+              {
+                "x": 35,
+                "y": 53,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 170,
+                "y": 15,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 13,
+                "y": 64,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 146,
+                "y": 13,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 15,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet IIIc",
+          "type": "Noble",
+          "typeId": 17,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 95,
+          "x": -91,
+          "y": 27,
+          "temperature": -139,
+          "ringClass": 1,
+          "seed": 1834917,
+          "surface": {
+            "gravity": 8,
+            "atmosphere": 0,
+            "radius": 28,
+            "mass": 1,
+            "distance": 951,
+            "temperature": -139,
+            "tilt": 8,
+            "rotation": 56921,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 69,
+                "y": 37,
+                "type": 9,
+                "name": "Neon",
+                "amount": 1,
+                "category": 3
+              },
+              {
+                "x": 135,
+                "y": 66,
+                "type": 9,
+                "name": "Neon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 74,
+                "y": 52,
+                "type": 9,
+                "name": "Neon",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 199,
+                "y": 47,
+                "type": 9,
+                "name": "Neon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 108,
+                "y": 48,
+                "type": 85,
+                "name": "Radon",
+                "amount": 1,
+                "category": 3
+              },
+              {
+                "x": 128,
+                "y": 17,
+                "type": 85,
+                "name": "Radon",
+                "amount": 5,
+                "category": 3
+              },
+              {
+                "x": 155,
+                "y": 65,
+                "type": 85,
+                "name": "Radon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 43,
+                "y": 54,
+                "type": 85,
+                "name": "Radon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 23,
+                "y": 43,
+                "type": 17,
+                "name": "Argon",
+                "amount": 10,
+                "category": 3
+              },
+              {
+                "x": 63,
+                "y": 8,
+                "type": 17,
+                "name": "Argon",
+                "amount": 5,
+                "category": 3
+              },
+              {
+                "x": 138,
+                "y": 44,
+                "type": 17,
+                "name": "Argon",
+                "amount": 10,
+                "category": 3
+              },
+              {
+                "x": 163,
+                "y": 41,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 5,
+                "category": 3
+              },
+              {
+                "x": 25,
+                "y": 10,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 2,
+                "category": 3
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 137,
+        "atmosphere": 65535,
+        "radius": 655,
+        "mass": 5901,
+        "distance": 951,
+        "temperature": -139,
+        "tilt": 7,
+        "rotation": 96,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 649.02
+    },
+    {
+      "name": "Planet IV",
+      "type": "Auric",
+      "typeId": 28,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 6326,
+      "x": -4474,
+      "y": -4474,
+      "temperature": -155,
+      "ringClass": 0,
+      "seed": 4001820294,
+      "moons": [],
+      "surface": {
+        "gravity": 41,
+        "atmosphere": 22,
+        "radius": 28,
+        "mass": 3,
+        "distance": 1236,
+        "temperature": -155,
+        "tilt": 2,
+        "rotation": 220,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 135,
+            "y": 32,
+            "type": 78,
+            "name": "Gold",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 196,
+            "y": 42,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 41,
+            "y": 13,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 137,
+            "y": 30,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 144,
+            "y": 65,
+            "type": 78,
+            "name": "Gold",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 115,
+            "y": 25,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 64,
+            "y": 10,
+            "type": 78,
+            "name": "Gold",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 193,
+            "y": 21,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 39,
+            "y": 45,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 9,
+            "y": 11,
+            "type": 78,
+            "name": "Gold",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 175,
+            "y": 23,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 116,
+            "y": 9,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 9,
+            "y": 30,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 795.92
+    }
+  ]
+}

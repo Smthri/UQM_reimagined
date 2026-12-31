@@ -1,0 +1,744 @@
+{
+  "id": 174,
+  "name": "Zeta Persei",
+  "x": 9469,
+  "y": 2806,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "DRUUGE",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Dust",
+      "typeId": 23,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 256,
+      "x": 181,
+      "y": 181,
+      "temperature": -36,
+      "ringClass": 2,
+      "seed": 11862197,
+      "moons": [],
+      "surface": {
+        "gravity": 23,
+        "atmosphere": 220,
+        "radius": 37,
+        "mass": 3,
+        "distance": 50,
+        "temperature": 18,
+        "tilt": 10,
+        "rotation": 271,
+        "weather": 3,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 30,
+            "y": 21,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 104,
+            "y": 56,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 28,
+            "y": 11,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 12,
+            "y": 17,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 83,
+            "y": 23,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 149,
+            "y": 10,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 90,
+            "y": 27,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [
+          {
+            "x": 72,
+            "y": 51,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nEVERYTHING WE HAVE FOUND IN THESE RUINS OF THIS ONCE-THRIVING DRUUGE METROPOLIS HAVE CONVINCED US THAT THEY HAVE BEEN UTTERLY DESTROYED BY PLANETARY BOMBARDMENT ATTACKS FROM THE KOHR-AH. WHAT A BUMMER, HUH?\n\nBASED ON AN ANOMALOUS ENERGY READING, WE LOCATED A HARDENED CHAMBER DEEP UNDER THE SURFACE, SOME KIND OF VAULT.\n\nINSIDE THE CHAMBER WE FOUND A SMALL GLOWING-RED SPHERE ABOUT THE SIZE OF A CLENCHED FIST.\n\nSINCE THE DRUUGE PLACED THE ARTIFACT IN THE PROTECTIVE VAULT, WE MUST ASSUME THAT IT HAS VALUE OF SOME KIND. THEREFORE, WE ARE BRINGING THE ROSY SPHERE UP TO THE SHIP.\n\n        ---- END OF REPORT ----",
+            "takeoff": true,
+            "casualties": 0
+          },
+          {
+            "x": 188,
+            "y": 17,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nTHE KOHR-AH HAVE DONE A THOROUGH JOB, CAPTAIN. THERE APPEARS TO BE NOTHING MORE OF VALUE HERE.\n\n        ---- END OF REPORT ----",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 30,
+            "y": 21,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 63,
+            "y": 11,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 104,
+            "y": 56,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 42,
+            "y": 11,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 28,
+            "y": 11,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 172,
+            "y": 63,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 12,
+            "y": 17,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 31,
+            "y": 20,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 17,
+            "y": 10,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 83,
+            "y": 23,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 143,
+            "y": 18,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 149,
+            "y": 10,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 23,
+            "y": 43,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 90,
+            "y": 27,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          }
+        ],
+        "life": [
+          {
+            "x": 47,
+            "y": 64,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 214,
+            "y": 24,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 13,
+            "y": 10,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 36,
+            "y": 17,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          }
+        ]
+      },
+      "periodSeconds": 65.23
+    },
+    {
+      "name": "Planet II",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 1849,
+      "x": 0,
+      "y": -1849,
+      "temperature": -186,
+      "ringClass": 0,
+      "seed": 4173791232,
+      "moons": [],
+      "surface": {
+        "gravity": 31,
+        "atmosphere": 186,
+        "radius": 31,
+        "mass": 3,
+        "distance": 361,
+        "temperature": -186,
+        "tilt": 32,
+        "rotation": 244,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 9,
+            "y": 58,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 211,
+            "y": 47,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 16,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 304.93
+    },
+    {
+      "name": "Planet III",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 3327,
+      "x": 3310,
+      "y": -326,
+      "temperature": -208,
+      "ringClass": 0,
+      "seed": 4273605870,
+      "moons": [],
+      "surface": {
+        "gravity": 16,
+        "atmosphere": 0,
+        "radius": 28,
+        "mass": 1,
+        "distance": 650,
+        "temperature": -208,
+        "tilt": -30,
+        "rotation": 219,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 66,
+            "y": 60,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 140,
+            "y": 30,
+            "type": 25,
+            "name": "Iron",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 198,
+            "y": 21,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 130,
+            "y": 43,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 69,
+            "y": 46,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 130,
+            "y": 26,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 66,
+            "y": 19,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 25,
+            "y": 20,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 32,
+            "y": 50,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 482.16
+    },
+    {
+      "name": "Planet IV",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6156,
+      "x": 3904,
+      "y": 4758,
+      "temperature": -225,
+      "ringClass": 0,
+      "seed": 311824192,
+      "moons": [],
+      "surface": {
+        "gravity": 56,
+        "atmosphere": 182,
+        "radius": 29,
+        "mass": 5,
+        "distance": 1202,
+        "temperature": -225,
+        "tilt": -7,
+        "rotation": 287,
+        "weather": 1,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 210,
+            "y": 58,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 146,
+            "y": 45,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 29,
+            "y": 17,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 26,
+            "y": 16,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 226,
+            "y": 9,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 21,
+            "y": 35,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 200,
+            "y": 38,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 210,
+            "y": 49,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 220,
+            "y": 13,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 48,
+            "y": 47,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 70,
+            "y": 21,
+            "type": 20,
+            "name": "Bubble Vine",
+            "amount": 6,
+            "hp": 2,
+            "attributes": 82
+          },
+          {
+            "x": 161,
+            "y": 11,
+            "type": 20,
+            "name": "Bubble Vine",
+            "amount": 6,
+            "hp": 2,
+            "attributes": 82
+          }
+        ]
+      },
+      "periodSeconds": 779.18
+    },
+    {
+      "name": "Planet V",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 6751,
+      "x": 6718,
+      "y": 661,
+      "temperature": -228,
+      "ringClass": 0,
+      "seed": 43326014,
+      "moons": [
+        {
+          "name": "Planet Va",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 35,
+          "x": 32,
+          "y": 13,
+          "temperature": -228,
+          "ringClass": 0,
+          "seed": 852000,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 33,
+            "mass": 2,
+            "distance": 1319,
+            "temperature": -228,
+            "tilt": 3,
+            "rotation": 269,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Vb",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 75,
+          "x": -29,
+          "y": 69,
+          "temperature": -228,
+          "ringClass": 0,
+          "seed": 4587491,
+          "surface": {
+            "gravity": 14,
+            "atmosphere": 28,
+            "radius": 25,
+            "mass": 1,
+            "distance": 1319,
+            "temperature": -228,
+            "tilt": -19,
+            "rotation": 276,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 32,
+                "y": 25,
+                "type": 48,
+                "name": "Indium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 84,
+                "y": 63,
+                "type": 48,
+                "name": "Indium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 70,
+                "y": 25,
+                "type": 48,
+                "name": "Indium",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 233,
+                "y": 29,
+                "type": 48,
+                "name": "Indium",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 126,
+                "y": 24,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 28,
+                "y": 60,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 208,
+                "y": 39,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 80,
+                "y": 35,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 88,
+                "y": 24,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 45,
+                "y": 48,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 4,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 228,
+        "atmosphere": 65535,
+        "radius": 1088,
+        "mass": 27046,
+        "distance": 1319,
+        "temperature": -228,
+        "tilt": 19,
+        "rotation": 102,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 837.33
+    }
+  ]
+}

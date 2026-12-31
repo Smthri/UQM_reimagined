@@ -1,0 +1,592 @@
+{
+  "id": 247,
+  "name": "Zeta Camelopardalis",
+  "x": 6166,
+  "y": 4125,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 1628,
+      "x": 1620,
+      "y": -160,
+      "temperature": -180,
+      "ringClass": 0,
+      "seed": 4284483156,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Alkali",
+          "typeId": 11,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": 32,
+          "y": 13,
+          "temperature": -180,
+          "ringClass": 0,
+          "seed": 852000,
+          "surface": {
+            "gravity": 33,
+            "atmosphere": 30,
+            "radius": 33,
+            "mass": 4,
+            "distance": 318,
+            "temperature": -180,
+            "tilt": 3,
+            "rotation": 269,
+            "weather": 1,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 90,
+                "y": 59,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 15,
+                "category": 2
+              },
+              {
+                "x": 216,
+                "y": 58,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 46,
+                "y": 24,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 122,
+                "y": 44,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 142,
+                "y": 21,
+                "type": 55,
+                "name": "Barium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 22,
+                "y": 12,
+                "type": 55,
+                "name": "Barium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 95,
+                "y": 27,
+                "type": 55,
+                "name": "Barium",
+                "amount": 7,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Carbide",
+          "typeId": 15,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 55,
+          "x": 42,
+          "y": 34,
+          "temperature": -180,
+          "ringClass": 0,
+          "seed": 2228266,
+          "surface": {
+            "gravity": 30,
+            "atmosphere": 0,
+            "radius": 30,
+            "mass": 3,
+            "distance": 318,
+            "temperature": -180,
+            "tilt": -18,
+            "rotation": 245,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 158,
+                "y": 26,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 154,
+                "y": 55,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 134,
+                "y": 62,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 16,
+                "y": 41,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 117,
+                "y": 44,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 71,
+                "y": 28,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 18,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 95,
+          "x": 90,
+          "y": -28,
+          "temperature": -180,
+          "ringClass": 0,
+          "seed": 4293132378,
+          "surface": {
+            "gravity": 35,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 4,
+            "distance": 318,
+            "temperature": -180,
+            "tilt": 22,
+            "rotation": 256,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 30,
+                "y": 13,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 153,
+                "y": 12,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 203,
+                "y": 63,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 80,
+                "y": 11,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 44,
+                "y": 28,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 41,
+                "y": 60,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 188,
+                "y": 44,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 213,
+                "y": 12,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 53,
+                "y": 21,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 124,
+                "y": 36,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 31,
+                "y": 42,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 231,
+                "y": 60,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 184,
+                "y": 56,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 9,
+                "y": 19,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 47,
+                "y": 9,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 34,
+                "y": 17,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 233,
+                "y": 8,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 127,
+                "y": 59,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 15,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 288,
+        "atmosphere": 65535,
+        "radius": 1443,
+        "mass": 60094,
+        "distance": 318,
+        "temperature": -180,
+        "tilt": -16,
+        "rotation": 148,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 276.11
+    },
+    {
+      "name": "Planet II",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2591,
+      "x": 2393,
+      "y": 991,
+      "temperature": -199,
+      "ringClass": 0,
+      "seed": 64948569,
+      "moons": [],
+      "surface": {
+        "gravity": 31,
+        "atmosphere": 156,
+        "radius": 31,
+        "mass": 3,
+        "distance": 506,
+        "temperature": -199,
+        "tilt": -33,
+        "rotation": 175,
+        "weather": 2,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 34,
+            "y": 19,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 127,
+            "y": 52,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 44,
+            "y": 20,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 79,
+            "y": 35,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 180,
+            "y": 41,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 11,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 203,
+            "y": 64,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 217,
+            "y": 55,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 51,
+            "y": 15,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 123,
+            "y": 44,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 176,
+            "y": 53,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 219,
+            "y": 46,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 55,
+            "y": 60,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 146,
+            "y": 45,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 68,
+            "y": 21,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 124,
+            "y": 21,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 129,
+            "y": 19,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 202,
+            "y": 13,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 195,
+            "y": 23,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 33,
+            "y": 36,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 76,
+            "y": 16,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          }
+        ]
+      },
+      "periodSeconds": 396.73
+    }
+  ]
+}

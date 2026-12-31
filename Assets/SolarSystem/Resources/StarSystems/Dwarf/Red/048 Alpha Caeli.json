@@ -1,0 +1,431 @@
+{
+  "id": 48,
+  "name": "Alpha Caeli",
+  "x": 2411,
+  "y": 718,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1648,
+      "x": -777,
+      "y": -1454,
+      "temperature": -227,
+      "ringClass": 0,
+      "seed": 4199742711,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": 32,
+          "y": -14,
+          "temperature": -227,
+          "ringClass": 0,
+          "seed": 4294049824,
+          "surface": {
+            "gravity": 21,
+            "atmosphere": 22,
+            "radius": 35,
+            "mass": 3,
+            "distance": 322,
+            "temperature": -227,
+            "tilt": 8,
+            "rotation": 178,
+            "weather": 1,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 40,
+                "y": 60,
+                "type": 48,
+                "name": "Indium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 151,
+                "y": 41,
+                "type": 48,
+                "name": "Indium",
+                "amount": 5,
+                "category": 2
+              },
+              {
+                "x": 90,
+                "y": 22,
+                "type": 48,
+                "name": "Indium",
+                "amount": 1,
+                "category": 2
+              },
+              {
+                "x": 141,
+                "y": 46,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 32,
+                "y": 45,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 218,
+                "y": 50,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 221,
+                "y": 42,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 19,
+                "y": 25,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 34,
+                "y": 32,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 1,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Ultramarine",
+          "typeId": 16,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 55,
+          "x": -55,
+          "y": -6,
+          "temperature": -227,
+          "ringClass": 0,
+          "seed": 4294639561,
+          "surface": {
+            "gravity": 10,
+            "atmosphere": 200,
+            "radius": 31,
+            "mass": 1,
+            "distance": 322,
+            "temperature": -227,
+            "tilt": 1,
+            "rotation": 186,
+            "weather": 2,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 213,
+                "y": 38,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 11,
+                "category": 3
+              },
+              {
+                "x": 179,
+                "y": 18,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 12,
+                "category": 3
+              },
+              {
+                "x": 139,
+                "y": 37,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 13,
+                "category": 3
+              },
+              {
+                "x": 37,
+                "y": 22,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 11,
+                "category": 3
+              },
+              {
+                "x": 233,
+                "y": 23,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 8,
+                "y": 37,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 181,
+                "y": 15,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 93,
+                "y": 60,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 8,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 75,
+          "x": 66,
+          "y": 35,
+          "temperature": -227,
+          "ringClass": 0,
+          "seed": 2293826,
+          "surface": {
+            "gravity": 32,
+            "atmosphere": 156,
+            "radius": 32,
+            "mass": 3,
+            "distance": 322,
+            "temperature": -227,
+            "tilt": -1,
+            "rotation": 233,
+            "weather": 2,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 12,
+                "y": 22,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 13,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet Id",
+          "type": "Cimmerian",
+          "typeId": 25,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 95,
+          "x": 78,
+          "y": -53,
+          "temperature": -227,
+          "ringClass": 0,
+          "seed": 4291493966,
+          "surface": {
+            "gravity": 52,
+            "atmosphere": 0,
+            "radius": 34,
+            "mass": 6,
+            "distance": 322,
+            "temperature": -227,
+            "tilt": -15,
+            "rotation": 233,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 29,
+                "y": 51,
+                "type": 99,
+                "name": "Methane",
+                "amount": 7,
+                "category": 0
+              },
+              {
+                "x": 151,
+                "y": 17,
+                "type": 99,
+                "name": "Methane",
+                "amount": 7,
+                "category": 0
+              },
+              {
+                "x": 36,
+                "y": 51,
+                "type": 99,
+                "name": "Methane",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 16,
+                "y": 63,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 146,
+                "y": 44,
+                "type": 107,
+                "name": "Methanol",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 68,
+                "y": 31,
+                "type": 107,
+                "name": "Methanol",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 31,
+                "y": 17,
+                "type": 107,
+                "name": "Methanol",
+                "amount": 15,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 103,
+        "atmosphere": 65535,
+        "radius": 515,
+        "mass": 2732,
+        "distance": 322,
+        "temperature": -227,
+        "tilt": -3,
+        "rotation": 106,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 278.75
+    },
+    {
+      "name": "Planet II",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5970,
+      "x": 1732,
+      "y": -5713,
+      "temperature": -249,
+      "ringClass": 0,
+      "seed": 3920561860,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 4,
+        "distance": 1166,
+        "temperature": -249,
+        "tilt": -11,
+        "rotation": 242,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 207,
+            "y": 39,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 130,
+            "y": 57,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 198,
+            "y": 28,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 30,
+            "y": 18,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 760.76
+    }
+  ]
+}

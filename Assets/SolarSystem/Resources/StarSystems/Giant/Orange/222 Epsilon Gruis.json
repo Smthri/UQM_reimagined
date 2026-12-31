@@ -1,0 +1,398 @@
+{
+  "id": 222,
+  "name": "Epsilon Gruis",
+  "x": 2416,
+  "y": 3687,
+  "starColor": "Orange",
+  "starSize": "Giant",
+  "special": "SPATHI",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5888,
+      "x": -2776,
+      "y": -5193,
+      "temperature": -28,
+      "ringClass": 2,
+      "seed": 4018009901,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 55,
+          "x": -31,
+          "y": -46,
+          "temperature": -28,
+          "ringClass": 2,
+          "seed": 4291690474,
+          "surface": {
+            "gravity": 17,
+            "atmosphere": 20,
+            "radius": 30,
+            "mass": 2,
+            "distance": 1150,
+            "temperature": 28,
+            "tilt": 6,
+            "rotation": 283,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 100,
+                "y": 21,
+                "type": 130,
+                "name": "Tzo Crystals",
+                "amount": 7,
+                "category": 7
+              }
+            ],
+            "energy": [
+              {
+                "x": 143,
+                "y": 14,
+                "name": "Umgah HyperWave Caster",
+                "model": "umgahcaster",
+                "report": "---- REPORT FROM SURFACE ----\n\nCAPTAIN. THIS IS LIEUTENANT ROBINSON, SIR. WE HAVE LOCATED AN ALIEN ARTIFACT DOWN HERE. WE WERE INVESTIGATING THIS LARGE BLUE MACHINE WHEN OFFICER TALBOT DISCOVERED A NOTE GLUED TO THE SIDE OF THE DEVICE. I'LL READ IT TO YOU...\n\n    THIS MACHINE IS THE SUPER-\n    POWERFUL HYPERWAVE CASTER THAT\n    THE UMGAH USED TO TRICK US INTO\n    BELIEVING THAT THE `GRAND MASTER\n    PLANET EATERS' WERE COMING TO\n    DESTROY SPATHIWA. WE THOUGHT\n    MAYBE SOMEONE WOULD LIKE TO HAVE\n    IT.\n\n     ---- END OF TRANSMISSION ----",
+                "takeoff": true,
+                "casualties": 0
+              }
+            ],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 126,
+        "atmosphere": 160,
+        "radius": 120,
+        "mass": 181,
+        "distance": 1150,
+        "temperature": 31,
+        "tilt": -27,
+        "rotation": 198,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 47,
+            "y": 16,
+            "type": 81,
+            "name": "Lead",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 78,
+            "y": 10,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 8,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 225,
+            "y": 32,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 12,
+            "y": 19,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 231,
+            "y": 65,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 199,
+            "y": 36,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 202,
+            "y": 35,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 20,
+            "y": 22,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 65,
+            "y": 34,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 210,
+            "y": 52,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 199,
+            "y": 21,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 167,
+            "y": 22,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 137,
+            "y": 30,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 12,
+            "y": 60,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 14,
+            "y": 11,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 102,
+            "y": 15,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 88,
+            "y": 55,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 98,
+            "y": 36,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 180,
+            "y": 16,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 208,
+            "y": 8,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 37,
+            "y": 37,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 101,
+            "y": 10,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 14,
+            "y": 36,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 156,
+            "y": 52,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 141,
+            "y": 17,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 24,
+            "y": 60,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 68,
+            "y": 59,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 20,
+            "y": 47,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 59,
+            "y": 57,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 62,
+            "y": 46,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 20,
+            "y": 40,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 207,
+            "y": 16,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 68,
+            "y": 12,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          },
+          {
+            "x": 132,
+            "y": 58,
+            "type": 23,
+            "name": "Evil One",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 192
+          }
+        ]
+      },
+      "periodSeconds": 752.6
+    }
+  ]
+}

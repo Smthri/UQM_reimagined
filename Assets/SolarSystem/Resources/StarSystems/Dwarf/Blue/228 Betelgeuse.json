@@ -1,0 +1,748 @@
+{
+  "id": 228,
+  "name": "Betelgeuse",
+  "x": 4125,
+  "y": 3770,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "SYREEN",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": true,
+      "radius": 928,
+      "x": 888,
+      "y": 269,
+      "temperature": 37,
+      "ringClass": 2,
+      "seed": 17630072,
+      "moons": [
+        {
+          "name": "Starbase",
+          "type": "Starbase",
+          "typeId": 255,
+          "size": 3,
+          "color": "White",
+          "shielded": false,
+          "radius": 35,
+          "x": 35,
+          "y": 0,
+          "temperature": 37,
+          "ringClass": 2,
+          "seed": 1572888,
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 82,
+        "atmosphere": 90,
+        "radius": 85,
+        "mass": 60,
+        "distance": 181,
+        "temperature": 19,
+        "tilt": 3,
+        "rotation": 244,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 178.1
+    },
+    {
+      "name": "Planet II",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1440,
+      "x": 1269,
+      "y": 678,
+      "temperature": -25,
+      "ringClass": 2,
+      "seed": 44434677,
+      "moons": [],
+      "surface": {
+        "gravity": 32,
+        "atmosphere": 22,
+        "radius": 32,
+        "mass": 3,
+        "distance": 281,
+        "temperature": -2,
+        "tilt": -19,
+        "rotation": 252,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 78,
+            "y": 59,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 51,
+            "y": 56,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 119,
+            "y": 54,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 63,
+            "y": 27,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 10,
+            "y": 55,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 77,
+            "y": 21,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 29,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 132,
+            "y": 29,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 215,
+            "y": 42,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 173,
+            "y": 33,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 191,
+            "y": 9,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 106,
+            "y": 64,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 142,
+            "y": 51,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 186,
+            "y": 38,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 32,
+            "y": 23,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 208,
+            "y": 16,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 100,
+            "y": 52,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 20,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 250.91
+    },
+    {
+      "name": "Planet III",
+      "type": "Primordial",
+      "typeId": 38,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2028,
+      "x": 0,
+      "y": 2028,
+      "temperature": -65,
+      "ringClass": 1,
+      "seed": 132907008,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Treasure",
+          "typeId": 4,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": 30,
+          "y": 45,
+          "temperature": -65,
+          "ringClass": 1,
+          "seed": 2949150,
+          "surface": {
+            "gravity": 64,
+            "atmosphere": 0,
+            "radius": 31,
+            "mass": 6,
+            "distance": 396,
+            "temperature": -65,
+            "tilt": 20,
+            "rotation": 43430,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 24,
+                "y": 34,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 211,
+                "y": 32,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 53,
+                "y": 65,
+                "type": 46,
+                "name": "Silver",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 133,
+                "y": 64,
+                "type": 46,
+                "name": "Silver",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 35,
+                "y": 29,
+                "type": 46,
+                "name": "Silver",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 27,
+                "y": 52,
+                "type": 46,
+                "name": "Silver",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 46,
+                "y": 52,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 65,
+                "y": 15,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 18,
+                "category": 5
+              },
+              {
+                "x": 15,
+                "y": 63,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 17,
+                "category": 5
+              },
+              {
+                "x": 58,
+                "y": 52,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 26,
+                "y": 64,
+                "type": 78,
+                "name": "Gold",
+                "amount": 17,
+                "category": 5
+              },
+              {
+                "x": 166,
+                "y": 8,
+                "type": 78,
+                "name": "Gold",
+                "amount": 12,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Radioactive",
+          "typeId": 7,
+          "size": 0,
+          "color": "Orange",
+          "shielded": false,
+          "radius": 95,
+          "x": 52,
+          "y": 78,
+          "temperature": -65,
+          "ringClass": 1,
+          "seed": 5111860,
+          "surface": {
+            "gravity": 57,
+            "atmosphere": 0,
+            "radius": 30,
+            "mass": 5,
+            "distance": 396,
+            "temperature": -65,
+            "tilt": 24,
+            "rotation": 179,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 208,
+                "y": 35,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 25,
+                "y": 30,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 49,
+                "y": 39,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 158,
+                "y": 11,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 106,
+                "y": 17,
+                "type": 86,
+                "name": "Francium",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 148,
+                "y": 61,
+                "type": 86,
+                "name": "Francium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 43,
+                "y": 58,
+                "type": 87,
+                "name": "Radium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 123,
+                "y": 14,
+                "type": 87,
+                "name": "Radium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 96,
+                "y": 38,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 14,
+                "category": 6
+              },
+              {
+                "x": 64,
+                "y": 15,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 182,
+                "y": 61,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 36,
+                "y": 26,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 9,
+                "category": 6
+              },
+              {
+                "x": 21,
+                "y": 43,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 33,
+                "y": 44,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 6,
+                "category": 6
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 108,
+        "atmosphere": 214,
+        "radius": 111,
+        "mass": 134,
+        "distance": 396,
+        "temperature": -65,
+        "tilt": -5,
+        "rotation": 41619,
+        "weather": 2,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 22,
+            "y": 15,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 188,
+            "y": 58,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 11,
+            "y": 41,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 183,
+            "y": 26,
+            "type": 55,
+            "name": "Barium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 47,
+            "y": 32,
+            "type": 55,
+            "name": "Barium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 12,
+            "y": 33,
+            "type": 55,
+            "name": "Barium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 28,
+            "y": 20,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 110,
+            "y": 23,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 121,
+            "y": 29,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 232,
+            "y": 45,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 50,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 166,
+            "y": 14,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 78,
+            "y": 64,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 97,
+            "y": 36,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 14,
+            "y": 39,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 177,
+            "y": 31,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 99,
+            "y": 59,
+            "type": 20,
+            "name": "Bubble Vine",
+            "amount": 6,
+            "hp": 2,
+            "attributes": 82
+          },
+          {
+            "x": 114,
+            "y": 29,
+            "type": 20,
+            "name": "Bubble Vine",
+            "amount": 6,
+            "hp": 2,
+            "attributes": 82
+          },
+          {
+            "x": 219,
+            "y": 62,
+            "type": 20,
+            "name": "Bubble Vine",
+            "amount": 6,
+            "hp": 2,
+            "attributes": 82
+          },
+          {
+            "x": 205,
+            "y": 14,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 151,
+            "y": 46,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 66,
+            "y": 19,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 212,
+            "y": 45,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 149,
+            "y": 55,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 191,
+            "y": 11,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 121,
+            "y": 41,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          }
+        ]
+      },
+      "periodSeconds": 327.72
+    }
+  ]
+}

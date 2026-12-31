@@ -1,0 +1,464 @@
+{
+  "id": 401,
+  "name": "Alpha Fornacis",
+  "x": 5375,
+  "y": 7875,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1576,
+      "x": -458,
+      "y": 1508,
+      "temperature": 11,
+      "ringClass": 2,
+      "seed": 98893366,
+      "moons": [],
+      "surface": {
+        "gravity": 29,
+        "atmosphere": 26,
+        "radius": 29,
+        "mass": 2,
+        "distance": 308,
+        "temperature": 36,
+        "tilt": -21,
+        "rotation": 221,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 48,
+            "y": 59,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 65,
+            "y": 8,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 111,
+            "y": 39,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 89,
+            "y": 25,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 209,
+            "y": 15,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 120,
+            "y": 21,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 62,
+            "y": 26,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 179,
+            "y": 40,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 111,
+            "y": 22,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 128,
+            "y": 30,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 194,
+            "y": 27,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          }
+        ]
+      },
+      "periodSeconds": 269.2
+    },
+    {
+      "name": "Planet II",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 2340,
+      "x": 1299,
+      "y": 1945,
+      "temperature": -39,
+      "ringClass": 2,
+      "seed": 127468819,
+      "moons": [],
+      "surface": {
+        "gravity": 57,
+        "atmosphere": 0,
+        "radius": 98,
+        "mass": 56,
+        "distance": 457,
+        "temperature": -39,
+        "tilt": -20,
+        "rotation": 218,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 148,
+            "y": 9,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 165,
+            "y": 29,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 16,
+            "y": 42,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 67,
+            "y": 29,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 143,
+            "y": 30,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 12,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 366.42
+    },
+    {
+      "name": "Planet III",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3863,
+      "x": 2450,
+      "y": -2986,
+      "temperature": -92,
+      "ringClass": 1,
+      "seed": 4099279250,
+      "moons": [],
+      "surface": {
+        "gravity": 88,
+        "atmosphere": 0,
+        "radius": 88,
+        "mass": 69,
+        "distance": 754,
+        "temperature": -92,
+        "tilt": 16,
+        "rotation": 224,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 211,
+            "y": 25,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 184,
+            "y": 64,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 218,
+            "y": 9,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 129,
+            "y": 66,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 39,
+            "y": 28,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 3,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 541.74
+    },
+    {
+      "name": "Planet IV",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5102,
+      "x": 5077,
+      "y": -500,
+      "temperature": -115,
+      "ringClass": 1,
+      "seed": 4262204373,
+      "moons": [],
+      "surface": {
+        "gravity": 34,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 4,
+        "distance": 996,
+        "temperature": -115,
+        "tilt": -8,
+        "rotation": 187,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 36,
+            "y": 32,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 209,
+            "y": 22,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 149,
+            "y": 21,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 673.02
+    },
+    {
+      "name": "Planet V",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 5683,
+      "x": -2679,
+      "y": 5011,
+      "temperature": -124,
+      "ringClass": 1,
+      "seed": 328463753,
+      "moons": [],
+      "surface": {
+        "gravity": 46,
+        "atmosphere": 0,
+        "radius": 77,
+        "mass": 27,
+        "distance": 1110,
+        "temperature": -124,
+        "tilt": 9,
+        "rotation": 231,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 63,
+            "y": 37,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 96,
+            "y": 38,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 99,
+            "y": 41,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 80,
+            "y": 37,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 232,
+            "y": 39,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 195,
+            "y": 39,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 218,
+            "y": 39,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 8,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 732.08
+    },
+    {
+      "name": "Planet VI",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6665,
+      "x": -5152,
+      "y": -4228,
+      "temperature": -135,
+      "ringClass": 1,
+      "seed": 4017941472,
+      "moons": [],
+      "surface": {
+        "gravity": 73,
+        "atmosphere": 0,
+        "radius": 75,
+        "mass": 41,
+        "distance": 1302,
+        "temperature": -135,
+        "tilt": -15,
+        "rotation": 47594,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 14,
+            "y": 25,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 9,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 828.99
+    }
+  ]
+}

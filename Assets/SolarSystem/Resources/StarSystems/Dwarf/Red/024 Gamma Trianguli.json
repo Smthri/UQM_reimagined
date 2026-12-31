@@ -1,0 +1,818 @@
+{
+  "id": 24,
+  "name": "Gamma Trianguli",
+  "x": 8062,
+  "y": 318,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 647,
+      "x": 647,
+      "y": 0,
+      "temperature": -199,
+      "ringClass": 0,
+      "seed": 647,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 35,
+          "x": 27,
+          "y": 22,
+          "temperature": -199,
+          "ringClass": 0,
+          "seed": 1441819,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 214,
+            "radius": 31,
+            "mass": 2,
+            "distance": 126,
+            "temperature": -199,
+            "tilt": 48,
+            "rotation": 293,
+            "weather": 3,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 191,
+                "y": 16,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 207,
+                "y": 28,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 9,
+                "y": 65,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 7,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 80,
+                "y": 22,
+                "type": 13,
+                "name": "Yompin Yiminy",
+                "amount": 4,
+                "hp": 6,
+                "attributes": 168
+              },
+              {
+                "x": 204,
+                "y": 56,
+                "type": 13,
+                "name": "Yompin Yiminy",
+                "amount": 4,
+                "hp": 6,
+                "attributes": 168
+              },
+              {
+                "x": 18,
+                "y": 34,
+                "type": 13,
+                "name": "Yompin Yiminy",
+                "amount": 4,
+                "hp": 6,
+                "attributes": 168
+              },
+              {
+                "x": 33,
+                "y": 8,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              },
+              {
+                "x": 150,
+                "y": 64,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              },
+              {
+                "x": 69,
+                "y": 62,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              },
+              {
+                "x": 138,
+                "y": 16,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              },
+              {
+                "x": 16,
+                "y": 24,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 48,
+                "y": 53,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 53,
+                "y": 39,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 201,
+                "y": 47,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 188,
+                "y": 45,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 26,
+        "radius": 110,
+        "mass": 79,
+        "distance": 126,
+        "temperature": -199,
+        "tilt": -6,
+        "rotation": 192,
+        "weather": 2,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 223,
+            "y": 16,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 17,
+            "category": 1
+          },
+          {
+            "x": 64,
+            "y": 31,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 14,
+            "category": 1
+          },
+          {
+            "x": 143,
+            "y": 62,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 137,
+            "y": 64,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 33,
+            "y": 13,
+            "type": 73,
+            "name": "Tungsten",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 134.43
+    },
+    {
+      "name": "Planet II",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 2486,
+      "x": -1172,
+      "y": 2192,
+      "temperature": -236,
+      "ringClass": 0,
+      "seed": 143719276,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 168,
+        "radius": 27,
+        "mass": 1,
+        "distance": 486,
+        "temperature": -236,
+        "tilt": -13,
+        "rotation": 26897,
+        "weather": 2,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 9,
+            "y": 34,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 19,
+            "y": 33,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 16,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 232,
+            "y": 16,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 9,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 384.13
+    },
+    {
+      "name": "Planet III",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 2914,
+      "x": 2788,
+      "y": -846,
+      "temperature": -239,
+      "ringClass": 0,
+      "seed": 4239526628,
+      "moons": [],
+      "surface": {
+        "gravity": 55,
+        "atmosphere": 164,
+        "radius": 28,
+        "mass": 4,
+        "distance": 569,
+        "temperature": -239,
+        "tilt": -18,
+        "rotation": 185,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 177,
+            "y": 33,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 89,
+            "y": 24,
+            "type": 81,
+            "name": "Lead",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 152,
+            "y": 43,
+            "type": 81,
+            "name": "Lead",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 93,
+            "y": 47,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 77,
+            "y": 45,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 172,
+            "y": 59,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 115,
+            "y": 24,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 224,
+            "y": 47,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 195,
+            "y": 28,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 199,
+            "y": 57,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 69,
+            "y": 22,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 232,
+            "y": 52,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 196,
+            "y": 16,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          }
+        ]
+      },
+      "periodSeconds": 434.8
+    },
+    {
+      "name": "Planet IV",
+      "type": "Ruby",
+      "typeId": 47,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4081,
+      "x": -2268,
+      "y": -3394,
+      "temperature": -244,
+      "ringClass": 0,
+      "seed": 4072601380,
+      "moons": [
+        {
+          "name": "Planet IVa",
+          "type": "Ultramarine",
+          "typeId": 16,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": 35,
+          "y": 0,
+          "temperature": -244,
+          "ringClass": 0,
+          "seed": 35,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 178,
+            "radius": 33,
+            "mass": 1,
+            "distance": 797,
+            "temperature": -244,
+            "tilt": -19,
+            "rotation": 298,
+            "weather": 2,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 21,
+                "y": 10,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 24,
+                "y": 66,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 32,
+                "y": 33,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 11,
+                "category": 3
+              },
+              {
+                "x": 87,
+                "y": 23,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 17,
+                "y": 16,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 186,
+                "y": 18,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 8,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 131,
+                "y": 29,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 115,
+                "y": 58,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 67,
+                "y": 26,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 215,
+                "y": 9,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 45,
+                "y": 57,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 153,
+                "y": 27,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              },
+              {
+                "x": 172,
+                "y": 8,
+                "type": 11,
+                "name": "Hopping Blobby",
+                "amount": 2,
+                "hp": 1,
+                "attributes": 37
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 48,
+        "atmosphere": 0,
+        "radius": 80,
+        "mass": 31,
+        "distance": 797,
+        "temperature": -244,
+        "tilt": -21,
+        "rotation": 27666,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 52,
+            "y": 42,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 52,
+            "y": 31,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 71,
+            "y": 27,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 9,
+            "category": 7
+          },
+          {
+            "x": 139,
+            "y": 53,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 7,
+            "category": 7
+          },
+          {
+            "x": 127,
+            "y": 32,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 74,
+            "y": 21,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 14,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 565.44
+    },
+    {
+      "name": "Planet V",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5980,
+      "x": 3322,
+      "y": 4971,
+      "temperature": -249,
+      "ringClass": 0,
+      "seed": 325782778,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 3,
+        "distance": 1168,
+        "temperature": -249,
+        "tilt": 8,
+        "rotation": 58762,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 133,
+            "y": 28,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 2,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 761.75
+    },
+    {
+      "name": "Planet VI",
+      "type": "Violet Gas Giant",
+      "typeId": 57,
+      "size": 2,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 7501,
+      "x": 2870,
+      "y": -6930,
+      "temperature": -252,
+      "ringClass": 0,
+      "seed": 3840805686,
+      "moons": [
+        {
+          "name": "Planet VIa",
+          "type": "Selenic",
+          "typeId": 27,
+          "size": 0,
+          "color": "White",
+          "shielded": false,
+          "radius": 95,
+          "x": 27,
+          "y": 90,
+          "temperature": -252,
+          "ringClass": 0,
+          "seed": 5898267,
+          "surface": {
+            "gravity": 19,
+            "atmosphere": 0,
+            "radius": 34,
+            "mass": 2,
+            "distance": 1465,
+            "temperature": -252,
+            "tilt": 1,
+            "rotation": 247,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 121,
+                "y": 47,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 113,
+                "y": 28,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 142,
+                "y": 11,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 16,
+                "y": 55,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 12,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 299,
+        "atmosphere": 65535,
+        "radius": 1427,
+        "mass": 61023,
+        "distance": 1465,
+        "temperature": -252,
+        "tilt": -19,
+        "rotation": 158,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 909.03
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": 359,
+  "name": "Alpha Doradus",
+  "x": 4208,
+  "y": 6854,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2256,
+      "x": -864,
+      "y": 2084,
+      "temperature": -194,
+      "ringClass": 0,
+      "seed": 136641696,
+      "moons": [],
+      "surface": {
+        "gravity": 28,
+        "atmosphere": 166,
+        "radius": 27,
+        "mass": 2,
+        "distance": 441,
+        "temperature": -194,
+        "tilt": 41,
+        "rotation": 150,
+        "weather": 2,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 79,
+            "y": 39,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 87,
+            "y": 50,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 55,
+            "y": 35,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 198,
+            "y": 17,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 16,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 356.12
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 500,
+  "name": "Alpha Klystron",
+  "x": 1937,
+  "y": 9979,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Yellow Gas Giant",
+      "typeId": 58,
+      "size": 2,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 1442,
+      "x": 1332,
+      "y": 551,
+      "temperature": -224,
+      "ringClass": 0,
+      "seed": 36111668,
+      "moons": [],
+      "surface": {
+        "gravity": 146,
+        "atmosphere": 65535,
+        "radius": 696,
+        "mass": 7080,
+        "distance": 282,
+        "temperature": -224,
+        "tilt": 5,
+        "rotation": 133,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 251.18
+    },
+    {
+      "name": "Planet II",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2060,
+      "x": -2051,
+      "y": 201,
+      "temperature": -232,
+      "ringClass": 0,
+      "seed": 13236221,
+      "moons": [],
+      "surface": {
+        "gravity": 112,
+        "atmosphere": 0,
+        "radius": 107,
+        "mass": 129,
+        "distance": 402,
+        "temperature": -232,
+        "tilt": 19,
+        "rotation": 37514,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 14,
+            "y": 12,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 184,
+            "y": 61,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 64,
+            "y": 42,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 122,
+            "y": 33,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 67,
+            "y": 43,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 116,
+            "y": 60,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 38,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 73,
+            "y": 24,
+            "type": 72,
+            "name": "Tantalum",
+            "amount": 5,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 331.74
+    },
+    {
+      "name": "Planet III",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3479,
+      "x": 1639,
+      "y": 3068,
+      "temperature": -242,
+      "ringClass": 0,
+      "seed": 201066087,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 2,
+        "distance": 679,
+        "temperature": -242,
+        "tilt": 50,
+        "rotation": 291,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 175,
+            "y": 29,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 9,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 499.25
+    },
+    {
+      "name": "Planet IV",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6297,
+      "x": 1827,
+      "y": -6026,
+      "temperature": -250,
+      "ringClass": 0,
+      "seed": 3900049187,
+      "moons": [],
+      "surface": {
+        "gravity": 31,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 3,
+        "distance": 1230,
+        "temperature": -250,
+        "tilt": 15,
+        "rotation": 286,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 73,
+            "y": 21,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 793.07
+    }
+  ]
+}

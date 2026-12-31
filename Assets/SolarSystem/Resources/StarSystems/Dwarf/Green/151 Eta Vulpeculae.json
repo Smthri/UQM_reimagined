@@ -1,0 +1,1035 @@
+{
+  "id": 151,
+  "name": "Eta Vulpeculae",
+  "x": 3587,
+  "y": 2566,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "ANDROSYNTH",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 614,
+      "x": -588,
+      "y": -179,
+      "temperature": 31,
+      "ringClass": 2,
+      "seed": 4283301300,
+      "moons": [],
+      "surface": {
+        "gravity": 32,
+        "atmosphere": 26,
+        "radius": 31,
+        "mass": 3,
+        "distance": 120,
+        "temperature": 56,
+        "tilt": 20,
+        "rotation": 18672,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 154,
+            "y": 17,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 23,
+            "y": 58,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 9,
+            "y": 61,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 125,
+            "y": 19,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 175,
+            "y": 50,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 48,
+            "y": 50,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 83,
+            "y": 46,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 8,
+            "y": 24,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 60,
+            "y": 47,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 229,
+            "y": 25,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 131,
+            "y": 34,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 218,
+            "y": 12,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 15,
+            "y": 34,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 125,
+            "y": 50,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 86,
+            "y": 37,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 205,
+            "y": 9,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 51,
+            "y": 32,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 65,
+            "y": 31,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 19,
+            "y": 17,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          }
+        ]
+      },
+      "periodSeconds": 129.05
+    },
+    {
+      "name": "Planet II",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1044,
+      "x": 399,
+      "y": 964,
+      "temperature": -39,
+      "ringClass": 2,
+      "seed": 59244918,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Lanthanide",
+          "typeId": 3,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 95,
+          "x": 83,
+          "y": 44,
+          "temperature": -39,
+          "ringClass": 2,
+          "seed": 2883667,
+          "surface": {
+            "gravity": 39,
+            "atmosphere": 20,
+            "radius": 26,
+            "mass": 3,
+            "distance": 204,
+            "temperature": -16,
+            "tilt": -3,
+            "rotation": 25545,
+            "weather": 1,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 21,
+                "y": 36,
+                "type": 56,
+                "name": "Lanthanum",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 100,
+                "y": 11,
+                "type": 57,
+                "name": "Cerium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 20,
+                "y": 34,
+                "type": 57,
+                "name": "Cerium",
+                "amount": 11,
+                "category": 4
+              },
+              {
+                "x": 94,
+                "y": 14,
+                "type": 57,
+                "name": "Cerium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 201,
+                "y": 61,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 56,
+                "y": 55,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 15,
+                "y": 32,
+                "type": 60,
+                "name": "Promethium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 142,
+                "y": 50,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 18,
+                "y": 30,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 60,
+                "y": 57,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 23,
+                "y": 43,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 7,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 97,
+        "atmosphere": 144,
+        "radius": 94,
+        "mass": 86,
+        "distance": 204,
+        "temperature": 28,
+        "tilt": -22,
+        "rotation": 259,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 92,
+            "y": 44,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 9,
+            "y": 27,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 191,
+            "y": 29,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 171,
+            "y": 32,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [
+          {
+            "x": 43,
+            "y": 19,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nXENO-HISTORIAN KILGORE HERE, SIR. WE HAVE CONFIRMED THAT THESE RUINS ARE THE REMNANTS OF THE ANDROSYNTH CULTURE. FROM THE MASS DESTRUCTION WE HAVE WITNESSED, WE CAN ONLY ASSUME THAT THERE WAS SOME KIND OF HUGE LAND WAR HERE WITHIN THE PAST FIVE YEARS; HOWEVER, THERE IS NO, REPEAT, NO SIGNS OF ORBITAL BOMBARDMENT OR INVASION FROM SPACE. JUST A WHOLE MESS OF BUILDINGS SHOT TO PIECES.\n\nPROBABLY THE WEIRDEST THING WE'VE SEEN, OR NOT SEEN, ARE CORPSES. THERE AREN'T ANY! IT'S AS THOUGH SOMETHING APPEARED OUT OF NOWHERE, BLASTED EVERYTHING WITH NUCLEAR BAZOOKAS, THEN GRABBED ALL THE ANDROSYNTH AND DISAPPEARED.\n\nAN ADDITIONAL REPORT SIR, FROM SCIENCE OFFICER BUKOWSKI. WE HAVE LOCATED AN ANDROSYNTH SCIENTIFIC RESEARCH STATION AND I HAVE BEEN TRYING TO MAKE SOME SENSE OUT OF WHAT IS LEFT OF THEIR CENTRAL COMPUTER.\n\nAS FAR AS I CAN TELL, ABOUT SEVEN YEARS AGO, THE ANDROSYNTH BEGAN EXPERIMENTING WITH SOMETHING THEY CALLED DIMENSIONAL FATIGUE PHENOMENA.  I CAN'T FIGURE OUT WHAT THIS DIMENSIONAL FATIGUE (OR DF AS THEY CALL IT) IS, BUT MAYBE IF WE EXPLORED ANOTHER CITY, I WOULD BE ABLE TO FIND MORE INFORMATION ON THIS SUBJECT.\n\n        ---- END OF REPORT ---",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 143,
+            "y": 8,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nBUKOWSKI AGAIN, SIR. WE HAVE FOUND ANOTHER RESEARCH INSTITUTE. WELL, THE RUINS OF ONE, ANYWAY. THE COMPUTER HERE'S IN  BETTER SHAPE, ALLOWING ME TO LEARN A BIT MORE ABOUT THE ANDROSYNTH'S INVESTIGATION INTO DF, DIMENSIONAL FATIGUE.\n\nIT WOULD APPEAR THAT THEIR STUDIES ACTUALLY BEGAN OVER TEN YEARS AGO, AFTER ONE OF THEIR BLAZER VESSELS DISCOVERED SOME PRECURSOR ARTIFACTS IN ALPHA LALANDE. AS FAR AS THEIR SCIENTISTS HERE COULD TELL, THE DEVICES GENERATED DF WAVES WHICH WOULD ALLOW THE USER TO SEE INTO OTHER. WELL, OTHER DIMENSIONS -- REALMS OF EXISTENCE WHICH SHARE POSITION WITH OUR OWN UNIVERSE, BUT HAVE A DIFFERENT, UM, WHAT SHOULD I CALL IT, REALITY PHASE.\n\nANYWAY, THE ANDROSYNTH HAD HOPED THAT THE DIMENSIONAL FATIGUE TECHNOLOGY CONTAINED IN THE DEVICES WOULD PERMIT THEM TO CREATE NEW, FASTER FORMS OF HYPERDRIVE AND HYPERWAVE. INSTEAD, WHEN THEY BEGAN THEIR EXPERIMENTS, THEY MADE CONTACT WITH SOMEKIND OF LIFEFORM ON `THE OTHER SIDE', A CREATURE FROM AN ALIEN DIMENSION.\n\nTHE RECORD IS FRAGMENTARY HERE.\n\nI SEE REQUESTS TO THE CENTRAL COMPUTER FOR INFORMATION -- DATA ON `REALITY ABERRATIONS', THE `MOSQUITO MANGE' AND, ER, GHOSTS, POLTERGEISTS, AND OTHER MALEVOLENT SUPERNATURAL CREATURES.\n\nTHE REQUESTS GROW MORE URGENT, ALMOST FRANTIC, AND THEN... THE RECORD ENDS.\n\n        ---- END OF REPORT ----",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 157,
+            "y": 22,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nCAPTAIN, THIS IS ENSIGN HAWTHORNE STANDING IN FOR BUKOWSKI. SIR, BUKOWSKI HAS FOUND SOMETHING BUT IN THE PROCESS HE HAS GONE KIND, WELL... KIND OF NUTS.\n\nWHEN WE FIRST GOT TO THIS CITY, BUKOWSKI WENT WILD BECAUSE THE SCIENCE CENTER WAS PRETTY MUCH INTACT.\n\nHE LOCKED HIMSELF IN THEIR COMPUTER CONTROL CABIN AND SPENT ABOUT TEN HOURS ALONE IN THERE. WE COULD HEAR HIM MUMBLING TO HIMSELF, THEN HIS SPEECH GOT LOUDER UNTIL HE WAS SHOUTING. HE WAS SCARED, SIR, DAMN SCARED. WE FINALLY DECIDED THAT WE'D BETTER CHECK UP ON HIM, BUT BUKOWSKI, WOULDN'T LET US INTO THE ROOM.  HE SAID THAT NO ONE COULD EVER KNOW WHAT HE HAD LEARNED. THAT JUST KNOWING WAS ENOUGH TO ALERT `THEM'\n\nHE KEPT TALKING ABOUT `THEM', CRAZY STUFF, SIR, ABOUT HOW `THEY' COULD SEE HIM NOW, AND `THEY' WERE MOVING TOWARD HIM.  THEN BUKOWSKI STARTED THRASHING AROUND THE ROOM, SCREAMING THAT HE HAD TO DESTROY EVERYTHING BEFORE `THEY' SAW US TOO.\n\nHE DID A LOT OF DAMAGE TO THE ANDROSYNTH'S COMPUTER BEFORE WE STOPPED HIM, AND I GUESS HE MUST HAVE HURT HIMSELF IN THE PROCESS. HE'S CUT UP PRETTY BADLY.\n\nYOU KNOW, IT'S STRANGE, HE MUST HAVE HURT HIMSELF WORSE THAN I THOUGHT. NOW, WHEN I LOOK AT HIM, IT SEEMS LIKE HE HAS EVEN MORE CUTS THAN JUST A FEW MINUTES AGO, AND BOY, IS HE SCREAMING!\n\nBASED ON THE DAMAGE BUKOWSKI WREAKED ON THE CENTRAL COMPUTER, I DON'T BELIEVE THAT WE WILL FIND ANYTHING MORE DOWN HERE. I THINK WE HAVE LEARNED ALL THAT WE CAN FROM EXPLORING THESE RUINS, AND FRANKLY, WITH ALL OF BUKOWSKI'S RANTING, I'M GETTING A BIT NERVOUS MYSELF. CALL US BACK TO THE SHIP SOON. PLEASE.\n\n        ---- END OF REPORT ----",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 22,
+            "y": 61,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 92,
+            "y": 44,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 134,
+            "y": 39,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 9,
+            "y": 27,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 74,
+            "y": 65,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 191,
+            "y": 29,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 182,
+            "y": 32,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 171,
+            "y": 32,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 114,
+            "y": 22,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 65,
+            "y": 60,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 232,
+            "y": 53,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 79,
+            "y": 11,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 98,
+            "y": 47,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          }
+        ],
+        "life": [
+          {
+            "x": 148,
+            "y": 56,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 143,
+            "y": 26,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 37,
+            "y": 63,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 40,
+            "y": 15,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 178,
+            "y": 25,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 94,
+            "y": 61,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          }
+        ]
+      },
+      "periodSeconds": 195.24
+    },
+    {
+      "name": "Planet III",
+      "type": "Ultraviolet",
+      "typeId": 30,
+      "size": 1,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 2797,
+      "x": 273,
+      "y": 2783,
+      "temperature": -131,
+      "ringClass": 1,
+      "seed": 182386961,
+      "moons": [],
+      "surface": {
+        "gravity": 169,
+        "atmosphere": 172,
+        "radius": 112,
+        "mass": 212,
+        "distance": 546,
+        "temperature": -131,
+        "tilt": -6,
+        "rotation": 183,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 165,
+            "y": 37,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 145,
+            "y": 16,
+            "type": 14,
+            "name": "Phosphorus",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 196,
+            "y": 19,
+            "type": 14,
+            "name": "Phosphorus",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 196,
+            "y": 24,
+            "type": 20,
+            "name": "Scandium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 137,
+            "y": 41,
+            "type": 20,
+            "name": "Scandium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 421.12
+    },
+    {
+      "name": "Planet IV",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3242,
+      "x": -2996,
+      "y": -1241,
+      "temperature": -141,
+      "ringClass": 1,
+      "seed": 4213699660,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 2,
+        "distance": 633,
+        "temperature": -141,
+        "tilt": -3,
+        "rotation": 187,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 113,
+            "y": 22,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 27,
+            "y": 23,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 472.52
+    },
+    {
+      "name": "Planet V",
+      "type": "Magnetic",
+      "typeId": 41,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4670,
+      "x": -2202,
+      "y": 4118,
+      "temperature": -163,
+      "ringClass": 0,
+      "seed": 269940582,
+      "moons": [],
+      "surface": {
+        "gravity": 141,
+        "atmosphere": 0,
+        "radius": 98,
+        "mass": 136,
+        "distance": 912,
+        "temperature": -163,
+        "tilt": 1,
+        "rotation": 231,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 73,
+            "y": 13,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 180,
+            "y": 49,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 58,
+            "y": 10,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 26,
+            "y": 12,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 220,
+            "y": 20,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 55,
+            "y": 15,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 105,
+            "y": 54,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 164,
+            "y": 22,
+            "type": 117,
+            "name": "Magnetic Monopoles",
+            "amount": 9,
+            "category": 7
+          },
+          {
+            "x": 42,
+            "y": 54,
+            "type": 40,
+            "name": "Niobium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 109,
+            "y": 49,
+            "type": 25,
+            "name": "Iron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 156,
+            "y": 30,
+            "type": 25,
+            "name": "Iron",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 628.14
+    },
+    {
+      "name": "Planet VI",
+      "type": "Green Gas Giant",
+      "typeId": 52,
+      "size": 2,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5144,
+      "x": -3977,
+      "y": 3263,
+      "temperature": -168,
+      "ringClass": 0,
+      "seed": 213905527,
+      "moons": [],
+      "surface": {
+        "gravity": 286,
+        "atmosphere": 65535,
+        "radius": 1365,
+        "mass": 53409,
+        "distance": 1005,
+        "temperature": -168,
+        "tilt": -27,
+        "rotation": 92,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 677.33
+    },
+    {
+      "name": "Planet VII",
+      "type": "Lanthanide",
+      "typeId": 3,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 6501,
+      "x": 3611,
+      "y": -5406,
+      "temperature": -180,
+      "ringClass": 0,
+      "seed": 3940683291,
+      "moons": [],
+      "surface": {
+        "gravity": 47,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 5,
+        "distance": 1270,
+        "temperature": -180,
+        "tilt": -2,
+        "rotation": 280,
+        "weather": 0,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 96,
+            "y": 60,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 118,
+            "y": 17,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 11,
+            "y": 39,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 210,
+            "y": 35,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 161,
+            "y": 50,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 221,
+            "y": 10,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 122,
+            "y": 26,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 69,
+            "y": 49,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 41,
+            "y": 13,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 11,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 813.04
+    },
+    {
+      "name": "Planet VIII",
+      "type": "Magnetic",
+      "typeId": 41,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7334,
+      "x": -7334,
+      "y": 0,
+      "temperature": -186,
+      "ringClass": 0,
+      "seed": 58202,
+      "moons": [],
+      "surface": {
+        "gravity": 118,
+        "atmosphere": 0,
+        "radius": 82,
+        "mass": 79,
+        "distance": 1432,
+        "temperature": -186,
+        "tilt": -12,
+        "rotation": 232,
+        "weather": 0,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 42,
+            "y": 14,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 169,
+            "y": 11,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 190,
+            "y": 44,
+            "type": 117,
+            "name": "Magnetic Monopoles",
+            "amount": 3,
+            "category": 7
+          },
+          {
+            "x": 156,
+            "y": 21,
+            "type": 25,
+            "name": "Iron",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 893.21
+    }
+  ]
+}

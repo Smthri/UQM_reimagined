@@ -1,0 +1,115 @@
+{
+  "id": 135,
+  "name": "Beta Saurus",
+  "x": 2402,
+  "y": 2309,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 4252,
+      "x": 1626,
+      "y": -3929,
+      "temperature": -245,
+      "ringClass": 0,
+      "seed": 4037477978,
+      "moons": [],
+      "surface": {
+        "gravity": 92,
+        "atmosphere": 0,
+        "radius": 95,
+        "mass": 83,
+        "distance": 830,
+        "temperature": -245,
+        "tilt": 16,
+        "rotation": 234,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 29,
+            "y": 10,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 86,
+            "y": 27,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 27,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 214,
+            "y": 57,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 101,
+            "y": 49,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 52,
+            "y": 9,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 116,
+            "y": 48,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 208,
+            "y": 16,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 10,
+            "type": 72,
+            "name": "Tantalum",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 583.84
+    }
+  ]
+}

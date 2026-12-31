@@ -1,0 +1,274 @@
+{
+  "id": 493,
+  "name": "Alpha Aquilae",
+  "x": 9159,
+  "y": 9745,
+  "starColor": "Blue",
+  "starSize": "Supergiant",
+  "special": "MELNORME8",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Cyan Gas Giant",
+      "typeId": 51,
+      "size": 2,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 3503,
+      "x": -3353,
+      "y": -1017,
+      "temperature": 2910,
+      "ringClass": 4,
+      "seed": 4228379367,
+      "moons": [],
+      "surface": {
+        "gravity": 110,
+        "atmosphere": 65535,
+        "radius": 524,
+        "mass": 3021,
+        "distance": 684,
+        "temperature": 3791,
+        "tilt": -4,
+        "rotation": 120,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 501.94
+    },
+    {
+      "name": "Planet II",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5560,
+      "x": 0,
+      "y": -5560,
+      "temperature": 2252,
+      "ringClass": 4,
+      "seed": 3930587136,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 176,
+        "radius": 33,
+        "mass": 2,
+        "distance": 1086,
+        "temperature": 2510,
+        "tilt": 54,
+        "rotation": 28241,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 144,
+            "y": 43,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 21,
+            "category": 1
+          },
+          {
+            "x": 27,
+            "y": 50,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 21,
+            "category": 1
+          },
+          {
+            "x": 154,
+            "y": 28,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 19,
+            "category": 1
+          },
+          {
+            "x": 157,
+            "y": 62,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 23,
+            "category": 1
+          },
+          {
+            "x": 114,
+            "y": 45,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 21,
+            "category": 1
+          },
+          {
+            "x": 128,
+            "y": 56,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 20,
+            "category": 1
+          },
+          {
+            "x": 52,
+            "y": 13,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 16,
+            "category": 1
+          },
+          {
+            "x": 91,
+            "y": 59,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 23,
+            "category": 1
+          },
+          {
+            "x": 49,
+            "y": 23,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 18,
+            "category": 1
+          },
+          {
+            "x": 74,
+            "y": 56,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 24,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 719.69
+    },
+    {
+      "name": "Planet III",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 6381,
+      "x": -5895,
+      "y": 2441,
+      "temperature": 2081,
+      "ringClass": 4,
+      "seed": 160033017,
+      "moons": [],
+      "surface": {
+        "gravity": 90,
+        "atmosphere": 6416,
+        "radius": 91,
+        "mass": 75,
+        "distance": 1246,
+        "temperature": 3265,
+        "tilt": -4,
+        "rotation": 288,
+        "weather": 5,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 83,
+            "y": 22,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 22,
+            "category": 5
+          },
+          {
+            "x": 42,
+            "y": 28,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 23,
+            "category": 5
+          },
+          {
+            "x": 16,
+            "y": 23,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 24,
+            "category": 5
+          },
+          {
+            "x": 35,
+            "y": 55,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 101,
+            "y": 31,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 22,
+            "category": 2
+          },
+          {
+            "x": 29,
+            "y": 50,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 34,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 24,
+            "y": 49,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 65,
+            "y": 66,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 153,
+            "y": 66,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 25,
+            "category": 2
+          },
+          {
+            "x": 69,
+            "y": 13,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 16,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 801.31
+    }
+  ]
+}

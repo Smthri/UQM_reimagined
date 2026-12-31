@@ -1,0 +1,23 @@
+Sure. It was a difficult task for us, since we'd never done anything like that before
+but for the most part we just adjusted its standard program which went something like:
+    SCAN (for targets, as defined in Target List).
+    IF (no current target).
+    THEN (select New target from Current Targets list, using specified priorities).
+    IF (Current Position is AT Current Target).
+    THEN (Set Current Behavior to New Behavior, based on Behavior Priority Settings).
+    PERFORM (Current Behavior).
+Okay, that's the basic program... I said it was simple
+and here are the tables used by the program:
+    TARGET LIST (with associated Target Priority).
+        Space Vessel (5).
+        Transmission Source (4).
+        Astronomical Anomaly (3).
+        Planet Bearing Life Signature (2).
+        Raw Replication Materials (1).
+    PROBE BEHAVIORS (With assigned priorities).
+        Communicate (5).
+        Record Data (4).
+        Analyze Data (3).
+        Seek Replication Materials (999).
+        Move to Current Target (1).
+That's it.

@@ -1,0 +1,226 @@
+{
+  "id": 450,
+  "name": "Gamma Antliae",
+  "x": 2831,
+  "y": 8854,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 4228,
+      "x": -2349,
+      "y": 3515,
+      "temperature": -158,
+      "ringClass": 0,
+      "seed": 230422227,
+      "moons": [],
+      "surface": {
+        "gravity": 103,
+        "atmosphere": 0,
+        "radius": 101,
+        "mass": 105,
+        "distance": 826,
+        "temperature": -158,
+        "tilt": 1,
+        "rotation": 237,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 21,
+            "y": 52,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 18,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 59,
+            "y": 46,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 155,
+            "y": 44,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 21,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 199,
+            "y": 24,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 105,
+            "y": 66,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 581.26
+    },
+    {
+      "name": "Planet II",
+      "type": "Emerald",
+      "typeId": 39,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5101,
+      "x": 2404,
+      "y": -4499,
+      "temperature": -168,
+      "ringClass": 0,
+      "seed": 4000123236,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": -63,
+          "y": 41,
+          "temperature": -168,
+          "ringClass": 0,
+          "seed": 2752449,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 25,
+            "mass": 1,
+            "distance": 996,
+            "temperature": -168,
+            "tilt": 8,
+            "rotation": 178,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 46,
+        "atmosphere": 0,
+        "radius": 79,
+        "mass": 29,
+        "distance": 996,
+        "temperature": -168,
+        "tilt": 9,
+        "rotation": 21217,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 133,
+            "y": 26,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 183,
+            "y": 35,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 46,
+            "y": 52,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 104,
+            "y": 20,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 132,
+            "y": 38,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 89,
+            "y": 54,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 8,
+            "category": 7
+          },
+          {
+            "x": 88,
+            "y": 22,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 212,
+            "y": 44,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 9,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 672.91
+    }
+  ]
+}

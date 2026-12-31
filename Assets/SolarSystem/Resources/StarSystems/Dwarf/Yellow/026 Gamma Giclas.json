@@ -1,0 +1,273 @@
+{
+  "id": 26,
+  "name": "Gamma Giclas",
+  "x": 803,
+  "y": 337,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Violet Gas Giant",
+      "typeId": 57,
+      "size": 2,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 2015,
+      "x": 1861,
+      "y": -771,
+      "temperature": -148,
+      "ringClass": 1,
+      "seed": 4244440901,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 55,
+          "x": 52,
+          "y": 15,
+          "temperature": -148,
+          "ringClass": 1,
+          "seed": 983092,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 1,
+            "distance": 394,
+            "temperature": -148,
+            "tilt": 5,
+            "rotation": 245,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 195,
+        "atmosphere": 65535,
+        "radius": 975,
+        "mass": 18537,
+        "distance": 394,
+        "temperature": -148,
+        "tilt": 1,
+        "rotation": 101,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 326.08
+    },
+    {
+      "name": "Planet II",
+      "type": "Opalescent",
+      "typeId": 8,
+      "size": 0,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 3158,
+      "x": 3021,
+      "y": 916,
+      "temperature": -173,
+      "ringClass": 0,
+      "seed": 60033997,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 2,
+        "distance": 617,
+        "temperature": -173,
+        "tilt": 10,
+        "rotation": 226,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 182,
+            "y": 47,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 98,
+            "y": 61,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 166,
+            "y": 51,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 33,
+            "y": 60,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 5,
+            "category": 4
+          },
+          {
+            "x": 127,
+            "y": 45,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 84,
+            "y": 28,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 171,
+            "y": 8,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 4,
+            "category": 0
+          },
+          {
+            "x": 145,
+            "y": 56,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 153,
+            "y": 22,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 166,
+            "y": 18,
+            "type": 13,
+            "name": "Silicon",
+            "amount": 5,
+            "category": 0
+          },
+          {
+            "x": 31,
+            "y": 30,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 8,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 462.94
+    },
+    {
+      "name": "Planet III",
+      "type": "Opalescent",
+      "typeId": 8,
+      "size": 0,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 4729,
+      "x": 3931,
+      "y": 2627,
+      "temperature": -191,
+      "ringClass": 0,
+      "seed": 172167003,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 3,
+        "distance": 924,
+        "temperature": -191,
+        "tilt": -13,
+        "rotation": 276,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 147,
+            "y": 66,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 122,
+            "y": 10,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 3,
+            "category": 4
+          },
+          {
+            "x": 205,
+            "y": 13,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 4,
+            "category": 4
+          },
+          {
+            "x": 35,
+            "y": 66,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 3,
+            "category": 4
+          },
+          {
+            "x": 96,
+            "y": 25,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 20,
+            "y": 28,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 634.32
+    }
+  ]
+}

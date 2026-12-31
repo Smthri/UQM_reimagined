@@ -1,0 +1,401 @@
+{
+  "id": 43,
+  "name": "Gamma Ptolemae",
+  "x": 2100,
+  "y": 554,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 1137,
+      "x": 0,
+      "y": -1137,
+      "temperature": -106,
+      "ringClass": 1,
+      "seed": 4220452864,
+      "moons": [],
+      "surface": {
+        "gravity": 165,
+        "atmosphere": 65535,
+        "radius": 786,
+        "mass": 10197,
+        "distance": 222,
+        "temperature": -106,
+        "tilt": 14,
+        "rotation": 126,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 208.68
+    },
+    {
+      "name": "Planet II",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 2619,
+      "x": 2309,
+      "y": 1234,
+      "temperature": -163,
+      "ringClass": 0,
+      "seed": 80873733,
+      "moons": [],
+      "surface": {
+        "gravity": 186,
+        "atmosphere": 65535,
+        "radius": 888,
+        "mass": 14705,
+        "distance": 512,
+        "temperature": -163,
+        "tilt": -30,
+        "rotation": 94,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 400.07
+    },
+    {
+      "name": "Planet III",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4835,
+      "x": -4264,
+      "y": -2280,
+      "temperature": -192,
+      "ringClass": 0,
+      "seed": 4145606488,
+      "moons": [],
+      "surface": {
+        "gravity": 29,
+        "atmosphere": 0,
+        "radius": 29,
+        "mass": 2,
+        "distance": 944,
+        "temperature": -192,
+        "tilt": -18,
+        "rotation": 290,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 21,
+            "y": 52,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 228,
+            "y": 38,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 81,
+            "y": 12,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 151,
+            "y": 35,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 232,
+            "y": 61,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 165,
+            "y": 24,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 153,
+            "y": 62,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 177,
+            "y": 19,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 645.38
+    },
+    {
+      "name": "Planet IV",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 5496,
+      "x": -4249,
+      "y": -3487,
+      "temperature": -197,
+      "ringClass": 0,
+      "seed": 4066504551,
+      "moons": [],
+      "surface": {
+        "gravity": 101,
+        "atmosphere": 0,
+        "radius": 101,
+        "mass": 103,
+        "distance": 1073,
+        "temperature": -197,
+        "tilt": -8,
+        "rotation": 36441,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 56,
+            "y": 61,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 137,
+            "y": 50,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 11,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 115,
+            "y": 46,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 144,
+            "y": 29,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 19,
+            "y": 32,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 195,
+            "y": 9,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 108,
+            "y": 9,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 83,
+            "y": 16,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 713.22
+    },
+    {
+      "name": "Planet V",
+      "type": "Magma",
+      "typeId": 48,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 6647,
+      "x": 2543,
+      "y": -6141,
+      "temperature": -204,
+      "ringClass": 0,
+      "seed": 3892513263,
+      "moons": [
+        {
+          "name": "Planet Va",
+          "type": "Carbide",
+          "typeId": 15,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 95,
+          "x": -95,
+          "y": -10,
+          "temperature": -204,
+          "ringClass": 0,
+          "seed": 4294377377,
+          "surface": {
+            "gravity": 32,
+            "atmosphere": 0,
+            "radius": 32,
+            "mass": 3,
+            "distance": 1298,
+            "temperature": -204,
+            "tilt": 23,
+            "rotation": 249,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 124,
+                "y": 25,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 119,
+                "y": 44,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 13,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 161,
+        "atmosphere": 0,
+        "radius": 112,
+        "mass": 202,
+        "distance": 1298,
+        "temperature": -204,
+        "tilt": 32,
+        "rotation": 165,
+        "weather": 0,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 92,
+            "y": 20,
+            "type": 81,
+            "name": "Lead",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 58,
+            "y": 9,
+            "type": 81,
+            "name": "Lead",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 74,
+            "y": 66,
+            "type": 25,
+            "name": "Iron",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 155,
+            "y": 56,
+            "type": 25,
+            "name": "Iron",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 169,
+            "y": 30,
+            "type": 25,
+            "name": "Iron",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 144,
+            "y": 16,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 827.25
+    }
+  ]
+}

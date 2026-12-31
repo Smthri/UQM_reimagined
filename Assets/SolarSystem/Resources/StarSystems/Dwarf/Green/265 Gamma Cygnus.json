@@ -1,0 +1,83 @@
+{
+  "id": 265,
+  "name": "Gamma Cygnus",
+  "x": 562,
+  "y": 4708,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2397,
+      "x": -2114,
+      "y": -1130,
+      "temperature": -120,
+      "ringClass": 1,
+      "seed": 4220975038,
+      "moons": [],
+      "surface": {
+        "gravity": 82,
+        "atmosphere": 0,
+        "radius": 82,
+        "mass": 56,
+        "distance": 468,
+        "temperature": -120,
+        "tilt": -8,
+        "rotation": 47990,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 94,
+            "y": 51,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 160,
+            "y": 42,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 96,
+            "y": 65,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 191,
+            "y": 12,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 71,
+            "y": 66,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 373.36
+    }
+  ]
+}

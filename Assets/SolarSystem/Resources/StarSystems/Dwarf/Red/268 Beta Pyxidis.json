@@ -1,0 +1,187 @@
+{
+  "id": 268,
+  "name": "Beta Pyxidis",
+  "x": 9000,
+  "y": 5000,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 356,
+      "x": -35,
+      "y": -355,
+      "temperature": -173,
+      "ringClass": 0,
+      "seed": 4271767517,
+      "moons": [],
+      "surface": {
+        "gravity": 20,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 2,
+        "distance": 70,
+        "temperature": -173,
+        "tilt": -26,
+        "rotation": 212,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 172,
+            "y": 18,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 69,
+            "y": 42,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 166,
+            "y": 36,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 102,
+            "y": 57,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 27,
+            "y": 29,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 84.36
+    },
+    {
+      "name": "Planet II",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4836,
+      "x": -474,
+      "y": -4813,
+      "temperature": -246,
+      "ringClass": 0,
+      "seed": 3979607590,
+      "moons": [],
+      "surface": {
+        "gravity": 39,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 3,
+        "distance": 945,
+        "temperature": -246,
+        "tilt": 30,
+        "rotation": 152,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 17,
+            "y": 45,
+            "type": 99,
+            "name": "Methane",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 36,
+            "y": 16,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 9,
+            "y": 55,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 155,
+            "y": 48,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 141,
+            "y": 41,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 33,
+            "y": 43,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 181,
+            "y": 58,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 37,
+            "y": 56,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 197,
+            "y": 50,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 15,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 645.49
+    }
+  ]
+}

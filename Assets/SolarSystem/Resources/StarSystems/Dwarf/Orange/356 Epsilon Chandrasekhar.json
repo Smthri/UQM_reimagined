@@ -1,0 +1,115 @@
+{
+  "id": 356,
+  "name": "Epsilon Chandrasekhar",
+  "x": 312,
+  "y": 6728,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7507,
+      "x": 7507,
+      "y": 0,
+      "temperature": -230,
+      "ringClass": 0,
+      "seed": 7507,
+      "moons": [],
+      "surface": {
+        "gravity": 109,
+        "atmosphere": 26,
+        "radius": 106,
+        "mass": 123,
+        "distance": 1466,
+        "temperature": -230,
+        "tilt": -13,
+        "rotation": 179,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 131,
+            "y": 37,
+            "type": 25,
+            "name": "Iron",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 228,
+            "y": 49,
+            "type": 25,
+            "name": "Iron",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 96,
+            "y": 48,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 107,
+            "y": 31,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 220,
+            "y": 31,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 183,
+            "y": 51,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 187,
+            "y": 9,
+            "type": 81,
+            "name": "Lead",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 109,
+            "y": 61,
+            "type": 81,
+            "name": "Lead",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 104,
+            "y": 34,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 5,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 909.6
+    }
+  ]
+}

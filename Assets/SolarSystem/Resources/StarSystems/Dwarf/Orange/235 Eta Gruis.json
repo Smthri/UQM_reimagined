@@ -1,0 +1,495 @@
+{
+  "id": 235,
+  "name": "Eta Gruis",
+  "x": 2479,
+  "y": 3958,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2171,
+      "x": 630,
+      "y": 2077,
+      "temperature": -192,
+      "ringClass": 0,
+      "seed": 136118902,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 3,
+        "distance": 424,
+        "temperature": -192,
+        "tilt": -46,
+        "rotation": 243,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 187,
+            "y": 22,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 217,
+            "y": 55,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 54,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 105,
+            "y": 18,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 151,
+            "y": 57,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 77,
+            "y": 28,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 27,
+            "y": 54,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 40,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 106,
+            "y": 36,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 112,
+            "y": 54,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 90,
+            "y": 57,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 31,
+            "y": 56,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 18,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 201,
+            "y": 35,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 24,
+            "y": 64,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 345.61
+    },
+    {
+      "name": "Planet II",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5765,
+      "x": 3202,
+      "y": 4793,
+      "temperature": -224,
+      "ringClass": 0,
+      "seed": 314117250,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Dust",
+          "typeId": 23,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 75,
+          "x": -67,
+          "y": 35,
+          "temperature": -224,
+          "ringClass": 0,
+          "seed": 2359229,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 20,
+            "radius": 32,
+            "mass": 2,
+            "distance": 1126,
+            "temperature": -224,
+            "tilt": 11,
+            "rotation": 216,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 227,
+                "y": 22,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 48,
+                "y": 49,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 1,
+                "category": 2
+              },
+              {
+                "x": 153,
+                "y": 24,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 7,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 246,
+        "atmosphere": 65535,
+        "radius": 1175,
+        "mass": 34067,
+        "distance": 1126,
+        "temperature": -224,
+        "tilt": -2,
+        "rotation": 146,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 740.31
+    },
+    {
+      "name": "Planet III",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7356,
+      "x": -4667,
+      "y": -5686,
+      "temperature": -230,
+      "ringClass": 0,
+      "seed": 3922390469,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 35,
+          "x": 27,
+          "y": -23,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 4293459995,
+          "surface": {
+            "gravity": 17,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 1,
+            "distance": 1437,
+            "temperature": -230,
+            "tilt": -5,
+            "rotation": 234,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 26,
+                "y": 27,
+                "type": 130,
+                "name": "Tzo Crystals",
+                "amount": 10,
+                "category": 7
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 55,
+          "x": -11,
+          "y": 53,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 3538933,
+          "surface": {
+            "gravity": 26,
+            "atmosphere": 188,
+            "radius": 25,
+            "mass": 2,
+            "distance": 1437,
+            "temperature": -230,
+            "tilt": 20,
+            "rotation": 199,
+            "weather": 1,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 81,
+                "y": 33,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 16,
+                "category": 2
+              },
+              {
+                "x": 21,
+                "y": 39,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 11,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIIc",
+          "type": "Radioactive",
+          "typeId": 7,
+          "size": 0,
+          "color": "Orange",
+          "shielded": false,
+          "radius": 95,
+          "x": -61,
+          "y": 73,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 4849603,
+          "surface": {
+            "gravity": 63,
+            "atmosphere": 0,
+            "radius": 33,
+            "mass": 7,
+            "distance": 1437,
+            "temperature": -230,
+            "tilt": 5,
+            "rotation": 281,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 150,
+                "y": 58,
+                "type": 86,
+                "name": "Francium",
+                "amount": 9,
+                "category": 6
+              },
+              {
+                "x": 189,
+                "y": 35,
+                "type": 86,
+                "name": "Francium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 165,
+                "y": 48,
+                "type": 86,
+                "name": "Francium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 178,
+                "y": 19,
+                "type": 86,
+                "name": "Francium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 141,
+                "y": 10,
+                "type": 87,
+                "name": "Radium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 35,
+                "y": 45,
+                "type": 87,
+                "name": "Radium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 214,
+                "y": 60,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 49,
+                "y": 48,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 15,
+                "category": 6
+              },
+              {
+                "x": 90,
+                "y": 34,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 202,
+                "y": 16,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 197,
+                "y": 46,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 14,
+                "category": 6
+              },
+              {
+                "x": 181,
+                "y": 14,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 10,
+                "category": 6
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 67,
+        "atmosphere": 65535,
+        "radius": 339,
+        "mass": 779,
+        "distance": 1437,
+        "temperature": -230,
+        "tilt": 6,
+        "rotation": 140,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 895.3
+    }
+  ]
+}

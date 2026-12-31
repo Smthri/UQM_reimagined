@@ -1,0 +1,67 @@
+{
+  "id": 64,
+  "name": "Gamma Arae",
+  "x": 9419,
+  "y": 942,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Yttric",
+      "typeId": 1,
+      "size": 0,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 5523,
+      "x": 5416,
+      "y": 1077,
+      "temperature": -147,
+      "ringClass": 1,
+      "seed": 70587688,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 26,
+        "radius": 26,
+        "mass": 3,
+        "distance": 1079,
+        "temperature": -147,
+        "tilt": -28,
+        "rotation": 289,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 181,
+            "y": 28,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 17,
+            "category": 4
+          },
+          {
+            "x": 26,
+            "y": 60,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 114,
+            "y": 49,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 715.95
+    }
+  ]
+}

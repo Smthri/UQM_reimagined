@@ -1,0 +1,377 @@
+{
+  "id": 206,
+  "name": "Alpha Vitalis",
+  "x": 3000,
+  "y": 3500,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 4160,
+      "x": 4160,
+      "y": 0,
+      "temperature": -128,
+      "ringClass": 1,
+      "seed": 4160,
+      "moons": [],
+      "surface": {
+        "gravity": 20,
+        "atmosphere": 216,
+        "radius": 35,
+        "mass": 2,
+        "distance": 813,
+        "temperature": -128,
+        "tilt": 31,
+        "rotation": 244,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 141,
+            "y": 15,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 144,
+            "y": 20,
+            "type": 22,
+            "name": "Goo Burger",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 64
+          },
+          {
+            "x": 218,
+            "y": 49,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 102,
+            "y": 40,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 200,
+            "y": 43,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 216,
+            "y": 29,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 40,
+            "y": 55,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 202,
+            "y": 53,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 44,
+            "y": 20,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          }
+        ]
+      },
+      "periodSeconds": 573.96
+    },
+    {
+      "name": "Planet II",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 4807,
+      "x": 4599,
+      "y": -1396,
+      "temperature": -138,
+      "ringClass": 1,
+      "seed": 4203483639,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Radioactive",
+          "typeId": 7,
+          "size": 0,
+          "color": "Orange",
+          "shielded": false,
+          "radius": 95,
+          "x": -95,
+          "y": 0,
+          "temperature": -138,
+          "ringClass": 1,
+          "seed": 65441,
+          "surface": {
+            "gravity": 59,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 5,
+            "distance": 939,
+            "temperature": -138,
+            "tilt": 30,
+            "rotation": 202,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 213,
+                "y": 24,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 9,
+                "category": 6
+              },
+              {
+                "x": 173,
+                "y": 58,
+                "type": 86,
+                "name": "Francium",
+                "amount": 6,
+                "category": 6
+              },
+              {
+                "x": 103,
+                "y": 41,
+                "type": 87,
+                "name": "Radium",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 211,
+                "y": 18,
+                "type": 87,
+                "name": "Radium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 97,
+                "y": 13,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 11,
+                "y": 27,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 52,
+                "y": 36,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 161,
+                "y": 48,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 91,
+                "y": 23,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 14,
+                "category": 6
+              },
+              {
+                "x": 10,
+                "y": 55,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 72,
+                "y": 44,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 36,
+                "y": 19,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 14,
+                "category": 6
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 16,
+                "y": 49,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 79,
+                "y": 20,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 72,
+                "y": 11,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 228,
+                "y": 50,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 35,
+                "y": 35,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              }
+            ]
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 175,
+        "atmosphere": 65535,
+        "radius": 876,
+        "mass": 13444,
+        "distance": 939,
+        "temperature": -138,
+        "tilt": 13,
+        "rotation": 155,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 642.46
+    },
+    {
+      "name": "Planet III",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 6888,
+      "x": 2635,
+      "y": 6363,
+      "temperature": -160,
+      "ringClass": 0,
+      "seed": 417008203,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 220,
+        "radius": 30,
+        "mass": 1,
+        "distance": 1345,
+        "temperature": -160,
+        "tilt": 11,
+        "rotation": 230,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 176,
+            "y": 47,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 6,
+            "category": 3
+          },
+          {
+            "x": 210,
+            "y": 60,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 12,
+            "category": 3
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 850.55
+    }
+  ]
+}

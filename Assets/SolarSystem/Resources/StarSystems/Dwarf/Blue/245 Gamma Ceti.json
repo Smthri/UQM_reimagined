@@ -1,0 +1,771 @@
+{
+  "id": 245,
+  "name": "Gamma Ceti",
+  "x": 3038,
+  "y": 4083,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 553,
+      "x": 550,
+      "y": -55,
+      "temperature": 130,
+      "ringClass": 3,
+      "seed": 4291363366,
+      "moons": [],
+      "surface": {
+        "gravity": 16,
+        "atmosphere": 212,
+        "radius": 29,
+        "mass": 1,
+        "distance": 108,
+        "temperature": 425,
+        "tilt": 12,
+        "rotation": 275,
+        "weather": 3,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 74,
+            "y": 14,
+            "type": 25,
+            "name": "Iron",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 232,
+            "y": 51,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 149,
+            "y": 49,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 130,
+            "y": 22,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 91,
+            "y": 49,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 111,
+            "y": 50,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 18,
+            "y": 50,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 104,
+            "y": 32,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 138,
+            "y": 58,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          }
+        ]
+      },
+      "periodSeconds": 118.94
+    },
+    {
+      "name": "Planet II",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2041,
+      "x": -963,
+      "y": 1799,
+      "temperature": -65,
+      "ringClass": 1,
+      "seed": 117963837,
+      "moons": [],
+      "surface": {
+        "gravity": 101,
+        "atmosphere": 204,
+        "radius": 101,
+        "mass": 103,
+        "distance": 399,
+        "temperature": -65,
+        "tilt": -13,
+        "rotation": 155,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 157,
+            "y": 40,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 64,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 72,
+            "y": 17,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 15,
+            "y": 17,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 207,
+            "y": 48,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 202,
+            "y": 27,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 47,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 134,
+            "y": 36,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 50,
+            "y": 20,
+            "type": 9,
+            "name": "Carousel Beast",
+            "amount": 10,
+            "hp": 15,
+            "attributes": 212
+          },
+          {
+            "x": 93,
+            "y": 53,
+            "type": 9,
+            "name": "Carousel Beast",
+            "amount": 10,
+            "hp": 15,
+            "attributes": 212
+          },
+          {
+            "x": 220,
+            "y": 40,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 133,
+            "y": 12,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 53,
+            "y": 51,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 154,
+            "y": 10,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 107,
+            "y": 28,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 96,
+            "y": 46,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 175,
+            "y": 61,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 231,
+            "y": 44,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 207,
+            "y": 66,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          }
+        ]
+      },
+      "periodSeconds": 329.36
+    },
+    {
+      "name": "Planet III",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3071,
+      "x": -3012,
+      "y": -600,
+      "temperature": -103,
+      "ringClass": 1,
+      "seed": 4255708220,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Noble",
+          "typeId": 17,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 75,
+          "x": 0,
+          "y": 75,
+          "temperature": -103,
+          "ringClass": 1,
+          "seed": 4915200,
+          "surface": {
+            "gravity": 10,
+            "atmosphere": 0,
+            "radius": 33,
+            "mass": 1,
+            "distance": 600,
+            "temperature": -103,
+            "tilt": -29,
+            "rotation": 203,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 102,
+                "y": 11,
+                "type": 9,
+                "name": "Neon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 99,
+                "y": 52,
+                "type": 85,
+                "name": "Radon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 81,
+                "y": 8,
+                "type": 85,
+                "name": "Radon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 75,
+                "y": 12,
+                "type": 17,
+                "name": "Argon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 148,
+                "y": 11,
+                "type": 17,
+                "name": "Argon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 188,
+                "y": 14,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 1,
+                "category": 3
+              },
+              {
+                "x": 120,
+                "y": 63,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 117,
+                "y": 50,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 183,
+                "y": 47,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 47,
+                "y": 64,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 83,
+                "y": 59,
+                "type": 1,
+                "name": "Helium",
+                "amount": 3,
+                "category": 0
+              },
+              {
+                "x": 118,
+                "y": 66,
+                "type": 1,
+                "name": "Helium",
+                "amount": 5,
+                "category": 0
+              },
+              {
+                "x": 25,
+                "y": 14,
+                "type": 1,
+                "name": "Helium",
+                "amount": 2,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 106,
+        "atmosphere": 0,
+        "radius": 101,
+        "mass": 108,
+        "distance": 600,
+        "temperature": -103,
+        "tilt": 10,
+        "rotation": 193,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 187,
+            "y": 30,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 153,
+            "y": 65,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 206,
+            "y": 34,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 58,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 202,
+            "y": 34,
+            "type": 30,
+            "name": "Gallium",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 452.97
+    },
+    {
+      "name": "Planet IV",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5100,
+      "x": -4241,
+      "y": -2834,
+      "temperature": -142,
+      "ringClass": 1,
+      "seed": 4109299567,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 1,
+        "distance": 996,
+        "temperature": -142,
+        "tilt": -34,
+        "rotation": 154,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 205,
+            "y": 56,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 160,
+            "y": 61,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 104,
+            "y": 39,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 111,
+            "y": 33,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 9,
+            "category": 1
+          },
+          {
+            "x": 64,
+            "y": 57,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 54,
+            "y": 24,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 18,
+            "y": 63,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 8,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 672.81
+    },
+    {
+      "name": "Planet V",
+      "type": "Oolite",
+      "typeId": 0,
+      "size": 0,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 5566,
+      "x": -2130,
+      "y": 5142,
+      "temperature": -147,
+      "ringClass": 1,
+      "seed": 337049518,
+      "moons": [],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 158,
+        "radius": 36,
+        "mass": 7,
+        "distance": 1087,
+        "temperature": -147,
+        "tilt": -5,
+        "rotation": 282,
+        "weather": 2,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 16,
+            "type": 67,
+            "name": "Erbium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 210,
+            "y": 22,
+            "type": 67,
+            "name": "Erbium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 208,
+            "y": 36,
+            "type": 67,
+            "name": "Erbium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 22,
+            "y": 11,
+            "type": 68,
+            "name": "Thulium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 35,
+            "y": 22,
+            "type": 68,
+            "name": "Thulium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 117,
+            "y": 19,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 73,
+            "y": 38,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 116,
+            "y": 25,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 10,
+            "category": 5
+          },
+          {
+            "x": 12,
+            "y": 66,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 9,
+            "category": 5
+          },
+          {
+            "x": 35,
+            "y": 55,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 7,
+            "category": 5
+          },
+          {
+            "x": 65,
+            "y": 29,
+            "type": 46,
+            "name": "Silver",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 62,
+            "y": 36,
+            "type": 46,
+            "name": "Silver",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 141,
+            "y": 60,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 126,
+            "y": 29,
+            "type": 46,
+            "name": "Silver",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 119,
+            "y": 58,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 90,
+            "y": 32,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 15,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 720.3
+    }
+  ]
+}

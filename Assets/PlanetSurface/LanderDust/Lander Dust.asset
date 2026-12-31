@@ -1,0 +1,466 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91d49510872f45b29075b934dd46570a, type: 3}
+  m_Name: Lander Dust
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.PlanetSurface.DustProfiles
+  shader: {fileID: 4800000, guid: 88de07ec4c4e49e2baae8f88d2a3e727, type: 3}
+  types:
+  - name: Oolite
+    grain: 5
+    powder: {r: 0.854902, g: 0.5843137, b: 0.9058824, a: 0.53}
+    flecks: {r: 1, g: 0.8588235, b: 0.7960784, a: 0.85}
+    spacing: 0.76
+    lifetime: 0.76
+    radius: 1.64
+    spread: 1.87
+    curl: 1.3
+  - name: Yttric
+    grain: 2
+    powder: {r: 0.4745098, g: 0.8470588, b: 0.9882353, a: 0.63}
+    flecks: {r: 0.6078431, g: 0.9254902, b: 1, a: 0.96}
+    spacing: 0.78
+    lifetime: 0.58
+    radius: 1.57
+    spread: 1.34
+    curl: 0.37
+  - name: Quasi-Degenerate
+    grain: 7
+    powder: {r: 0.6352941, g: 0.8470588, b: 0.4705882, a: 0.55}
+    flecks: {r: 0.2784314, g: 1, b: 0.8941176, a: 0.93}
+    spacing: 0.61
+    lifetime: 0.51
+    radius: 1.33
+    spread: 0.92
+    curl: 0.46
+  - name: Lanthanide
+    grain: 1
+    powder: {r: 1, g: 0.8941176, b: 0.6117647, a: 0.51}
+    flecks: {r: 0.9568627, g: 0.7686275, b: 1, a: 0.95}
+    spacing: 0.74
+    lifetime: 0.67
+    radius: 1.41
+    spread: 1.33
+    curl: 0.61
+  - name: Treasure
+    grain: 1
+    powder: {r: 0.7568627, g: 0.4980392, b: 0.2431373, a: 0.58}
+    flecks: {r: 1, g: 0.8705882, b: 0.4, a: 1}
+    spacing: 0.66
+    lifetime: 0.58
+    radius: 1.57
+    spread: 1.85
+    curl: 0.48
+  - name: Urea
+    grain: 0
+    powder: {r: 1, g: 0.9411765, b: 0.6901961, a: 0.62}
+    flecks: {r: 0.5843137, g: 0.3882353, b: 0.2117647, a: 0.83}
+    spacing: 0.59
+    lifetime: 0.82
+    radius: 1.93
+    spread: 1.91
+    curl: 1.21
+  - name: Metal
+    grain: 1
+    powder: {r: 0.772549, g: 0.7490196, b: 0.7607843, a: 0.6}
+    flecks: {r: 1, g: 0.8470588, b: 0.6078431, a: 0.94}
+    spacing: 0.79
+    lifetime: 0.52
+    radius: 1.5
+    spread: 2.04
+    curl: 0.24
+  - name: Radioactive
+    grain: 3
+    powder: {r: 0.6, g: 0.2941176, b: 0.4117647, a: 0.58}
+    flecks: {r: 0.8352941, g: 1, b: 0.4, a: 0.95}
+    spacing: 0.68
+    lifetime: 0.69
+    radius: 1.6
+    spread: 1.79
+    curl: 0.97
+  - name: Opalescent
+    grain: 6
+    powder: {r: 0.8235294, g: 1, b: 0.9568627, a: 0.46}
+    flecks: {r: 0.9960784, g: 0.9803922, b: 1, a: 0.96}
+    spacing: 0.82
+    lifetime: 0.74
+    radius: 1.42
+    spread: 2.12
+    curl: 0.63
+  - name: Cyanic
+    grain: 5
+    powder: {r: 0.345098, g: 0.7647059, b: 0.4823529, a: 0.61}
+    flecks: {r: 0.9490196, g: 1, b: 0.627451, a: 0.91}
+    spacing: 0.78
+    lifetime: 0.84
+    radius: 1.69
+    spread: 1.43
+    curl: 1.74
+  - name: Acid
+    grain: 4
+    powder: {r: 0.7803922, g: 0.9019608, b: 0.3568627, a: 0.56}
+    flecks: {r: 0.9607843, g: 1, b: 0.5372549, a: 0.97}
+    spacing: 0.71
+    lifetime: 0.62
+    radius: 1.47
+    spread: 2.31
+    curl: 0.88
+  - name: Alkali
+    grain: 4
+    powder: {r: 0.5529412, g: 0.9843137, b: 0.9372549, a: 0.56}
+    flecks: {r: 0.9254902, g: 1, b: 0.972549, a: 0.94}
+    spacing: 0.84
+    lifetime: 0.69
+    radius: 1.59
+    spread: 1.67
+    curl: 1.33
+  - name: Halide
+    grain: 2
+    powder: {r: 0.9372549, g: 0.9176471, b: 0.8039216, a: 0.6}
+    flecks: {r: 0.7803922, g: 0.5607843, b: 0.2941176, a: 0.92}
+    spacing: 0.65
+    lifetime: 0.76
+    radius: 1.62
+    spread: 1.98
+    curl: 0.55
+  - name: Green
+    grain: 5
+    powder: {r: 0.93, g: 0.87, b: 0.48, a: 0.62}
+    flecks: {r: 1, g: 0.9568627, b: 0.7098039, a: 0.91}
+    spacing: 0.82
+    lifetime: 0.77
+    radius: 1.98
+    spread: 2.35
+    curl: 1.82
+  - name: Copper
+    grain: 1
+    powder: {r: 0.6, g: 0.95, b: 0.9, a: 0.6}
+    flecks: {r: 1, g: 0.6470588, b: 0.4627451, a: 1}
+    spacing: 0.71
+    lifetime: 0.66
+    radius: 1.38
+    spread: 1.78
+    curl: 0.76
+  - name: Carbide
+    grain: 0
+    powder: {r: 0.4745098, g: 0.3254902, b: 0.3843137, a: 0.62}
+    flecks: {r: 0.2, g: 0.1372549, b: 0.2078431, a: 0.96}
+    spacing: 0.65
+    lifetime: 0.63
+    radius: 1.43
+    spread: 2.08
+    curl: 0.35
+  - name: Ultramarine
+    grain: 2
+    powder: {r: 0.6078431, g: 0.6862745, b: 1, a: 0.56}
+    flecks: {r: 0.3764706, g: 0.9686275, b: 1, a: 0.94}
+    spacing: 0.78
+    lifetime: 0.86
+    radius: 1.63
+    spread: 1.87
+    curl: 1.1
+  - name: Noble
+    grain: 6
+    powder: {r: 0.6117647, g: 0.8823529, b: 1, a: 0.44}
+    flecks: {r: 0.9647059, g: 0.9882353, b: 1, a: 0.91}
+    spacing: 0.88
+    lifetime: 0.78
+    radius: 1.54
+    spread: 1.53
+    curl: 1.39
+  - name: Azure
+    grain: 4
+    powder: {r: 0.6941176, g: 0.6705882, b: 0.9960784, a: 0.52}
+    flecks: {r: 0.6901961, g: 0.9647059, b: 1, a: 0.98}
+    spacing: 0.69
+    lifetime: 0.74
+    radius: 1.75
+    spread: 2.45
+    curl: 0.97
+  - name: Chondrite
+    grain: 0
+    powder: {r: 0.7254902, g: 0.572549, b: 0.745098, a: 0.59}
+    flecks: {r: 0.945098, g: 0.8313725, b: 0.7019608, a: 0.88}
+    spacing: 0.68
+    lifetime: 0.57
+    radius: 1.39
+    spread: 2.35
+    curl: 0.26
+  - name: Purple
+    grain: 5
+    powder: {r: 0.9294118, g: 0.5137255, b: 0.7529412, a: 0.56}
+    flecks: {r: 1, g: 0.8784314, b: 0.9137255, a: 0.96}
+    spacing: 0.73
+    lifetime: 0.81
+    radius: 1.78
+    spread: 1.72
+    curl: 1.66
+  - name: Super-Dense
+    grain: 7
+    powder: {r: 0.3019608, g: 0.254902, b: 0.4235294, a: 0.72}
+    flecks: {r: 0.9647059, g: 0.7568627, b: 0.9960784, a: 0.92}
+    spacing: 0.52
+    lifetime: 0.42
+    radius: 1.44
+    spread: 1.07
+    curl: 0.23
+  - name: Pellucid
+    grain: 2
+    powder: {r: 0.5098039, g: 0.5960784, b: 0.9058824, a: 0.57}
+    flecks: {r: 0.9921569, g: 0.7411765, b: 1, a: 0.96}
+    spacing: 0.86
+    lifetime: 0.89
+    radius: 1.69
+    spread: 2.18
+    curl: 0.81
+  - name: Dust
+    grain: 0
+    powder: {r: 0.945098, g: 0.6862745, b: 0.4705882, a: 0.67}
+    flecks: {r: 1, g: 0.8941176, b: 0.7098039, a: 0.89}
+    spacing: 0.54
+    lifetime: 0.92
+    radius: 2.22
+    spread: 2.58
+    curl: 1.36
+  - name: Crimson
+    grain: 0
+    powder: {r: 0.9529412, g: 0.4901961, b: 0.4941176, a: 0.6}
+    flecks: {r: 1, g: 0.8705882, b: 0.7843137, a: 0.93}
+    spacing: 0.69
+    lifetime: 0.75
+    radius: 1.88
+    spread: 1.66
+    curl: 1.17
+  - name: Cimmerian
+    grain: 3
+    powder: {r: 0.427451, g: 0.2588235, b: 0.4156863, a: 0.6}
+    flecks: {r: 0.9960784, g: 0.4705882, b: 0.7803922, a: 0.95}
+    spacing: 0.76
+    lifetime: 0.63
+    radius: 1.53
+    spread: 2.16
+    curl: 0.32
+  - name: Infrared
+    grain: 3
+    powder: {r: 0.8509804, g: 0.4039216, b: 0.2235294, a: 0.57}
+    flecks: {r: 1, g: 0.6313725, b: 0.2745098, a: 0.98}
+    spacing: 0.67
+    lifetime: 0.71
+    radius: 1.76
+    spread: 1.47
+    curl: 1.23
+  - name: Selenic
+    grain: 0
+    powder: {r: 0.8156863, g: 0.8352941, b: 0.7882353, a: 0.61}
+    flecks: {r: 0.9647059, g: 0.9647059, b: 0.8941176, a: 0.9}
+    spacing: 0.64
+    lifetime: 0.68
+    radius: 1.65
+    spread: 1.85
+    curl: 0.31
+  - name: Auric
+    grain: 1
+    powder: {r: 1, g: 0.945098, b: 0.6313725, a: 0.62}
+    flecks: {r: 1, g: 0.9843137, b: 0.8156863, a: 1}
+    spacing: 0.62
+    lifetime: 0.73
+    radius: 1.55
+    spread: 1.37
+    curl: 0.82
+  - name: Fluorescent
+    grain: 6
+    powder: {r: 0.9568627, g: 0.5176471, b: 0.8078431, a: 0.56}
+    flecks: {r: 1, g: 0.945098, b: 1, a: 0.98}
+    spacing: 0.72
+    lifetime: 0.65
+    radius: 1.68
+    spread: 1.92
+    curl: 1.28
+  - name: Ultraviolet
+    grain: 2
+    powder: {r: 0.5764706, g: 0.4431373, b: 0.9176471, a: 0.55}
+    flecks: {r: 1, g: 0.5294118, b: 0.9294118, a: 0.99}
+    spacing: 0.76
+    lifetime: 0.79
+    radius: 1.52
+    spread: 1.61
+    curl: 1.48
+  - name: Plutonic
+    grain: 1
+    powder: {r: 1, g: 0.7411765, b: 0.3882353, a: 0.59}
+    flecks: {r: 0.454902, g: 0.2, b: 0.1960784, a: 0.91}
+    spacing: 0.58
+    lifetime: 0.62
+    radius: 1.79
+    spread: 1.71
+    curl: 0.85
+  - name: Rainbow
+    grain: 6
+    powder: {r: 0.9686275, g: 0.8313725, b: 1, a: 0.48}
+    flecks: {r: 1, g: 1, b: 1, a: 1}
+    spacing: 0.56
+    lifetime: 0.85
+    radius: 1.48
+    spread: 2.46
+    curl: 1.93
+  - name: Shattered
+    grain: 3
+    powder: {r: 0.5058824, g: 0.4862745, b: 0.5333333, a: 0.67}
+    flecks: {r: 1, g: 0.4470588, b: 0.2039216, a: 0.98}
+    spacing: 0.59
+    lifetime: 0.59
+    radius: 1.53
+    spread: 2.68
+    curl: 0.41
+  - name: Sapphire
+    grain: 2
+    powder: {r: 0.4431373, g: 0.6156863, b: 0.972549, a: 0.55}
+    flecks: {r: 0.6117647, g: 1, b: 1, a: 1}
+    spacing: 0.62
+    lifetime: 0.68
+    radius: 1.39
+    spread: 2.31
+    curl: 0.43
+  - name: Organic
+    grain: 5
+    powder: {r: 1, g: 0.8078431, b: 0.5333333, a: 0.62}
+    flecks: {r: 0.9843137, g: 0.9137255, b: 0.4666667, a: 0.94}
+    spacing: 0.71
+    lifetime: 0.87
+    radius: 1.81
+    spread: 2.09
+    curl: 1.95
+  - name: Xenolithic
+    grain: 0
+    powder: {r: 0.6941176, g: 0.9254902, b: 0.9254902, a: 0.53}
+    flecks: {r: 0.2078431, g: 0.3882353, b: 0.5137255, a: 0.96}
+    spacing: 0.79
+    lifetime: 0.59
+    radius: 1.59
+    spread: 2.18
+    curl: 0.64
+  - name: Redux
+    grain: 0
+    powder: {r: 0.8627451, g: 0.772549, b: 0.4666667, a: 0.61}
+    flecks: {r: 0.7254902, g: 0.9843137, b: 0.6941176, a: 0.91}
+    spacing: 0.62
+    lifetime: 0.72
+    radius: 1.69
+    spread: 1.96
+    curl: 0.9
+  - name: Primordial
+    grain: 5
+    powder: {r: 0.3607843, g: 0.9019608, b: 0.6039216, a: 0.54}
+    flecks: {r: 0.772549, g: 1, b: 0.4509804, a: 0.96}
+    spacing: 0.61
+    lifetime: 0.91
+    radius: 1.88
+    spread: 1.62
+    curl: 2.08
+  - name: Emerald
+    grain: 2
+    powder: {r: 0.46, g: 0.99, b: 0.77, a: 0.64}
+    flecks: {r: 0.9843137, g: 1, b: 0.6509804, a: 1}
+    spacing: 0.68
+    lifetime: 0.63
+    radius: 1.46
+    spread: 2.49
+    curl: 0.35
+  - name: Chlorine
+    grain: 4
+    powder: {r: 0.7960784, g: 0.8823529, b: 0.3019608, a: 0.64}
+    flecks: {r: 1, g: 0.7411765, b: 0.2823529, a: 0.95}
+    spacing: 0.58
+    lifetime: 0.82
+    radius: 1.93
+    spread: 1.74
+    curl: 1.59
+  - name: Magnetic
+    grain: 7
+    powder: {r: 0.55, g: 0.6, b: 0.7, a: 0.65}
+    flecks: {r: 1, g: 0.9529412, b: 0.4313725, a: 0.99}
+    spacing: 0.57
+    lifetime: 0.61
+    radius: 1.39
+    spread: 1.86
+    curl: 0.55
+  - name: Water
+    grain: 4
+    powder: {r: 0.5764706, g: 0.9019608, b: 1, a: 0.51}
+    flecks: {r: 0.9294118, g: 1, b: 1, a: 1}
+    spacing: 0.54
+    lifetime: 0.73
+    radius: 1.68
+    spread: 2.78
+    curl: 1.08
+  - name: Telluric
+    grain: 0
+    powder: {r: 0.8588235, g: 0.6862745, b: 0.4745098, a: 0.63}
+    flecks: {r: 0.9529412, g: 0.8862745, b: 0.6745098, a: 0.97}
+    spacing: 0.65
+    lifetime: 0.79
+    radius: 1.82
+    spread: 2.25
+    curl: 1.29
+  - name: Hydrocarbon
+    grain: 4
+    powder: {r: 0.4862745, g: 0.4196078, b: 0.745098, a: 0.62}
+    flecks: {r: 0.9098039, g: 0.6078431, b: 0.9372549, a: 0.95}
+    spacing: 0.72
+    lifetime: 0.89
+    radius: 1.68
+    spread: 1.26
+    curl: 1.52
+  - name: Iodine
+    grain: 5
+    powder: {r: 0.6, g: 0.545098, b: 0.827451, a: 0.55}
+    flecks: {r: 0.5686275, g: 1, b: 0.8039216, a: 0.91}
+    spacing: 0.82
+    lifetime: 0.83
+    radius: 1.89
+    spread: 2.27
+    curl: 1.58
+  - name: Vinylogous
+    grain: 7
+    powder: {r: 0.9764706, g: 0.7333333, b: 0.8078431, a: 0.57}
+    flecks: {r: 0.6980392, g: 0.4627451, b: 0.7803922, a: 0.94}
+    spacing: 0.75
+    lifetime: 0.77
+    radius: 1.72
+    spread: 1.59
+    curl: 1.22
+  - name: Ruby
+    grain: 2
+    powder: {r: 0.9686275, g: 0.4196078, b: 0.5137255, a: 0.55}
+    flecks: {r: 1, g: 0.9137255, b: 0.9254902, a: 1}
+    spacing: 0.6
+    lifetime: 0.66
+    radius: 1.34
+    spread: 2.06
+    curl: 0.46
+  - name: Magma
+    grain: 3
+    powder: {r: 0.4196078, g: 0.3215686, b: 0.3882353, a: 0.69}
+    flecks: {r: 1, g: 0.6196078, b: 0.1960784, a: 1}
+    spacing: 0.53
+    lifetime: 0.77
+    radius: 1.88
+    spread: 2.32
+    curl: 1.11
+  - name: Maroon
+    grain: 0
+    powder: {r: 0.8509804, g: 0.5803922, b: 0.4666667, a: 0.65}
+    flecks: {r: 1, g: 0.6078431, b: 0.3176471, a: 0.96}
+    spacing: 0.68
+    lifetime: 0.72
+    radius: 1.76
+    spread: 2.01
+    curl: 0.79

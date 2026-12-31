@@ -1,0 +1,410 @@
+{
+  "id": 145,
+  "name": "Theta Persei",
+  "x": 9375,
+  "y": 2416,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Copper",
+      "typeId": 14,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1056,
+      "x": 497,
+      "y": -932,
+      "temperature": -41,
+      "ringClass": 2,
+      "seed": 4233888241,
+      "moons": [],
+      "surface": {
+        "gravity": 41,
+        "atmosphere": 24,
+        "radius": 28,
+        "mass": 3,
+        "distance": 206,
+        "temperature": -41,
+        "tilt": 29,
+        "rotation": 22607,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 165,
+            "y": 9,
+            "type": 28,
+            "name": "Copper",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 199,
+            "y": 36,
+            "type": 28,
+            "name": "Copper",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 143,
+            "y": 20,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 176,
+            "y": 31,
+            "type": 28,
+            "name": "Copper",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 147,
+            "y": 37,
+            "type": 28,
+            "name": "Copper",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 191,
+            "y": 45,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 225,
+            "y": 17,
+            "type": 28,
+            "name": "Copper",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 196.99
+    },
+    {
+      "name": "Planet II",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1857,
+      "x": -876,
+      "y": 1637,
+      "temperature": -99,
+      "ringClass": 1,
+      "seed": 107347092,
+      "moons": [],
+      "surface": {
+        "gravity": 28,
+        "atmosphere": 158,
+        "radius": 29,
+        "mass": 2,
+        "distance": 363,
+        "temperature": -99,
+        "tilt": -18,
+        "rotation": 251,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 110,
+            "y": 39,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 16,
+            "category": 4
+          },
+          {
+            "x": 18,
+            "y": 22,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 45,
+            "y": 21,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 26,
+            "y": 51,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 210,
+            "y": 60,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 16,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 85,
+            "y": 36,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 137,
+            "y": 32,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 109,
+            "y": 49,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 209,
+            "y": 34,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 201,
+            "y": 13,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          },
+          {
+            "x": 190,
+            "y": 14,
+            "type": 16,
+            "name": "Merry Whumpet",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 57
+          }
+        ]
+      },
+      "periodSeconds": 305.96
+    },
+    {
+      "name": "Planet III",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2855,
+      "x": -2019,
+      "y": 2018,
+      "temperature": -133,
+      "ringClass": 1,
+      "seed": 132315165,
+      "moons": [],
+      "surface": {
+        "gravity": 27,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 2,
+        "distance": 558,
+        "temperature": -133,
+        "tilt": 7,
+        "rotation": 294,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 93,
+            "y": 52,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 161,
+            "y": 66,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 99,
+            "y": 37,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 37,
+            "y": 51,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 63,
+            "y": 54,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 63,
+            "y": 24,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 159,
+            "y": 42,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 427.92
+    },
+    {
+      "name": "Planet IV",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4041,
+      "x": -1905,
+      "y": -3564,
+      "temperature": -155,
+      "ringClass": 0,
+      "seed": 4061460623,
+      "moons": [],
+      "surface": {
+        "gravity": 29,
+        "atmosphere": 24,
+        "radius": 29,
+        "mass": 2,
+        "distance": 789,
+        "temperature": -155,
+        "tilt": 0,
+        "rotation": 229,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 230,
+            "y": 52,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 37,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 18,
+            "y": 48,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 150,
+            "y": 30,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 53,
+            "y": 41,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 35,
+            "y": 20,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 43,
+            "y": 20,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 157,
+            "y": 56,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 11,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 561.11
+    }
+  ]
+}

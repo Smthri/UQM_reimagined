@@ -1,0 +1,51 @@
+{
+  "id": 326,
+  "name": "Alpha Orionis",
+  "x": 1902,
+  "y": 6065,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6910,
+      "x": 5745,
+      "y": -3839,
+      "temperature": -183,
+      "ringClass": 0,
+      "seed": 4043380337,
+      "moons": [],
+      "surface": {
+        "gravity": 22,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 3,
+        "distance": 1350,
+        "temperature": -183,
+        "tilt": -16,
+        "rotation": 292,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 233,
+            "y": 41,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 7,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 852.67
+    }
+  ]
+}

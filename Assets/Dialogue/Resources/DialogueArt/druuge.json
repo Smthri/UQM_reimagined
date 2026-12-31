@@ -1,0 +1,134 @@
+{
+  "ambient": [
+    {
+      "start": 5,
+      "count": 4,
+      "flags": 1,
+      "rate": 0.075,
+      "jitter": 0.0,
+      "restart": 0.075,
+      "variance": 0.0,
+      "mask": 0
+    },
+    {
+      "start": 9,
+      "count": 4,
+      "flags": 1,
+      "rate": 0.075,
+      "jitter": 0.0,
+      "restart": 0.075,
+      "variance": 0.0,
+      "mask": 0
+    },
+    {
+      "start": 13,
+      "count": 6,
+      "flags": 1,
+      "rate": 0.075,
+      "jitter": 0.0,
+      "restart": 0.075,
+      "variance": 0.0,
+      "mask": 0
+    },
+    {
+      "start": 19,
+      "count": 3,
+      "flags": 1,
+      "rate": 0.05,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 22,
+      "count": 3,
+      "flags": 4,
+      "rate": 0.08333333333333333,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 25,
+      "count": 3,
+      "flags": 4,
+      "rate": 0.08333333333333333,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 28,
+      "count": 3,
+      "flags": 4,
+      "rate": 0.08333333333333333,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 31,
+      "count": 2,
+      "flags": 1,
+      "rate": 0.08333333333333333,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 33,
+      "count": 7,
+      "flags": 9,
+      "rate": 0.08333333333333333,
+      "jitter": 0.0,
+      "restart": 7.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 40,
+      "count": 4,
+      "flags": 1,
+      "rate": 0.3,
+      "jitter": 0.0,
+      "restart": 0.3,
+      "variance": 0.0,
+      "mask": 0
+    },
+    {
+      "start": 44,
+      "count": 4,
+      "flags": 1,
+      "rate": 0.2,
+      "jitter": 0.0,
+      "restart": 0.2,
+      "variance": 0.0,
+      "mask": 0
+    }
+  ],
+  "transition": {
+    "start": 0,
+    "count": 0,
+    "flags": 0,
+    "rate": 0.0,
+    "jitter": 0.0,
+    "restart": 0.0,
+    "variance": 0.0,
+    "mask": 0
+  },
+  "talk": {
+    "start": 1,
+    "count": 4,
+    "flags": 0,
+    "rate": 0.06666666666666667,
+    "jitter": 0.06666666666666667,
+    "restart": 0.08333333333333333,
+    "variance": 0.08333333333333333,
+    "mask": 0
+  }
+}

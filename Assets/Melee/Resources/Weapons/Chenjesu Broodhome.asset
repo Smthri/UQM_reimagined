@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ab4d9d2ea15624833c322669f349f1, type: 3}
+  m_Name: Chenjesu Broodhome
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Melee.ShipWeapons
+  key: broodhome
+  primary:
+    cost: 5
+    interval: 1
+    speed: 384
+    lifetime: 900
+    damage: 6
+    hitPoints: 10
+    radius: 5
+    aiRange: 580
+  secondary:
+    cost: 30
+    interval: 1
+    speed: 192
+    lifetime: 99999
+    damage: 0
+    hitPoints: 3
+    radius: 8.5
+    launchRadius: 7
+    count: 4
+    drain: 10
+    impulse: 65
+    period: 15
+    turnRate: 340
+  extras:
+  - speed: 384
+    lifetime: 10
+    damage: 2
+    hitPoints: 1
+    radius: 2
+    count: 8

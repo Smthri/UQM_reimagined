@@ -1,0 +1,630 @@
+{
+  "id": 45,
+  "name": "Organon",
+  "x": 6858,
+  "y": 577,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "MYCON_TRAP",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1039,
+      "x": -398,
+      "y": -960,
+      "temperature": -39,
+      "ringClass": 2,
+      "seed": 4264820545,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 75,
+          "x": -48,
+          "y": 57,
+          "temperature": -39,
+          "ringClass": 2,
+          "seed": 3801040,
+          "surface": {
+            "gravity": 16,
+            "atmosphere": 192,
+            "radius": 28,
+            "mass": 1,
+            "distance": 203,
+            "temperature": 7,
+            "tilt": -25,
+            "rotation": 169,
+            "weather": 2,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 103,
+                "y": 10,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 52,
+                "y": 65,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 52,
+                "y": 25,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 197,
+                "y": 47,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 6,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 22,
+                "y": 31,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 8,
+                "y": 24,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 155,
+                "y": 8,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 66,
+                "y": 53,
+                "type": 2,
+                "name": "Splort Wort",
+                "amount": 3,
+                "hp": 1,
+                "attributes": 64
+              },
+              {
+                "x": 114,
+                "y": 25,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 44,
+                "y": 34,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 54,
+                "y": 14,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 221,
+                "y": 65,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 157,
+                "y": 11,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              },
+              {
+                "x": 161,
+                "y": 38,
+                "type": 21,
+                "name": "Bug-Eyed Bait",
+                "amount": 4,
+                "hp": 2,
+                "attributes": 89
+              }
+            ]
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 98,
+        "atmosphere": 200,
+        "radius": 96,
+        "mass": 91,
+        "distance": 203,
+        "temperature": 35,
+        "tilt": 19,
+        "rotation": 223,
+        "weather": 3,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 158,
+            "y": 22,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 194.51
+    },
+    {
+      "name": "Planet II",
+      "type": "Plutonic",
+      "typeId": 31,
+      "size": 1,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 3111,
+      "x": 3095,
+      "y": 304,
+      "temperature": -138,
+      "ringClass": 1,
+      "seed": 19926039,
+      "moons": [],
+      "surface": {
+        "gravity": 127,
+        "atmosphere": 216,
+        "radius": 87,
+        "mass": 97,
+        "distance": 608,
+        "temperature": -138,
+        "tilt": 4,
+        "rotation": 270,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 186,
+            "y": 22,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 182,
+            "y": 63,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 66,
+            "y": 8,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 214,
+            "y": 44,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 229,
+            "y": 22,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 174,
+            "y": 11,
+            "type": 4,
+            "name": "Boron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 192,
+            "y": 8,
+            "type": 4,
+            "name": "Boron",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 222,
+            "y": 26,
+            "type": 4,
+            "name": "Boron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 108,
+            "y": 43,
+            "type": 4,
+            "name": "Boron",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 223,
+            "y": 42,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 109,
+            "y": 28,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 29,
+            "y": 37,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 36,
+            "y": 15,
+            "type": 86,
+            "name": "Francium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 39,
+            "y": 33,
+            "type": 86,
+            "name": "Francium",
+            "amount": 8,
+            "category": 6
+          },
+          {
+            "x": 18,
+            "y": 46,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 9,
+            "y": 52,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 119,
+            "y": 46,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 210,
+            "y": 21,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 72,
+            "y": 20,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 6,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 457.56
+    },
+    {
+      "name": "Planet III",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3912,
+      "x": -2767,
+      "y": -2767,
+      "temperature": -153,
+      "ringClass": 0,
+      "seed": 4113691953,
+      "moons": [],
+      "surface": {
+        "gravity": 24,
+        "atmosphere": 0,
+        "radius": 25,
+        "mass": 2,
+        "distance": 764,
+        "temperature": -153,
+        "tilt": -2,
+        "rotation": 166,
+        "weather": 0,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 82,
+            "y": 36,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 27,
+            "y": 60,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 158,
+            "y": 49,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 547.09
+    },
+    {
+      "name": "Planet IV",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5774,
+      "x": -4801,
+      "y": -3208,
+      "temperature": -174,
+      "ringClass": 0,
+      "seed": 4084788543,
+      "moons": [],
+      "surface": {
+        "gravity": 69,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 8,
+        "distance": 1128,
+        "temperature": -174,
+        "tilt": -19,
+        "rotation": 33089,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 126,
+            "y": 33,
+            "type": 86,
+            "name": "Francium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 77,
+            "y": 61,
+            "type": 86,
+            "name": "Francium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 12,
+            "y": 23,
+            "type": 87,
+            "name": "Radium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 223,
+            "y": 14,
+            "type": 87,
+            "name": "Radium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 149,
+            "y": 43,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 198,
+            "y": 39,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 170,
+            "y": 39,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 147,
+            "y": 56,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 12,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 741.21
+    },
+    {
+      "name": "Planet V",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6592,
+      "x": 6465,
+      "y": 1285,
+      "temperature": -181,
+      "ringClass": 0,
+      "seed": 84220225,
+      "moons": [],
+      "surface": {
+        "gravity": 27,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 2,
+        "distance": 1288,
+        "temperature": -181,
+        "tilt": -39,
+        "rotation": 221,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 184,
+            "y": 8,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 177,
+            "y": 42,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 56,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 9,
+            "y": 65,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 16,
+            "y": 32,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 44,
+            "y": 57,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 34,
+            "y": 44,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 821.9
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": 280,
+  "name": "Epsilon Cassiopeiae",
+  "x": 3994,
+  "y": 5185,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Ruby",
+      "typeId": 47,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 3280,
+      "x": 639,
+      "y": -3217,
+      "temperature": -241,
+      "ringClass": 0,
+      "seed": 4084138623,
+      "moons": [],
+      "surface": {
+        "gravity": 55,
+        "atmosphere": 0,
+        "radius": 92,
+        "mass": 47,
+        "distance": 641,
+        "temperature": -241,
+        "tilt": -11,
+        "rotation": 49969,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 119,
+            "y": 37,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 70,
+            "y": 16,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 11,
+            "y": 58,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 143,
+            "y": 61,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 60,
+            "y": 32,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 101,
+            "y": 66,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 72,
+            "y": 16,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 140,
+            "y": 66,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 78,
+            "y": 13,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 10,
+            "category": 7
+          },
+          {
+            "x": 84,
+            "y": 17,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 7,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 476.84
+    },
+    {
+      "name": "Planet II",
+      "type": "Dust",
+      "typeId": 23,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 5954,
+      "x": -5926,
+      "y": 583,
+      "temperature": -249,
+      "ringClass": 0,
+      "seed": 38267098,
+      "moons": [],
+      "surface": {
+        "gravity": 16,
+        "atmosphere": 26,
+        "radius": 27,
+        "mass": 1,
+        "distance": 1163,
+        "temperature": -249,
+        "tilt": -16,
+        "rotation": 260,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 54,
+            "y": 9,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 37,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 183,
+            "y": 11,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 161,
+            "y": 52,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 218,
+            "y": 52,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 10,
+            "y": 21,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 759.17
+    }
+  ]
+}

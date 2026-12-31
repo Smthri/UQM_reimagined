@@ -1,0 +1,532 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6075350eed3953b7a12a620bfbc860d8, type: 3}
+  m_Name: vux
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Dialogue.DialogueBook
+  portrait: vux
+  music: {fileID: 8300000, guid: 63dc55ab374f5ddfb8156dc6adc2cf36, type: 3}
+  phrases:
+  - id: "ZEX_HELLO_1"
+    english: {fileID: 4900000, guid: f12dadc878fae814d80ea3acd62cfbe1, type: 3}
+    russian: {fileID: 4900000, guid: 4b3a2d3ba8422b84e9a1c7793dad4be2, type: 3}
+    voice: {fileID: 8300000, guid: 388fe5458b3282f49b5b5a9a24ec6a79, type: 3}
+    intervals: "4456,10074,6119,7801,6780,4747"
+  - id: "ZEX_HELLO_2"
+    english: {fileID: 4900000, guid: 6f84007da3d56fb4cb96064efab9bab7, type: 3}
+    russian: {fileID: 4900000, guid: 082c9c9286f90d04b92bdbea188ba87b, type: 3}
+    voice: {fileID: 8300000, guid: fa0e4efb1997190449ce3fd18e79af13, type: 3}
+    intervals: "6900,3134,5358,3285"
+  - id: "ZEX_HELLO_3"
+    english: {fileID: 4900000, guid: e180bcd6968312d468632a764a50b430, type: 3}
+    russian: {fileID: 4900000, guid: 66123cc9a1e9a8447af113672f3cfb9d, type: 3}
+    voice: {fileID: 8300000, guid: 463b93f728494724695746407959b84e, type: 3}
+    intervals: "2544"
+  - id: "ZEX_HELLO_4"
+    english: {fileID: 4900000, guid: 87940f61c2271804c97c160156565599, type: 3}
+    russian: {fileID: 4900000, guid: 7c1ba57efe7b7b24eae73a4fb06888a4, type: 3}
+    voice: {fileID: 8300000, guid: b3885a5f170ba9445bebe0cfa6df7afc, type: 3}
+    russianVoice: {fileID: 8300000, guid: 016363b383800c24090820ae97056835, type: 3}
+    intervals: ""
+  - id: "FIGHT_OR_TRADE_1"
+    english: {fileID: 4900000, guid: c9cc3b1bbf94ab14eb7123a7ea964875, type: 3}
+    russian: {fileID: 4900000, guid: af831b68560d47b438dc066a19a444fd, type: 3}
+    voice: {fileID: 8300000, guid: a628b67f6892a4a4da09cc730a7cce11, type: 3}
+    russianVoice: {fileID: 8300000, guid: 0999f74630796a5499ec579ae6a31f56, type: 3}
+    intervals: ""
+  - id: "FIGHT_OR_TRADE_2"
+    english: {fileID: 4900000, guid: 3e712e33c2c2c4e459616f9668e7b61a, type: 3}
+    russian: {fileID: 4900000, guid: 5fecb9a5aac6c6243965520aa057379a, type: 3}
+    voice: {fileID: 8300000, guid: 18cccc3d60e0a9d4596d1570a1ca59cf, type: 3}
+    intervals: "4035"
+  - id: "what_you_do_here"
+    english: {fileID: 4900000, guid: cac3ce09fd5ff264d8bb759bc8d36254, type: 3}
+    russian: {fileID: 4900000, guid: e721ff30b8ad2db43b5b8ab4ea20e052, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "MY_MENAGERIE"
+    english: {fileID: 4900000, guid: a3a98a0ddc50d8e4ba926c68faad7433, type: 3}
+    russian: {fileID: 4900000, guid: 0bc10976c5041f546ad0c6d4cab7eafd, type: 3}
+    voice: {fileID: 8300000, guid: d145b506bcc752d458bf1f45d69ddc25, type: 3}
+    intervals: "5838,1352,4136,3845,4907,2845,2353"
+  - id: "what_about_menagerie"
+    english: {fileID: 4900000, guid: 1c8ef2a7174c0d84fa07342b19bb1462, type: 3}
+    russian: {fileID: 4900000, guid: 02b0cb0169c6e964e9bba700487db12d, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NEED_NEW_CREATURE"
+    english: {fileID: 4900000, guid: 8156856153700d4458d7cd16561ffcec, type: 3}
+    russian: {fileID: 4900000, guid: cdd8b463debb5604993331bce1fd9de0, type: 3}
+    voice: {fileID: 8300000, guid: 99fd7a83634177549bfa2422dfcfa458, type: 3}
+    intervals: "6399,7521,4957,4937,5188,3205,7240,3495,6860"
+  - id: "what_about_creature"
+    english: {fileID: 4900000, guid: 4986ece652625724ea64596967eefe96, type: 3}
+    russian: {fileID: 4900000, guid: ecebc2da68a93504f9ee6674ae518037, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "ABOUT_CREATURE"
+    english: {fileID: 4900000, guid: 5e72d96c99c28d3418a49f74547b2d5e, type: 3}
+    russian: {fileID: 4900000, guid: 283e1983e97c17a4cafd8dcf39842880, type: 3}
+    voice: {fileID: 8300000, guid: f82349a3810a71945a2db0a4b4b3cf72, type: 3}
+    intervals: "4006,4126,1923,4797,4326,4236,4216,6710,7360,3195,4797,2984"
+  - id: "about_creature_again"
+    english: {fileID: 4900000, guid: 23a438d2c8da9b94b8b84b7cf25e7c47, type: 3}
+    russian: {fileID: 4900000, guid: c7f2b8cc7f1939f42b6766414ef748ae, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "CREATURE_AGAIN"
+    english: {fileID: 4900000, guid: c14b0806bdddaa746a9c11e7372d5f28, type: 3}
+    russian: {fileID: 4900000, guid: 4df47cc1f7ef9374a89ee98ca3d88147, type: 3}
+    voice: {fileID: 8300000, guid: 15bf793358e4f4d4ebbd95c56fa738d0, type: 3}
+    intervals: "4486,4457,7090,6820,3625,5268,3144"
+  - id: "i_have_beast"
+    english: {fileID: 4900000, guid: 4ec1ae1f86161ea419f499e5c7782055, type: 3}
+    russian: {fileID: 4900000, guid: 4fc5b42fb92bf7c45b431b3ea719ca74, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "GIVE_BEAST"
+    english: {fileID: 4900000, guid: 391801ace8b0c344d90b66f71d1246b2, type: 3}
+    russian: {fileID: 4900000, guid: c7ed6b3d2553a7642aaa3bbbcf40abd0, type: 3}
+    voice: {fileID: 8300000, guid: 17f7471c584452f49867fd1cfc73ac61, type: 3}
+    intervals: "8853,4987,4446"
+  - id: "ok_take_beast"
+    english: {fileID: 4900000, guid: 010f935b323df3646be7b564610ad0fa, type: 3}
+    russian: {fileID: 4900000, guid: f21d78f223dc5214fb9238fb443d4d8c, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "FOOL_AIEE0"
+    english: {fileID: 4900000, guid: f5ddb74321e6c294fac745637e8c1006, type: 3}
+    russian: {fileID: 4900000, guid: 79ef6dd6205dfb84cb562fcb99aa0447, type: 3}
+    voice: {fileID: 8300000, guid: 97ddb994e14893b43a2c3796a392ab54, type: 3}
+    intervals: "6192,2039,5607,6740,7278,6789,6258,5339,5559,6359"
+  - id: "FOOL_AIEE1"
+    english: {fileID: 4900000, guid: 6e5dba5a7493162438d559e08197415f, type: 3}
+    russian: {fileID: 4900000, guid: 3b3a9bf2b5fb88740832ab6b80b06bc8, type: 3}
+    voice: {fileID: 8300000, guid: b7e7ce351ab56f447813c8c5c769c12c, type: 3}
+    intervals: "3865,2684,3936,2794,5818,4096,5558,6219,5187,1102"
+  - id: "why_trust_1"
+    english: {fileID: 4900000, guid: baf77b00933ed834bbd9b441edfcbbe7, type: 3}
+    russian: {fileID: 4900000, guid: 39dd546b6b4ff274a9315171df64b226, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "TRUST_1"
+    english: {fileID: 4900000, guid: ee796f2dd9cdecc44b0924e3d997b97f, type: 3}
+    russian: {fileID: 4900000, guid: b2e94d10a66b5b249853038dcb1a4001, type: 3}
+    voice: {fileID: 8300000, guid: 33ee8288cb2178d48a9502645629af98, type: 3}
+    intervals: "5848"
+  - id: "why_trust_2"
+    english: {fileID: 4900000, guid: bba22773e89fec8438a5c6b03debcf5e, type: 3}
+    russian: {fileID: 4900000, guid: 3cfd2b6e2f03d8f4c95b47f31760269c, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "TRUST_2"
+    english: {fileID: 4900000, guid: 6c09e60d8c702e244974d5668c400294, type: 3}
+    russian: {fileID: 4900000, guid: 3640e2bde1ceb474d9e087f9a1cbee9f, type: 3}
+    voice: {fileID: 8300000, guid: 710ffdc66631b1e4f995625ac737cf1d, type: 3}
+    intervals: "4426,5969"
+  - id: "why_trust_3"
+    english: {fileID: 4900000, guid: 1d30bf9f4bcd9cd4a86a8b5770dd2512, type: 3}
+    russian: {fileID: 4900000, guid: 90f753047dfd4804e9cc693c499bb8a2, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "TRUST_3"
+    english: {fileID: 4900000, guid: b059dad2acfc8b64abfe4f03f56c966a, type: 3}
+    russian: {fileID: 4900000, guid: 914c4b796119eb34ba00103be78ece73, type: 3}
+    voice: {fileID: 8300000, guid: a2155f43529183144801d666365c996a, type: 3}
+    intervals: "3725,3505,4217,4065,3025,4676,5178"
+  - id: "why_dont_you_attack"
+    english: {fileID: 4900000, guid: 368a0e76be727394691e53f438d024ec, type: 3}
+    russian: {fileID: 4900000, guid: 66ba7468b4389814b8f65582f75f9b96, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "LIKE_YOU"
+    english: {fileID: 4900000, guid: f5bbf3445bbdc1541a1c707cc1a96e22, type: 3}
+    russian: {fileID: 4900000, guid: bda69cae5cdc8734cbdab085211b7b97, type: 3}
+    voice: {fileID: 8300000, guid: ec98e262f869a024a93b70229961ed31, type: 3}
+    intervals: "5868"
+  - id: "why_like_me"
+    english: {fileID: 4900000, guid: 1ee51307e211bfe4ba89ce4e044cfdb5, type: 3}
+    russian: {fileID: 4900000, guid: 3eaf123a57b02f441b38b4e768b3cb0b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "LIKE_BECAUSE"
+    english: {fileID: 4900000, guid: 5b6722267475cf8478409f3403c51610, type: 3}
+    russian: {fileID: 4900000, guid: d98dc7eaa5bef4d4fa28c18c747977cb, type: 3}
+    voice: {fileID: 8300000, guid: 0e795ad9307945c4188d5559e22e7b88, type: 3}
+    intervals: "5178,4426,2714,6279,6509,4667,6319,5017,2884,8202,6910,4006"
+  - id: "are_you_a_pervert"
+    english: {fileID: 4900000, guid: 1c2dec454d942ce4aba10748bb2f4a40, type: 3}
+    russian: {fileID: 4900000, guid: 1149c3b057213f74fbf83937142cf344, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "CALL_ME_WHAT_YOU_WISH"
+    english: {fileID: 4900000, guid: 5a413b467de527d4d8134c56f38cdaca, type: 3}
+    russian: {fileID: 4900000, guid: 39f7e56257bf83b49b18cd0e366c62c5, type: 3}
+    voice: {fileID: 8300000, guid: c9c78be9d7653904fa8cdc12aacb9b4b, type: 3}
+    intervals: "3545,4467,4957,5969,6469,5668,6810,7180,4697"
+  - id: "take_by_force"
+    english: {fileID: 4900000, guid: b47c46b8ce01762479f1bc2d674c723c, type: 3}
+    russian: {fileID: 4900000, guid: 83c452fde7dcc364b80edfc735424233, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "PRECURSOR_DEVICE"
+    english: {fileID: 4900000, guid: 9894fe78535785247a3333844c9ad694, type: 3}
+    russian: {fileID: 4900000, guid: 26b1a15ec290f964cbc344c551ab55b8, type: 3}
+    voice: {fileID: 8300000, guid: a1ffc0345cda9144fa6b145e6f9bdbf0, type: 3}
+    intervals: "5458,2664,4727,6890,4056,4296,4727,5748,3385,3795,6209,6319,4907,7110,4327,2573"
+  - id: "regardless"
+    english: {fileID: 4900000, guid: 045eac32df3e73a4595ca2ee73ab1cba, type: 3}
+    russian: {fileID: 4900000, guid: a98b744e0dc248341ae827a6e91fd881, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "THEN_FIGHT"
+    english: {fileID: 4900000, guid: 0c854602d7f358a40a077381a01c9357, type: 3}
+    russian: {fileID: 4900000, guid: 94a004334f0e00a43a55f5fb3a6ee50e, type: 3}
+    voice: {fileID: 8300000, guid: 171fcb13c16240d4fa8f86b1bc67d81c, type: 3}
+    intervals: ""
+  - id: "you_lied"
+    english: {fileID: 4900000, guid: 52560d54acc939741aec13217d7283ef, type: 3}
+    russian: {fileID: 4900000, guid: 98ef5642a280d2d42a1cf62aaa884329, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "YUP_LIED"
+    english: {fileID: 4900000, guid: 79730595480072a47a9a7914d54070a5, type: 3}
+    russian: {fileID: 4900000, guid: cdd9bf85ba8add74287af7e892f2106c, type: 3}
+    voice: {fileID: 8300000, guid: 83707c5a14b6fc5489600c12ce10eec5, type: 3}
+    intervals: "2003,5738,4998"
+  - id: "kill_you"
+    english: {fileID: 4900000, guid: beb636a68c4fbb646920e4dc22d6df6e, type: 3}
+    russian: {fileID: 4900000, guid: 4bed9d5486547ea4ea08fc34374eb80b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "FIGHT_AGAIN"
+    english: {fileID: 4900000, guid: 5c3cbf3e4f891ff4ba635ab9938c25c5, type: 3}
+    russian: {fileID: 4900000, guid: f6a9ce5c24e80984d82ebb796c1383ad, type: 3}
+    voice: {fileID: 8300000, guid: 2ac4c26b34ec73e41af03a6dac1cbb7f, type: 3}
+    intervals: "4286,7711,3395"
+  - id: "bye_zex"
+    english: {fileID: 4900000, guid: 8fa31c421ea20824a9748456db12492a, type: 3}
+    russian: {fileID: 4900000, guid: 349c7d523a663f54787dbe20e6d6023f, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "GOODBYE_ZEX"
+    english: {fileID: 4900000, guid: c126c441d0093ca4298f43955ce33447, type: 3}
+    russian: {fileID: 4900000, guid: b9c4fb3f38ff8874e8a5e6ee5b12ee6d, type: 3}
+    voice: {fileID: 8300000, guid: bb14200187960b24d9f0d7d876c21dbe, type: 3}
+    intervals: ""
+  - id: "HOMEWORLD_HELLO_1"
+    english: {fileID: 4900000, guid: 91ad509863123004baae0fd62ce445fd, type: 3}
+    russian: {fileID: 4900000, guid: 3bd56d547213a1745899d831c5fff9ca, type: 3}
+    voice: {fileID: 8300000, guid: b727bdafbb618a1429b7b5e6eb3e4281, type: 3}
+    intervals: "5427,6280,5548"
+  - id: "HOMEWORLD_HELLO_2"
+    english: {fileID: 4900000, guid: 22a0eac677ba2ac419882964660ee266, type: 3}
+    russian: {fileID: 4900000, guid: fd1756bcba244644f96d4a312b806377, type: 3}
+    voice: {fileID: 8300000, guid: d2d9bcdf340a4e446910eb81f2d4bb89, type: 3}
+    intervals: "6169,5477,6620,5978,3746"
+  - id: "HOMEWORLD_HELLO_3"
+    english: {fileID: 4900000, guid: a562dd715b68d094d81e993ec7980f94, type: 3}
+    russian: {fileID: 4900000, guid: 476742267190c4745af2525773c845a6, type: 3}
+    voice: {fileID: 8300000, guid: e54d3aef9222d414ea149e1160f8f01b, type: 3}
+    intervals: "4987,4066,4457,2954"
+  - id: "HOMEWORLD_HELLO_4"
+    english: {fileID: 4900000, guid: 2bdf4c5c08ffd42409a6fbc22ecd7b46, type: 3}
+    russian: {fileID: 4900000, guid: 1c3b1f7031dcb1645bb648286217ce3e, type: 3}
+    voice: {fileID: 8300000, guid: 5ad36af6060145a409a39be319157b51, type: 3}
+    intervals: "7771,5368"
+  - id: "SPACE_HELLO_1"
+    english: {fileID: 4900000, guid: e46f8b6f8cc07b942bd047f4e144fa93, type: 3}
+    russian: {fileID: 4900000, guid: 7003e0cab7547dd489dbec608bee5c69, type: 3}
+    voice: {fileID: 8300000, guid: 89c4e2045ce155f45b2613e48a132e45, type: 3}
+    intervals: "6179,3144"
+  - id: "SPACE_HELLO_2"
+    english: {fileID: 4900000, guid: 356cb9798955bdf4ca6204a0cda6552e, type: 3}
+    russian: {fileID: 4900000, guid: 2630f0f89fac5b2409b7091b9917e7a9, type: 3}
+    voice: {fileID: 8300000, guid: 2966388e01c1f58498b30069ee0b57ec, type: 3}
+    intervals: "6309,6300,6158"
+  - id: "SPACE_HELLO_3"
+    english: {fileID: 4900000, guid: 6e4971fa6c64e8e478ecf7d31dd3869f, type: 3}
+    russian: {fileID: 4900000, guid: 018bab9f86c962f46a0529eaa0efe6dd, type: 3}
+    voice: {fileID: 8300000, guid: 607bf96577ae76641bc913f331447b2a, type: 3}
+    intervals: "4206,4576,4266,4397"
+  - id: "SPACE_HELLO_4"
+    english: {fileID: 4900000, guid: b1db16362c267ae41bde16a7a5efec41, type: 3}
+    russian: {fileID: 4900000, guid: 55e7a98428056f042bb4f044812b8e23, type: 3}
+    voice: {fileID: 8300000, guid: 57c77f00d08e79745b5c95275692d79e, type: 3}
+    intervals: "5488,3144"
+  - id: "kill_you_squids_1"
+    english: {fileID: 4900000, guid: 6e03b6c5ad6764847a105a05f887bf61, type: 3}
+    russian: {fileID: 4900000, guid: 3699a6f6f9caa5446b0468391d27f58b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "kill_you_squids_2"
+    english: {fileID: 4900000, guid: 055de2461955299499e10f7987f0b845, type: 3}
+    russian: {fileID: 4900000, guid: 0bdf3da28681339448283eff20e19ec2, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "kill_you_squids_3"
+    english: {fileID: 4900000, guid: d4db5a699a3dc134c9a951baccb671b7, type: 3}
+    russian: {fileID: 4900000, guid: d230001ab4292c1419db1b8d48523a68, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "kill_you_squids_4"
+    english: {fileID: 4900000, guid: a83f4292576cae3428f15c47906abb06, type: 3}
+    russian: {fileID: 4900000, guid: 58fe7bf362eec6749b39ba365d15e643, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "WE_FIGHT"
+    english: {fileID: 4900000, guid: 21145b296aee4cf439e935208ba4af1d, type: 3}
+    russian: {fileID: 4900000, guid: 8399ba6c0265a1c418e153e9232d4e4f, type: 3}
+    voice: {fileID: 8300000, guid: 282b54816b334d240b4eed52bf277527, type: 3}
+    intervals: ""
+  - id: "why_so_mean"
+    english: {fileID: 4900000, guid: bbad7138b280ed34aba4654ccdd88bfb, type: 3}
+    russian: {fileID: 4900000, guid: bc444fc92d8ba35438726089abc4fd99, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "URQUAN_SLAVES"
+    english: {fileID: 4900000, guid: 1fdabc6e922bf5645b34e4d56b50a8da, type: 3}
+    russian: {fileID: 4900000, guid: ee77db3a3fd44ff4ab1356a155f3e201, type: 3}
+    voice: {fileID: 8300000, guid: 90549d397312197498b4ac95fe0ac08f, type: 3}
+    intervals: "3905,2634,4627,4586,3575,4917,3255,2974,1813"
+  - id: "deeper_reason"
+    english: {fileID: 4900000, guid: 9e2e5b0ee7de1b049bb545eb44ce5ee8, type: 3}
+    russian: {fileID: 4900000, guid: a9a646e3578a142409db56445cdffea6, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "OLD_INSULT"
+    english: {fileID: 4900000, guid: bf063ac621aed904ca437f9dce4a3189, type: 3}
+    russian: {fileID: 4900000, guid: fc6bdfe16b277d24d96a0b40730ed652, type: 3}
+    voice: {fileID: 8300000, guid: 5917a286506f3ac4586bff0193a93f17, type: 3}
+    intervals: "2003,4126,1302,5578,4406,6780,6820,6369"
+  - id: "if_we_apologize"
+    english: {fileID: 4900000, guid: 801fabca04bcc9347bdd6d1b0edf1a64, type: 3}
+    russian: {fileID: 4900000, guid: da275b439e6c87c438dddbf5e1dc068a, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "PROBABLY_NOT"
+    english: {fileID: 4900000, guid: 5e90b2d1e13d0ac4eaf27d31a21d5d3f, type: 3}
+    russian: {fileID: 4900000, guid: 112509573a384354d897c817a4cb9a6d, type: 3}
+    voice: {fileID: 8300000, guid: b07e0fb2c95f1dc40bacb6a765788d06, type: 3}
+    intervals: "6239,4877"
+  - id: "try_any_way"
+    english: {fileID: 4900000, guid: 05503bef4b9c763419bcf6171d51eb71, type: 3}
+    russian: {fileID: 4900000, guid: 0d4a0a1b05484094c99100337268895f, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOPE"
+    english: {fileID: 4900000, guid: 621d4d3a705a7b0488782d4481dfb93f, type: 3}
+    russian: {fileID: 4900000, guid: 56e759fb140bc9341bc9710cf798174e, type: 3}
+    voice: {fileID: 8300000, guid: 2deadbf4916cb894689ebaa272769ef6, type: 3}
+    intervals: "4987"
+  - id: "APOLOGIZE_IN_SPACE"
+    english: {fileID: 4900000, guid: 75f9705bfdd591b4f923bcd65d8db3cf, type: 3}
+    russian: {fileID: 4900000, guid: 1281eac4f98fe594dbb09e3c5448dc4c, type: 3}
+    voice: {fileID: 8300000, guid: 12efd2929f5710d479dbb27617390870, type: 3}
+    intervals: "4727,3155,5327"
+  - id: "apology_1"
+    english: {fileID: 4900000, guid: 43a1a2cb62cc8ad4d895f1ffa3fcd29c, type: 3}
+    russian: {fileID: 4900000, guid: 6d059ecef9b2dd94189f425cfebf5c97, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_1"
+    english: {fileID: 4900000, guid: cacac0b092bc58d469877d2a6500f0db, type: 3}
+    russian: {fileID: 4900000, guid: 8d123479913def24c9bfe304ba0f88b2, type: 3}
+    voice: {fileID: 8300000, guid: 90d3e1f29f7e50e43b72533c861e2187, type: 3}
+    intervals: ""
+  - id: "apology_2"
+    english: {fileID: 4900000, guid: 0c67af188957bbe4da353d00c897db6b, type: 3}
+    russian: {fileID: 4900000, guid: 22746ce89ca43944e8bafc5b8aee147b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_2"
+    english: {fileID: 4900000, guid: 33af7ec2902b17b498e06c47930f30a8, type: 3}
+    russian: {fileID: 4900000, guid: 8a3e6fe2998cfc943878d129f576abc2, type: 3}
+    voice: {fileID: 8300000, guid: d133f6ca78ed8564980d5a36abdbc972, type: 3}
+    intervals: ""
+  - id: "apology_3"
+    english: {fileID: 4900000, guid: 2995d34703be56d46955092bf485237a, type: 3}
+    russian: {fileID: 4900000, guid: 37c389a06a5978f46b4961fef06be571, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_3"
+    english: {fileID: 4900000, guid: 25f0c998cba81ca44a4b9b668758bcad, type: 3}
+    russian: {fileID: 4900000, guid: eb66448351c4ce44fbf0c291861e6aa1, type: 3}
+    voice: {fileID: 8300000, guid: 3ec96159ad9215c48b2a85e64a4b3ebb, type: 3}
+    intervals: ""
+  - id: "apology_4"
+    english: {fileID: 4900000, guid: ab48554bef7f4384183be4551211605d, type: 3}
+    russian: {fileID: 4900000, guid: 93e4f5d10e59fb64f91a9e6b43a4d2ab, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_4"
+    english: {fileID: 4900000, guid: 381716c7a3607664e877f4599fb5231a, type: 3}
+    russian: {fileID: 4900000, guid: 66a9a1e5b5f24434983b984f64c43f10, type: 3}
+    voice: {fileID: 8300000, guid: 098b56ebf54599048bd1d6eeaabf3b68, type: 3}
+    russianVoice: {fileID: 8300000, guid: 7c4401267b2060f4a8b4b851f4e3de80, type: 3}
+    intervals: ""
+  - id: "apology_5"
+    english: {fileID: 4900000, guid: ab09200c388961248aa7f9c48adbece9, type: 3}
+    russian: {fileID: 4900000, guid: dd1c822374ee24c4d8fcc299a599360b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_5"
+    english: {fileID: 4900000, guid: de73d342395ffda46ae2dc5567b0b26b, type: 3}
+    russian: {fileID: 4900000, guid: 455f3b67c8fc09348bdfb8cd50803d9f, type: 3}
+    voice: {fileID: 8300000, guid: 700e960642dcf1643a81bd04888eb40d, type: 3}
+    intervals: ""
+  - id: "apology_6"
+    english: {fileID: 4900000, guid: ebdaf02699bf0d74d9e4b78331178e60, type: 3}
+    russian: {fileID: 4900000, guid: ce57efc220dce9c4b98a240f09c4ffb7, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_6"
+    english: {fileID: 4900000, guid: a14558381b5441344a1ed15b3771f367, type: 3}
+    russian: {fileID: 4900000, guid: 1653b88337c9d384c9cac7f201e5bae4, type: 3}
+    voice: {fileID: 8300000, guid: 16b392918f89b504f968579dc69eb5f6, type: 3}
+    intervals: ""
+  - id: "apology_7"
+    english: {fileID: 4900000, guid: 958256e9f4ba5274a82b9fe75d8ace78, type: 3}
+    russian: {fileID: 4900000, guid: 5e7759faad7e8b14bbb7d1e02f7df23e, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_7"
+    english: {fileID: 4900000, guid: 776fe6404cf29854bba161c884349adc, type: 3}
+    russian: {fileID: 4900000, guid: 18a3ac7443c8dc94982aef263d4fbe9b, type: 3}
+    voice: {fileID: 8300000, guid: 6ae33d5e7197c37489b485e9bcabee7f, type: 3}
+    intervals: "4536,1562"
+  - id: "apology_8"
+    english: {fileID: 4900000, guid: 56a948dfac87d374cb7734aa6d19d2af, type: 3}
+    russian: {fileID: 4900000, guid: 55cc5a11c10c9c94990d73bd7b7862e0, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_8"
+    english: {fileID: 4900000, guid: 1c7da86ea5e158e45825e4faec785d57, type: 3}
+    russian: {fileID: 4900000, guid: de5c90f2c0f5422429b6644f0f590264, type: 3}
+    voice: {fileID: 8300000, guid: 0f227c9ebd26837479e4296d5bc74443, type: 3}
+    intervals: "2023,4557"
+  - id: "apology_9"
+    english: {fileID: 4900000, guid: 8b428c1a8aaf607458102f0caa4d5d17, type: 3}
+    russian: {fileID: 4900000, guid: 5c17fecbec0072246b71c6ecee2befba, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NOT_ACCEPTED_9"
+    english: {fileID: 4900000, guid: 1794c9a7187d3de41b48222ca81a6746, type: 3}
+    russian: {fileID: 4900000, guid: 42598c15391c02b47a1d58bc36245f75, type: 3}
+    voice: {fileID: 8300000, guid: d75854ecbe81af24a823fb18125c4ebf, type: 3}
+    intervals: "4327"
+  - id: "apology_10"
+    english: {fileID: 4900000, guid: 2987d0b21d1f45c4ca0fb88edaefd542, type: 3}
+    russian: {fileID: 4900000, guid: 3ed38c5806cdf35448727789a4758ced, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "TRUTH"
+    english: {fileID: 4900000, guid: 5e8f5d63836189c4f8ccd907d89164db, type: 3}
+    russian: {fileID: 4900000, guid: 833fadb651918ec4e8c16fc8facfeccf, type: 3}
+    voice: {fileID: 8300000, guid: 28a27c0d189788b4aa4a132b6b5a12d4, type: 3}
+    intervals: "7270,4897,8092,4096,5107,6570,9533,5128,4867,4676,6930,3305,4326,7251"
+  - id: "whats_up_hostile"
+    english: {fileID: 4900000, guid: d7af36ab37b01204e981d5c3acb1e8ef, type: 3}
+    russian: {fileID: 4900000, guid: 9525501dd2b07b1448b09e572cd2115e, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "GENERAL_INFO_HOSTILE_1"
+    english: {fileID: 4900000, guid: 049fc355ab466cb4192a165d58714bce, type: 3}
+    russian: {fileID: 4900000, guid: d7c04c1ad0d504f498c604f56a56e67d, type: 3}
+    voice: {fileID: 8300000, guid: 46a2d61745672ce4e9d37fee5813a8a2, type: 3}
+    intervals: "4917,1402,6500"
+  - id: "GENERAL_INFO_HOSTILE_2"
+    english: {fileID: 4900000, guid: 72964709ec35df14aadeffd23ef9979a, type: 3}
+    russian: {fileID: 4900000, guid: 9781c7dd4efb3594b8620d9cf5740126, type: 3}
+    voice: {fileID: 8300000, guid: 758d437da622e2e4ebd4a480c8317347, type: 3}
+    intervals: "3605"
+  - id: "GENERAL_INFO_HOSTILE_3"
+    english: {fileID: 4900000, guid: 185f746fe8624b54887d3664b7905ed2, type: 3}
+    russian: {fileID: 4900000, guid: ceb8a2cdb006d604091cafd75a9495ac, type: 3}
+    voice: {fileID: 8300000, guid: 9970d52eaead84648b9d16046091cfc0, type: 3}
+    russianVoice: {fileID: 8300000, guid: eb0b1454fa61e1a468ec04e601809137, type: 3}
+    intervals: ""
+  - id: "GENERAL_INFO_HOSTILE_4"
+    english: {fileID: 4900000, guid: efa54dfd560151c42ae1ffd9a92b796e, type: 3}
+    russian: {fileID: 4900000, guid: af55a1f2e418aea40b9c4a5428ebfed1, type: 3}
+    voice: {fileID: 8300000, guid: ef2dd2c7e68398a4da404d6a61fae785, type: 3}
+    intervals: "4446"
+  - id: "cant_we_be_friends_1"
+    english: {fileID: 4900000, guid: 1b078ce859316344b83b6120e6d375e4, type: 3}
+    russian: {fileID: 4900000, guid: 5af0c2c54ef10224d869d2fdd86c5185, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NEVER_UGLY_HUMANS_1"
+    english: {fileID: 4900000, guid: 5be0d7e47c024794b935597438be1d2d, type: 3}
+    russian: {fileID: 4900000, guid: d537c630d4449904dbaeecfa95ec1fc5, type: 3}
+    voice: {fileID: 8300000, guid: 2d42a15c22ab87440bc591ea8ca581b4, type: 3}
+    intervals: "4226,3185"
+  - id: "cant_we_be_friends_2"
+    english: {fileID: 4900000, guid: c2224b43e4751ff498b8fa772c37e52f, type: 3}
+    russian: {fileID: 4900000, guid: 8df556947d071874eb5fa2f43f3356a3, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NEVER_UGLY_HUMANS_2"
+    english: {fileID: 4900000, guid: 8502df4b0fd2dee4190e787b9ad86ce3, type: 3}
+    russian: {fileID: 4900000, guid: dcd5bc819e6e7d741a7623244b607adb, type: 3}
+    voice: {fileID: 8300000, guid: c80c4b470672dd24db807f1e7cffc12f, type: 3}
+    intervals: "2834,1863,2553,3575,3225"
+  - id: "cant_we_be_friends_3"
+    english: {fileID: 4900000, guid: 0314a82e0034c684babd4b29682ff8af, type: 3}
+    russian: {fileID: 4900000, guid: f5b2e0f92b5484846b744547c90aec33, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NEVER_UGLY_HUMANS_3"
+    english: {fileID: 4900000, guid: 79a22cf6fdceba24e8edd391adca7484, type: 3}
+    russian: {fileID: 4900000, guid: ec93c0df65e3bbf48995738c889e056b, type: 3}
+    voice: {fileID: 8300000, guid: 4369400a7fe91224080a83fdfc9a6b67, type: 3}
+    intervals: "4777,7962,3835"
+  - id: "cant_we_be_friends_4"
+    english: {fileID: 4900000, guid: e5823117416c9b847974c92a367a5685, type: 3}
+    russian: {fileID: 4900000, guid: 7f830a38536078c42b695659b13e1083, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "NEVER_UGLY_HUMANS_4"
+    english: {fileID: 4900000, guid: 30891e0712fb7474d9f35dd425ad4e8a, type: 3}
+    russian: {fileID: 4900000, guid: cbd81d9108244a049b6b5f9253d3185f, type: 3}
+    voice: {fileID: 8300000, guid: 80ef27b218ddcb34b8360147a92e9ce4, type: 3}
+    intervals: "5247,6109"
+  - id: "bye_hostile_space"
+    english: {fileID: 4900000, guid: dc76e13be6f75fe4ba004831ca8def64, type: 3}
+    russian: {fileID: 4900000, guid: aab858965bb763d4bbc702ec36acec6b, type: 3}
+    voice: {fileID: 0}
+    intervals: ""
+  - id: "GOODBYE_AND_DIE_HOSTILE_SPACE_1"
+    english: {fileID: 4900000, guid: bfe5a29769753314f8a366b1a67bc110, type: 3}
+    russian: {fileID: 4900000, guid: 2bd723d6001cfb345a552034ddaa82bc, type: 3}
+    voice: {fileID: 8300000, guid: 3c3f9d0367e99284c912c0f453383c79, type: 3}
+    intervals: "3305"
+  - id: "GOODBYE_AND_DIE_HOSTILE_SPACE_2"
+    english: {fileID: 4900000, guid: 6b434d61787fab2408ffe8ffc328d37a, type: 3}
+    russian: {fileID: 4900000, guid: 14588c9825d505b43925f87e9aa53741, type: 3}
+    voice: {fileID: 8300000, guid: df0a89a68d97c9649871ad601b7fbb4c, type: 3}
+    intervals: "3005"
+  - id: "GOODBYE_AND_DIE_HOSTILE_SPACE_3"
+    english: {fileID: 4900000, guid: 7d2575cab7783d44cb6ecb2946c79add, type: 3}
+    russian: {fileID: 4900000, guid: 1c3ff08b3657f3d48b2e7bff5a300f2f, type: 3}
+    voice: {fileID: 8300000, guid: f964ba028f92ef746b229b2bf792f24c, type: 3}
+    intervals: ""
+  - id: "GOODBYE_AND_DIE_HOSTILE_SPACE_4"
+    english: {fileID: 4900000, guid: 970f54af9cf62af4492cef2649c4f68a, type: 3}
+    russian: {fileID: 4900000, guid: b506a174f9a24d74e8448793a14e5d31, type: 3}
+    voice: {fileID: 8300000, guid: 404dd8d591a4cea43bbaf5c36f6d102c, type: 3}
+    russianVoice: {fileID: 8300000, guid: fa5da13719963554f8da63963ac1fbc6, type: 3}
+    intervals: ""
+  - id: "OUT_TAKES"
+    english: {fileID: 4900000, guid: 642e7a615d615ba44b23aa111491b341, type: 3}
+    russian: {fileID: 4900000, guid: 03465cb727d05bc4e8b14499575edbd5, type: 3}
+    voice: {fileID: 0}
+    intervals: "4000,2500,4000,4000,6000"

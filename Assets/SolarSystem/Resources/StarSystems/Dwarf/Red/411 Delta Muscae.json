@@ -1,0 +1,337 @@
+{
+  "id": 411,
+  "name": "Delta Muscae",
+  "x": 1395,
+  "y": 8041,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2183,
+      "x": -1030,
+      "y": 1925,
+      "temperature": -233,
+      "ringClass": 0,
+      "seed": 126221306,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 2,
+        "distance": 426,
+        "temperature": -233,
+        "tilt": -24,
+        "rotation": 154,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 194,
+            "y": 11,
+            "type": 9,
+            "name": "Neon",
+            "amount": 3,
+            "category": 3
+          },
+          {
+            "x": 70,
+            "y": 61,
+            "type": 9,
+            "name": "Neon",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 119,
+            "y": 61,
+            "type": 9,
+            "name": "Neon",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 13,
+            "y": 50,
+            "type": 17,
+            "name": "Argon",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 221,
+            "y": 9,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 49,
+            "y": 53,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 3,
+            "category": 3
+          },
+          {
+            "x": 13,
+            "y": 22,
+            "type": 1,
+            "name": "Helium",
+            "amount": 4,
+            "category": 0
+          },
+          {
+            "x": 215,
+            "y": 54,
+            "type": 1,
+            "name": "Helium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 88,
+            "y": 50,
+            "type": 1,
+            "name": "Helium",
+            "amount": 7,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 347.1
+    },
+    {
+      "name": "Planet II",
+      "type": "Dust",
+      "typeId": 23,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 3465,
+      "x": 675,
+      "y": -3399,
+      "temperature": -242,
+      "ringClass": 0,
+      "seed": 4072211107,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 30,
+        "radius": 37,
+        "mass": 3,
+        "distance": 677,
+        "temperature": -242,
+        "tilt": 25,
+        "rotation": 193,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 131,
+            "y": 34,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 25,
+            "y": 64,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 15,
+            "y": 13,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 138,
+            "y": 59,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 3,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 497.69
+    },
+    {
+      "name": "Planet III",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 7706,
+      "x": -3633,
+      "y": -6796,
+      "temperature": -252,
+      "ringClass": 0,
+      "seed": 3849646543,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Ultramarine",
+          "typeId": 16,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": -4,
+          "y": 34,
+          "temperature": -252,
+          "ringClass": 0,
+          "seed": 2293756,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 218,
+            "radius": 34,
+            "mass": 1,
+            "distance": 1505,
+            "temperature": -252,
+            "tilt": -24,
+            "rotation": 236,
+            "weather": 1,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 167,
+                "y": 9,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 13,
+                "category": 3
+              },
+              {
+                "x": 125,
+                "y": 13,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 12,
+                "category": 4
+              },
+              {
+                "x": 118,
+                "y": 36,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 15,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": 7,
+          "y": 74,
+          "temperature": -252,
+          "ringClass": 0,
+          "seed": 4849671,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 2,
+            "distance": 1505,
+            "temperature": -252,
+            "tilt": -1,
+            "rotation": 221,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 184,
+                "y": 66,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 11,
+                "category": 2
+              },
+              {
+                "x": 100,
+                "y": 36,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 133,
+                "y": 25,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 12,
+                "y": 59,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 15,
+                "category": 2
+              },
+              {
+                "x": 74,
+                "y": 24,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 10,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 72,
+        "atmosphere": 65535,
+        "radius": 347,
+        "mass": 877,
+        "distance": 1505,
+        "temperature": -252,
+        "tilt": -30,
+        "rotation": 84,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 928.35
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": 77,
+  "name": "Alpha Lyrae",
+  "x": 1916,
+  "y": 1270,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1823,
+      "x": 859,
+      "y": 1607,
+      "temperature": -229,
+      "ringClass": 0,
+      "seed": 105317211,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 154,
+        "radius": 28,
+        "mass": 1,
+        "distance": 356,
+        "temperature": -229,
+        "tilt": 6,
+        "rotation": 205,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 105,
+            "y": 34,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 15,
+            "category": 3
+          },
+          {
+            "x": 20,
+            "y": 42,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 220,
+            "y": 42,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 47,
+            "y": 52,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 217,
+            "y": 66,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 85,
+            "y": 25,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 24,
+            "y": 62,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 12,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 301.58
+    },
+    {
+      "name": "Planet II",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 4891,
+      "x": -1420,
+      "y": -4681,
+      "temperature": -247,
+      "ringClass": 0,
+      "seed": 3988257396,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 0,
+        "radius": 34,
+        "mass": 1,
+        "distance": 955,
+        "temperature": -247,
+        "tilt": 14,
+        "rotation": 170,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 8,
+            "y": 10,
+            "type": 9,
+            "name": "Neon",
+            "amount": 4,
+            "category": 3
+          },
+          {
+            "x": 105,
+            "y": 36,
+            "type": 9,
+            "name": "Neon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 71,
+            "y": 24,
+            "type": 85,
+            "name": "Radon",
+            "amount": 2,
+            "category": 3
+          },
+          {
+            "x": 139,
+            "y": 22,
+            "type": 85,
+            "name": "Radon",
+            "amount": 4,
+            "category": 3
+          },
+          {
+            "x": 16,
+            "y": 50,
+            "type": 17,
+            "name": "Argon",
+            "amount": 1,
+            "category": 3
+          },
+          {
+            "x": 99,
+            "y": 39,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 164,
+            "y": 26,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 4,
+            "category": 3
+          },
+          {
+            "x": 74,
+            "y": 48,
+            "type": 1,
+            "name": "Helium",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 161,
+            "y": 12,
+            "type": 1,
+            "name": "Helium",
+            "amount": 4,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 651.2
+    }
+  ]
+}

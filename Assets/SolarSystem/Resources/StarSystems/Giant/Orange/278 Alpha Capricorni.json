@@ -1,0 +1,140 @@
+{
+  "id": 278,
+  "name": "Alpha Capricorni",
+  "x": 2979,
+  "y": 5166,
+  "starColor": "Orange",
+  "starSize": "Giant",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3851,
+      "x": 1117,
+      "y": -3686,
+      "temperature": 30,
+      "ringClass": 2,
+      "seed": 4053402717,
+      "moons": [],
+      "surface": {
+        "gravity": 65,
+        "atmosphere": 152,
+        "radius": 111,
+        "mass": 81,
+        "distance": 752,
+        "temperature": 71,
+        "tilt": 18,
+        "rotation": 271,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 124,
+            "y": 24,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 19,
+            "category": 1
+          },
+          {
+            "x": 13,
+            "y": 51,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 16,
+            "category": 1
+          },
+          {
+            "x": 22,
+            "y": 37,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 22,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 218,
+            "y": 14,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 159,
+            "y": 39,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 133,
+            "y": 11,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 48,
+            "y": 32,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 197,
+            "y": 33,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 211,
+            "y": 31,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 153,
+            "y": 14,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 232,
+            "y": 38,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          }
+        ]
+      },
+      "periodSeconds": 540.42
+    }
+  ]
+}

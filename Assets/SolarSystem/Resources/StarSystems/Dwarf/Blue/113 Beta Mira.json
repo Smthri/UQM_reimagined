@@ -1,0 +1,663 @@
+{
+  "id": 113,
+  "name": "Beta Mira",
+  "x": 3678,
+  "y": 1926,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 3381,
+      "x": -2391,
+      "y": -2391,
+      "temperature": -111,
+      "ringClass": 1,
+      "seed": 4138333865,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Opalescent",
+          "typeId": 8,
+          "size": 0,
+          "color": "Cyan",
+          "shielded": false,
+          "radius": 35,
+          "x": -7,
+          "y": 34,
+          "temperature": -111,
+          "ringClass": 1,
+          "seed": 2293753,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 32,
+            "mass": 2,
+            "distance": 660,
+            "temperature": -111,
+            "tilt": 32,
+            "rotation": 242,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 68,
+                "y": 26,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 4,
+                "category": 4
+              },
+              {
+                "x": 104,
+                "y": 38,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 2,
+                "category": 4
+              },
+              {
+                "x": 65,
+                "y": 10,
+                "type": 17,
+                "name": "Argon",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 167,
+                "y": 23,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 4,
+                "category": 0
+              },
+              {
+                "x": 76,
+                "y": 36,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 5,
+                "category": 0
+              },
+              {
+                "x": 162,
+                "y": 27,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 160,
+                "y": 11,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 23,
+                "y": 24,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 1,
+                "category": 0
+              },
+              {
+                "x": 49,
+                "y": 52,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 4,
+                "category": 0
+              },
+              {
+                "x": 87,
+                "y": 11,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 3,
+                "category": 0
+              },
+              {
+                "x": 156,
+                "y": 48,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 5,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Lanthanide",
+          "typeId": 3,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": 45,
+          "y": -31,
+          "temperature": -111,
+          "ringClass": 1,
+          "seed": 4292935725,
+          "surface": {
+            "gravity": 46,
+            "atmosphere": 0,
+            "radius": 30,
+            "mass": 4,
+            "distance": 660,
+            "temperature": -111,
+            "tilt": 5,
+            "rotation": 250,
+            "weather": 0,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 36,
+                "y": 41,
+                "type": 56,
+                "name": "Lanthanum",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 188,
+                "y": 18,
+                "type": 56,
+                "name": "Lanthanum",
+                "amount": 11,
+                "category": 4
+              },
+              {
+                "x": 197,
+                "y": 19,
+                "type": 57,
+                "name": "Cerium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 10,
+                "y": 49,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 11,
+                "category": 4
+              },
+              {
+                "x": 50,
+                "y": 24,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 91,
+                "y": 20,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 13,
+                "category": 4
+              },
+              {
+                "x": 70,
+                "y": 23,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 36,
+                "y": 52,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 12,
+                "category": 4
+              },
+              {
+                "x": 127,
+                "y": 65,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 43,
+                "y": 26,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 105,
+                "y": 18,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 151,
+                "y": 22,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 166,
+                "y": 65,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 156,
+                "y": 12,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 12,
+                "category": 4
+              },
+              {
+                "x": 23,
+                "y": 43,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 7,
+                "category": 4
+              },
+              {
+                "x": 71,
+                "y": 45,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 220,
+                "y": 40,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 13,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Quasi-Degenerate",
+          "typeId": 2,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": 47,
+          "y": -58,
+          "temperature": -111,
+          "ringClass": 1,
+          "seed": 4291166255,
+          "surface": {
+            "gravity": 42,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 3,
+            "distance": 660,
+            "temperature": -111,
+            "tilt": -34,
+            "rotation": 238,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 62,
+                "y": 59,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 15,
+                "category": 7
+              },
+              {
+                "x": 70,
+                "y": 50,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 15,
+                "category": 7
+              },
+              {
+                "x": 161,
+                "y": 39,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 8,
+                "category": 7
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet Id",
+          "type": "Green",
+          "typeId": 13,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 95,
+          "x": 95,
+          "y": 0,
+          "temperature": -111,
+          "ringClass": 1,
+          "seed": 95,
+          "surface": {
+            "gravity": 36,
+            "atmosphere": 218,
+            "radius": 35,
+            "mass": 4,
+            "distance": 660,
+            "temperature": -111,
+            "tilt": 22,
+            "rotation": 212,
+            "weather": 2,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 37,
+                "y": 61,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 18,
+                "category": 4
+              },
+              {
+                "x": 219,
+                "y": 66,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 13,
+                "category": 4
+              },
+              {
+                "x": 56,
+                "y": 16,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 12,
+                "category": 4
+              },
+              {
+                "x": 184,
+                "y": 46,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 14,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 160,
+                "y": 43,
+                "type": 4,
+                "name": "Slot Machine Tree",
+                "amount": 2,
+                "hp": 10,
+                "attributes": 0
+              },
+              {
+                "x": 152,
+                "y": 23,
+                "type": 4,
+                "name": "Slot Machine Tree",
+                "amount": 2,
+                "hp": 10,
+                "attributes": 0
+              },
+              {
+                "x": 16,
+                "y": 17,
+                "type": 4,
+                "name": "Slot Machine Tree",
+                "amount": 2,
+                "hp": 10,
+                "attributes": 0
+              },
+              {
+                "x": 59,
+                "y": 41,
+                "type": 4,
+                "name": "Slot Machine Tree",
+                "amount": 2,
+                "hp": 10,
+                "attributes": 0
+              },
+              {
+                "x": 30,
+                "y": 64,
+                "type": 4,
+                "name": "Slot Machine Tree",
+                "amount": 2,
+                "hp": 10,
+                "attributes": 0
+              },
+              {
+                "x": 197,
+                "y": 14,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 176,
+                "y": 36,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 167,
+                "y": 40,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 227,
+                "y": 18,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 126,
+                "y": 10,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 216,
+                "y": 61,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 23,
+                "y": 41,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 171,
+                "y": 8,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 70,
+                "y": 12,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              },
+              {
+                "x": 113,
+                "y": 32,
+                "type": 6,
+                "name": "Stiletto Urchin",
+                "amount": 8,
+                "hp": 5,
+                "attributes": 21
+              }
+            ]
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 77,
+        "atmosphere": 65535,
+        "radius": 370,
+        "mass": 1064,
+        "distance": 660,
+        "temperature": -111,
+        "tilt": -17,
+        "rotation": 151,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 488.25
+    },
+    {
+      "name": "Planet II",
+      "type": "Primordial",
+      "typeId": 38,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4260,
+      "x": 4178,
+      "y": 830,
+      "temperature": -129,
+      "ringClass": 1,
+      "seed": 54399058,
+      "moons": [],
+      "surface": {
+        "gravity": 86,
+        "atmosphere": 202,
+        "radius": 88,
+        "mass": 67,
+        "distance": 832,
+        "temperature": -129,
+        "tilt": 20,
+        "rotation": 187,
+        "weather": 2,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 18,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 62,
+            "type": 99,
+            "name": "Methane",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 17,
+            "y": 16,
+            "type": 99,
+            "name": "Methane",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 177,
+            "y": 27,
+            "type": 99,
+            "name": "Methane",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 19,
+            "y": 53,
+            "type": 99,
+            "name": "Methane",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 29,
+            "y": 12,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 584.69
+    }
+  ]
+}

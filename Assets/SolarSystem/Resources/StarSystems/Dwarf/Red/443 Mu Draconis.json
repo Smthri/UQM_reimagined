@@ -1,0 +1,457 @@
+{
+  "id": 443,
+  "name": "Mu Draconis",
+  "x": 2310,
+  "y": 8702,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3635,
+      "x": 1055,
+      "y": -3479,
+      "temperature": -242,
+      "ringClass": 0,
+      "seed": 4066968607,
+      "moons": [],
+      "surface": {
+        "gravity": 27,
+        "atmosphere": 0,
+        "radius": 28,
+        "mass": 2,
+        "distance": 710,
+        "temperature": -242,
+        "tilt": -10,
+        "rotation": 276,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 37,
+            "y": 66,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 200,
+            "y": 15,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 113,
+            "y": 14,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 516.63
+    },
+    {
+      "name": "Planet II",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5456,
+      "x": 5220,
+      "y": -1584,
+      "temperature": -248,
+      "ringClass": 0,
+      "seed": 4191163492,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Crimson",
+          "typeId": 24,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 55,
+          "x": -55,
+          "y": -6,
+          "temperature": -248,
+          "ringClass": 0,
+          "seed": 4294639561,
+          "surface": {
+            "gravity": 32,
+            "atmosphere": 200,
+            "radius": 31,
+            "mass": 3,
+            "distance": 1066,
+            "temperature": -248,
+            "tilt": 1,
+            "rotation": 186,
+            "weather": 2,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 213,
+                "y": 38,
+                "type": 55,
+                "name": "Barium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 179,
+                "y": 18,
+                "type": 55,
+                "name": "Barium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 139,
+                "y": 37,
+                "type": 55,
+                "name": "Barium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 37,
+                "y": 22,
+                "type": 55,
+                "name": "Barium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 233,
+                "y": 23,
+                "type": 4,
+                "name": "Boron",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 8,
+                "y": 37,
+                "type": 4,
+                "name": "Boron",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 181,
+                "y": 15,
+                "type": 4,
+                "name": "Boron",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 93,
+                "y": 60,
+                "type": 4,
+                "name": "Boron",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 233,
+                "y": 18,
+                "type": 82,
+                "name": "Bismuth",
+                "amount": 1,
+                "category": 2
+              },
+              {
+                "x": 57,
+                "y": 27,
+                "type": 82,
+                "name": "Bismuth",
+                "amount": 5,
+                "category": 2
+              },
+              {
+                "x": 226,
+                "y": 42,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 6,
+                "category": 1
+              },
+              {
+                "x": 10,
+                "y": 25,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 6,
+                "category": 1
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 95,
+          "x": -37,
+          "y": 87,
+          "temperature": -248,
+          "ringClass": 0,
+          "seed": 5767131,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 3,
+            "distance": 1066,
+            "temperature": -248,
+            "tilt": -10,
+            "rotation": 232,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 179,
+                "y": 21,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 23,
+                "y": 62,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 163,
+                "y": 55,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 86,
+                "y": 48,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 16,
+                "y": 33,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 15,
+                "category": 2
+              },
+              {
+                "x": 126,
+                "y": 35,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 15,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 105,
+        "atmosphere": 65535,
+        "radius": 528,
+        "mass": 2944,
+        "distance": 1066,
+        "temperature": -248,
+        "tilt": 17,
+        "rotation": 144,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 709.17
+    },
+    {
+      "name": "Planet III",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6231,
+      "x": -3953,
+      "y": 4816,
+      "temperature": -250,
+      "ringClass": 0,
+      "seed": 315682959,
+      "moons": [],
+      "surface": {
+        "gravity": 17,
+        "atmosphere": 0,
+        "radius": 31,
+        "mass": 2,
+        "distance": 1217,
+        "temperature": -250,
+        "tilt": -36,
+        "rotation": 57151,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 143,
+            "y": 65,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 4,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 786.58
+    },
+    {
+      "name": "Planet IV",
+      "type": "Maroon",
+      "typeId": 49,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 6867,
+      "x": -1340,
+      "y": 6734,
+      "temperature": -251,
+      "ringClass": 0,
+      "seed": 441383620,
+      "moons": [],
+      "surface": {
+        "gravity": 61,
+        "atmosphere": 28,
+        "radius": 99,
+        "mass": 60,
+        "distance": 1341,
+        "temperature": -251,
+        "tilt": -2,
+        "rotation": 189,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 163,
+            "y": 61,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 36,
+            "y": 20,
+            "type": 13,
+            "name": "Silicon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 12,
+            "y": 43,
+            "type": 13,
+            "name": "Silicon",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 158,
+            "y": 44,
+            "type": 14,
+            "name": "Phosphorus",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 138,
+            "y": 32,
+            "type": 14,
+            "name": "Phosphorus",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 74,
+            "y": 18,
+            "type": 44,
+            "name": "Rhodium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 83,
+            "y": 61,
+            "type": 44,
+            "name": "Rhodium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 109,
+            "y": 60,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 66,
+            "y": 16,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 172,
+            "y": 32,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 848.53
+    }
+  ]
+}

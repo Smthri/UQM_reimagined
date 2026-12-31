@@ -1,0 +1,123 @@
+{
+  "id": 130,
+  "name": "Beta Olber",
+  "x": 125,
+  "y": 2229,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1922,
+      "x": -189,
+      "y": 1912,
+      "temperature": -58,
+      "ringClass": 1,
+      "seed": 125370179,
+      "moons": [],
+      "surface": {
+        "gravity": 31,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 3,
+        "distance": 375,
+        "temperature": -58,
+        "tilt": 1,
+        "rotation": 243,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 123,
+            "y": 18,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 204,
+            "y": 27,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 14,
+            "y": 30,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 191,
+            "y": 46,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 217,
+            "y": 32,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 102,
+            "y": 28,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 11,
+            "y": 41,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 25,
+            "y": 57,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 66,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 65,
+            "y": 38,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 314.28
+    }
+  ]
+}

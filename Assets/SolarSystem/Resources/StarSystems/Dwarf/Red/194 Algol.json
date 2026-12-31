@@ -1,0 +1,354 @@
+{
+  "id": 194,
+  "name": "Algol",
+  "x": 9000,
+  "y": 3250,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1122,
+      "x": -326,
+      "y": -1074,
+      "temperature": -217,
+      "ringClass": 0,
+      "seed": 4224646842,
+      "moons": [],
+      "surface": {
+        "gravity": 20,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 2,
+        "distance": 219,
+        "temperature": -217,
+        "tilt": 21,
+        "rotation": 239,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 206.53
+    },
+    {
+      "name": "Planet II",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2438,
+      "x": -2333,
+      "y": 707,
+      "temperature": -235,
+      "ringClass": 0,
+      "seed": 46397155,
+      "moons": [],
+      "surface": {
+        "gravity": 46,
+        "atmosphere": 0,
+        "radius": 31,
+        "mass": 4,
+        "distance": 476,
+        "temperature": -235,
+        "tilt": -1,
+        "rotation": 281,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 11,
+            "y": 23,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 36,
+            "y": 18,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 67,
+            "y": 28,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 15,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 378.33
+    },
+    {
+      "name": "Planet III",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 2937,
+      "x": 2922,
+      "y": 287,
+      "temperature": -239,
+      "ringClass": 0,
+      "seed": 18811754,
+      "moons": [],
+      "surface": {
+        "gravity": 17,
+        "atmosphere": 184,
+        "radius": 28,
+        "mass": 1,
+        "distance": 574,
+        "temperature": -239,
+        "tilt": -8,
+        "rotation": 210,
+        "weather": 2,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 121,
+            "y": 9,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 192,
+            "y": 49,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 437.47
+    },
+    {
+      "name": "Planet IV",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 4086,
+      "x": -3398,
+      "y": -2270,
+      "temperature": -244,
+      "ringClass": 0,
+      "seed": 4146262714,
+      "moons": [],
+      "surface": {
+        "gravity": 22,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 3,
+        "distance": 798,
+        "temperature": -244,
+        "tilt": -13,
+        "rotation": 267,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 111,
+            "y": 20,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 52,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 139,
+            "y": 49,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 565.98
+    },
+    {
+      "name": "Planet V",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 6231,
+      "x": 6200,
+      "y": 610,
+      "temperature": -250,
+      "ringClass": 0,
+      "seed": 39983160,
+      "moons": [],
+      "surface": {
+        "gravity": 110,
+        "atmosphere": 0,
+        "radius": 109,
+        "mass": 131,
+        "distance": 1217,
+        "temperature": -250,
+        "tilt": -6,
+        "rotation": 283,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 27,
+            "y": 9,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 207,
+            "y": 10,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 159,
+            "y": 26,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 149,
+            "y": 19,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 80,
+            "y": 9,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 63,
+            "y": 18,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 786.58
+    },
+    {
+      "name": "Planet VI",
+      "type": "Magma",
+      "typeId": 48,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 6823,
+      "x": 4328,
+      "y": 5273,
+      "temperature": -251,
+      "ringClass": 0,
+      "seed": 345575656,
+      "moons": [],
+      "surface": {
+        "gravity": 107,
+        "atmosphere": 0,
+        "radius": 75,
+        "mass": 60,
+        "distance": 1333,
+        "temperature": -251,
+        "tilt": 6,
+        "rotation": 275,
+        "weather": 0,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 210,
+            "y": 50,
+            "type": 81,
+            "name": "Lead",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 74,
+            "y": 15,
+            "type": 81,
+            "name": "Lead",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 158,
+            "y": 12,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 98,
+            "y": 36,
+            "type": 25,
+            "name": "Iron",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 29,
+            "y": 50,
+            "type": 25,
+            "name": "Iron",
+            "amount": 5,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 844.28
+    }
+  ]
+}

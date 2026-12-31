@@ -1,0 +1,75 @@
+{
+  "id": 397,
+  "name": "Theta Horologii",
+  "x": 7200,
+  "y": 7849,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7434,
+      "x": -1451,
+      "y": 7291,
+      "temperature": -252,
+      "ringClass": 0,
+      "seed": 477887061,
+      "moons": [],
+      "surface": {
+        "gravity": 98,
+        "atmosphere": 188,
+        "radius": 100,
+        "mass": 98,
+        "distance": 1452,
+        "temperature": -252,
+        "tilt": -26,
+        "rotation": 157,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 12,
+            "y": 26,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 7,
+            "category": 5
+          },
+          {
+            "x": 19,
+            "y": 46,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 48,
+            "y": 57,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 233,
+            "y": 23,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 902.7
+    }
+  ]
+}

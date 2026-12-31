@@ -1,0 +1,238 @@
+{
+  "id": 108,
+  "name": "Alpha Scorpii",
+  "x": 6467,
+  "y": 1878,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Treasure",
+      "typeId": 4,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 1092,
+      "x": 1071,
+      "y": -214,
+      "temperature": 11,
+      "ringClass": 2,
+      "seed": 4280943663,
+      "moons": [],
+      "surface": {
+        "gravity": 57,
+        "atmosphere": 22,
+        "radius": 29,
+        "mass": 5,
+        "distance": 213,
+        "temperature": 36,
+        "tilt": 35,
+        "rotation": 232,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 33,
+            "y": 13,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 177,
+            "y": 26,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 178,
+            "y": 24,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 29,
+            "y": 49,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 93,
+            "y": 56,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 185,
+            "y": 46,
+            "type": 46,
+            "name": "Silver",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 228,
+            "y": 40,
+            "type": 46,
+            "name": "Silver",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 77,
+            "y": 64,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 84,
+            "y": 41,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 46,
+            "y": 50,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 23,
+            "y": 57,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 59,
+            "y": 63,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 18,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 57,
+            "y": 10,
+            "type": 6,
+            "name": "Stiletto Urchin",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 21
+          },
+          {
+            "x": 31,
+            "y": 30,
+            "type": 6,
+            "name": "Stiletto Urchin",
+            "amount": 8,
+            "hp": 5,
+            "attributes": 21
+          }
+        ]
+      },
+      "periodSeconds": 202.21
+    },
+    {
+      "name": "Planet II",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 6114,
+      "x": -5392,
+      "y": 2881,
+      "temperature": -153,
+      "ringClass": 0,
+      "seed": 188869360,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 1,
+        "distance": 1194,
+        "temperature": -153,
+        "tilt": 8,
+        "rotation": 261,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 10,
+            "y": 49,
+            "type": 9,
+            "name": "Neon",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 185,
+            "y": 36,
+            "type": 17,
+            "name": "Argon",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 15,
+            "y": 39,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 162,
+            "y": 47,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 2,
+            "category": 3
+          },
+          {
+            "x": 119,
+            "y": 33,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 186,
+            "y": 48,
+            "type": 1,
+            "name": "Helium",
+            "amount": 6,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 775.03
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# The voice tools check transcript hashes, including the original line endings.
+Assets/Voice/**/*.txt -text
+
+*.fbx binary
+*.mod binary
+*.ogg binary
+*.png binary
+*.wav binary

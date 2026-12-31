@@ -1,0 +1,902 @@
+{
+  "id": 229,
+  "name": "Delta Tauri",
+  "x": 166,
+  "y": 3770,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 797,
+      "x": 781,
+      "y": -156,
+      "temperature": 129,
+      "ringClass": 3,
+      "seed": 4284744461,
+      "moons": [],
+      "surface": {
+        "gravity": 66,
+        "atmosphere": 0,
+        "radius": 105,
+        "mass": 73,
+        "distance": 156,
+        "temperature": 129,
+        "tilt": -10,
+        "rotation": 295,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 39,
+            "y": 13,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 29,
+            "y": 11,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 60,
+            "y": 33,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 77,
+            "y": 27,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 202,
+            "y": 24,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 231,
+            "y": 45,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 24,
+            "y": 54,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 47,
+            "y": 26,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 64,
+            "y": 36,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 158.17
+    },
+    {
+      "name": "Planet II",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 1956,
+      "x": -749,
+      "y": -1808,
+      "temperature": -18,
+      "ringClass": 2,
+      "seed": 4176542995,
+      "moons": [],
+      "surface": {
+        "gravity": 66,
+        "atmosphere": 0,
+        "radius": 105,
+        "mass": 73,
+        "distance": 382,
+        "temperature": -18,
+        "tilt": 17,
+        "rotation": 211,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 94,
+            "y": 58,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 29,
+            "y": 44,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 30,
+            "y": 19,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 191,
+            "y": 24,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 81,
+            "y": 54,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 29,
+            "y": 16,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 18,
+            "category": 7
+          },
+          {
+            "x": 202,
+            "y": 17,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 18,
+            "category": 7
+          },
+          {
+            "x": 95,
+            "y": 24,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 6,
+            "category": 7
+          },
+          {
+            "x": 224,
+            "y": 19,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 9,
+            "category": 7
+          },
+          {
+            "x": 115,
+            "y": 10,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 7,
+            "category": 7
+          },
+          {
+            "x": 31,
+            "y": 64,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 318.61
+    },
+    {
+      "name": "Planet III",
+      "type": "Auric",
+      "typeId": 28,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 3275,
+      "x": 3259,
+      "y": -321,
+      "temperature": -76,
+      "ringClass": 1,
+      "seed": 4273933499,
+      "moons": [],
+      "surface": {
+        "gravity": 55,
+        "atmosphere": 28,
+        "radius": 36,
+        "mass": 7,
+        "distance": 640,
+        "temperature": -76,
+        "tilt": 35,
+        "rotation": 215,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 28,
+            "y": 35,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 184,
+            "y": 57,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 196,
+            "y": 46,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 102,
+            "y": 33,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 119,
+            "y": 42,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 29,
+            "y": 45,
+            "type": 78,
+            "name": "Gold",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 30,
+            "y": 53,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 230,
+            "y": 31,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 134,
+            "y": 30,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 17,
+            "y": 15,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 14,
+            "y": 9,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 132,
+            "y": 19,
+            "type": 78,
+            "name": "Gold",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 96,
+            "y": 61,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 228,
+            "y": 51,
+            "type": 78,
+            "name": "Gold",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 178,
+            "y": 15,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 25,
+            "y": 47,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 60,
+            "y": 16,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 180,
+            "y": 18,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 184,
+            "y": 27,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 24,
+            "y": 52,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 33,
+            "y": 14,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 36,
+            "y": 11,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 43,
+            "y": 14,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 185,
+            "y": 45,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 228,
+            "y": 19,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 232,
+            "y": 64,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 146,
+            "y": 35,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 23,
+            "y": 62,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 36,
+            "y": 25,
+            "type": 7,
+            "name": "Deluxe Blob",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 80
+          },
+          {
+            "x": 216,
+            "y": 34,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 126,
+            "y": 36,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 57,
+            "y": 47,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 201,
+            "y": 47,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 121,
+            "y": 15,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 31,
+            "y": 17,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 174,
+            "y": 50,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 165,
+            "y": 26,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 12,
+            "y": 50,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          }
+        ]
+      },
+      "periodSeconds": 476.27
+    },
+    {
+      "name": "Planet IV",
+      "type": "Metal",
+      "typeId": 6,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 4338,
+      "x": -3826,
+      "y": -2045,
+      "temperature": -102,
+      "ringClass": 1,
+      "seed": 4161007886,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 224,
+        "radius": 25,
+        "mass": 2,
+        "distance": 847,
+        "temperature": -102,
+        "tilt": 23,
+        "rotation": 160,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 138,
+            "y": 17,
+            "type": 25,
+            "name": "Iron",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 223,
+            "y": 25,
+            "type": 25,
+            "name": "Iron",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 158,
+            "y": 17,
+            "type": 25,
+            "name": "Iron",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 157,
+            "y": 21,
+            "type": 25,
+            "name": "Iron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 35,
+            "y": 10,
+            "type": 25,
+            "name": "Iron",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 63,
+            "y": 11,
+            "type": 25,
+            "name": "Iron",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 21,
+            "y": 47,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 158,
+            "y": 59,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 75,
+            "y": 47,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 78,
+            "y": 26,
+            "type": 46,
+            "name": "Silver",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 176,
+            "y": 60,
+            "type": 46,
+            "name": "Silver",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 138,
+            "y": 26,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 14,
+            "y": 53,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 129,
+            "y": 45,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 35,
+            "y": 38,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 52,
+            "y": 58,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 7,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 593.03
+    },
+    {
+      "name": "Planet V",
+      "type": "Cyan Gas Giant",
+      "typeId": 51,
+      "size": 2,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 5045,
+      "x": 3200,
+      "y": 3899,
+      "temperature": -114,
+      "ringClass": 1,
+      "seed": 255528064,
+      "moons": [],
+      "surface": {
+        "gravity": 136,
+        "atmosphere": 65535,
+        "radius": 649,
+        "mass": 5741,
+        "distance": 985,
+        "temperature": -114,
+        "tilt": -1,
+        "rotation": 140,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 667.14
+    },
+    {
+      "name": "Planet VI",
+      "type": "Violet Gas Giant",
+      "typeId": 57,
+      "size": 2,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 6636,
+      "x": 5517,
+      "y": -3687,
+      "temperature": -135,
+      "ringClass": 1,
+      "seed": 4053341581,
+      "moons": [],
+      "surface": {
+        "gravity": 123,
+        "atmosphere": 65535,
+        "radius": 616,
+        "mass": 4675,
+        "distance": 1296,
+        "temperature": -135,
+        "tilt": 5,
+        "rotation": 84,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 826.18
+    },
+    {
+      "name": "Planet VII",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 7767,
+      "x": 6457,
+      "y": 4314,
+      "temperature": -145,
+      "ringClass": 1,
+      "seed": 282728761,
+      "moons": [],
+      "surface": {
+        "gravity": 66,
+        "atmosphere": 0,
+        "radius": 111,
+        "mass": 82,
+        "distance": 1517,
+        "temperature": -145,
+        "tilt": 17,
+        "rotation": 171,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 167,
+            "y": 14,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 19,
+            "category": 7
+          },
+          {
+            "x": 41,
+            "y": 8,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 27,
+            "y": 29,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 41,
+            "y": 65,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 106,
+            "y": 40,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 142,
+            "y": 65,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 192,
+            "y": 41,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 15,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 934.08
+    }
+  ]
+}

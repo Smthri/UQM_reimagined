@@ -1,0 +1,200 @@
+{
+  "id": 211,
+  "name": "Beta Pictoris",
+  "x": 9312,
+  "y": 3562,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 2469,
+      "x": -1567,
+      "y": 1908,
+      "temperature": -84,
+      "ringClass": 1,
+      "seed": 125106657,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Cyanic",
+          "typeId": 9,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 55,
+          "x": -55,
+          "y": 0,
+          "temperature": -84,
+          "ringClass": 1,
+          "seed": 65481,
+          "surface": {
+            "gravity": 8,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 1,
+            "distance": 482,
+            "temperature": -84,
+            "tilt": -30,
+            "rotation": 250,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Lanthanide",
+          "typeId": 3,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 75,
+          "x": -22,
+          "y": -72,
+          "temperature": -84,
+          "ringClass": 1,
+          "seed": 4290314218,
+          "surface": {
+            "gravity": 43,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 4,
+            "distance": 482,
+            "temperature": -84,
+            "tilt": -3,
+            "rotation": 241,
+            "weather": 0,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 139,
+                "y": 24,
+                "type": 56,
+                "name": "Lanthanum",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 12,
+                "y": 35,
+                "type": 57,
+                "name": "Cerium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 204,
+                "y": 11,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 8,
+                "category": 4
+              },
+              {
+                "x": 178,
+                "y": 16,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 52,
+                "y": 10,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 177,
+                "y": 29,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 13,
+                "category": 4
+              },
+              {
+                "x": 88,
+                "y": 22,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 95,
+                "y": 21,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 130,
+                "y": 56,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 8,
+                "category": 4
+              },
+              {
+                "x": 101,
+                "y": 30,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 73,
+                "y": 17,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 10,
+                "category": 4
+              },
+              {
+                "x": 36,
+                "y": 43,
+                "type": 64,
+                "name": "Terbium",
+                "amount": 14,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 229,
+        "atmosphere": 65535,
+        "radius": 1148,
+        "mass": 30259,
+        "distance": 482,
+        "temperature": -84,
+        "tilt": 12,
+        "rotation": 130,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 382.08
+    }
+  ]
+}

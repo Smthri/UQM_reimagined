@@ -1,0 +1,162 @@
+{
+  "id": 202,
+  "name": "Beta Herculis",
+  "x": 1758,
+  "y": 3418,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 724,
+      "x": 141,
+      "y": -711,
+      "temperature": 79,
+      "ringClass": 3,
+      "seed": 4248371341,
+      "moons": [],
+      "surface": {
+        "gravity": 18,
+        "atmosphere": 196,
+        "radius": 31,
+        "mass": 2,
+        "distance": 141,
+        "temperature": 103,
+        "tilt": -19,
+        "rotation": 178,
+        "weather": 3,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 100,
+            "y": 19,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 146.75
+    },
+    {
+      "name": "Planet II",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4092,
+      "x": 4013,
+      "y": -799,
+      "temperature": -126,
+      "ringClass": 1,
+      "seed": 4242608045,
+      "moons": [],
+      "surface": {
+        "gravity": 27,
+        "atmosphere": 26,
+        "radius": 26,
+        "mass": 2,
+        "distance": 799,
+        "temperature": -126,
+        "tilt": 2,
+        "rotation": 255,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 47,
+            "y": 22,
+            "type": 55,
+            "name": "Barium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 214,
+            "y": 18,
+            "type": 55,
+            "name": "Barium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 167,
+            "y": 23,
+            "type": 55,
+            "name": "Barium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 96,
+            "y": 26,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 59,
+            "y": 62,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 46,
+            "y": 23,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 566.63
+    },
+    {
+      "name": "Planet III",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7451,
+      "x": -2851,
+      "y": -6884,
+      "temperature": -164,
+      "ringClass": 0,
+      "seed": 3843880157,
+      "moons": [],
+      "surface": {
+        "gravity": 305,
+        "atmosphere": 65535,
+        "radius": 1457,
+        "mass": 64953,
+        "distance": 1455,
+        "temperature": -164,
+        "tilt": 1,
+        "rotation": 127,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 904.3
+    }
+  ]
+}

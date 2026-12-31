@@ -1,0 +1,75 @@
+{
+  "id": 288,
+  "name": "Gamma Capricorni",
+  "x": 2993,
+  "y": 5318,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 2992,
+      "x": -294,
+      "y": 2977,
+      "temperature": -239,
+      "ringClass": 0,
+      "seed": 195165914,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 3,
+        "distance": 584,
+        "temperature": -239,
+        "tilt": -40,
+        "rotation": 172,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 222,
+            "y": 46,
+            "type": 25,
+            "name": "Iron",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 58,
+            "y": 54,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 178,
+            "y": 15,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 103,
+            "y": 34,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 443.85
+    }
+  ]
+}

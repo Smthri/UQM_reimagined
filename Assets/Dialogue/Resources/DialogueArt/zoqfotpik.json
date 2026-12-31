@@ -1,0 +1,54 @@
+{
+  "ambient": [
+    {
+      "start": 1,
+      "count": 4,
+      "flags": 10,
+      "rate": 0.041666666666666664,
+      "jitter": 0.0,
+      "restart": 0.0,
+      "variance": 10.0,
+      "mask": 0
+    },
+    {
+      "start": 5,
+      "count": 5,
+      "flags": 1,
+      "rate": 0.058333333333333334,
+      "jitter": 0.0,
+      "restart": 2.0,
+      "variance": 0.0,
+      "mask": 0
+    },
+    {
+      "start": 10,
+      "count": 8,
+      "flags": 1,
+      "rate": 0.06666666666666667,
+      "jitter": 0.0,
+      "restart": 0.0,
+      "variance": 10.0,
+      "mask": 0
+    }
+  ],
+  "transition": {
+    "start": 23,
+    "count": 3,
+    "flags": 0,
+    "rate": 0.03333333333333333,
+    "jitter": 0.0,
+    "restart": 0.0,
+    "variance": 0.0,
+    "mask": 0
+  },
+  "talk": {
+    "start": 18,
+    "count": 5,
+    "flags": 0,
+    "rate": 0.06666666666666667,
+    "jitter": 0.0,
+    "restart": 0.08333333333333333,
+    "variance": 0.0,
+    "mask": 0
+  }
+}

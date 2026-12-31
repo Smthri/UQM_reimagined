@@ -1,0 +1,146 @@
+{
+  "id": 375,
+  "name": "Zeta Chamaeleonis",
+  "x": 4958,
+  "y": 7229,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 6719,
+      "x": -1951,
+      "y": 6429,
+      "temperature": -182,
+      "ringClass": 0,
+      "seed": 421394529,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Radioactive",
+          "typeId": 7,
+          "size": 0,
+          "color": "Orange",
+          "shielded": false,
+          "radius": 55,
+          "x": 25,
+          "y": -49,
+          "temperature": -182,
+          "ringClass": 0,
+          "seed": 4291756057,
+          "surface": {
+            "gravity": 66,
+            "atmosphere": 0,
+            "radius": 32,
+            "mass": 7,
+            "distance": 1312,
+            "temperature": -182,
+            "tilt": -8,
+            "rotation": 279,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 143,
+                "y": 19,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 22,
+                "y": 36,
+                "type": 86,
+                "name": "Francium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 112,
+                "y": 13,
+                "type": 86,
+                "name": "Francium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 105,
+                "y": 27,
+                "type": 86,
+                "name": "Francium",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 201,
+                "y": 60,
+                "type": 87,
+                "name": "Radium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 142,
+                "y": 8,
+                "type": 87,
+                "name": "Radium",
+                "amount": 15,
+                "category": 6
+              },
+              {
+                "x": 42,
+                "y": 56,
+                "type": 87,
+                "name": "Radium",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 17,
+                "y": 55,
+                "type": 87,
+                "name": "Radium",
+                "amount": 14,
+                "category": 6
+              },
+              {
+                "x": 40,
+                "y": 16,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 14,
+                "category": 6
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 214,
+        "atmosphere": 65535,
+        "radius": 1073,
+        "mass": 24708,
+        "distance": 1312,
+        "temperature": -182,
+        "tilt": 23,
+        "rotation": 106,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 834.23
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "id": 311,
+  "name": "Delta Crucis",
+  "x": 5437,
+  "y": 5916,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Yellow Gas Giant",
+      "typeId": 58,
+      "size": 2,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 5721,
+      "x": 4756,
+      "y": 3178,
+      "temperature": -199,
+      "ringClass": 0,
+      "seed": 208278164,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Green",
+          "typeId": 13,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": -33,
+          "y": 13,
+          "temperature": -199,
+          "ringClass": 0,
+          "seed": 917471,
+          "surface": {
+            "gravity": 38,
+            "atmosphere": 224,
+            "radius": 37,
+            "mass": 5,
+            "distance": 1117,
+            "temperature": -199,
+            "tilt": 33,
+            "rotation": 286,
+            "weather": 1,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 212,
+                "y": 44,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 18,
+                "category": 4
+              },
+              {
+                "x": 99,
+                "y": 55,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 19,
+                "category": 4
+              },
+              {
+                "x": 199,
+                "y": 29,
+                "type": 58,
+                "name": "Praseodymium",
+                "amount": 16,
+                "category": 4
+              },
+              {
+                "x": 144,
+                "y": 58,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 17,
+                "category": 4
+              },
+              {
+                "x": 30,
+                "y": 13,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 59,
+                "y": 56,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 214,
+                "y": 34,
+                "type": 59,
+                "name": "Neodymium",
+                "amount": 15,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 48,
+                "y": 59,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 37,
+                "y": 24,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 11,
+                "y": 58,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 17,
+                "y": 34,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 55,
+          "x": 52,
+          "y": -16,
+          "temperature": -199,
+          "ringClass": 0,
+          "seed": 4293918772,
+          "surface": {
+            "gravity": 28,
+            "atmosphere": 0,
+            "radius": 28,
+            "mass": 2,
+            "distance": 1117,
+            "temperature": -199,
+            "tilt": -13,
+            "rotation": 263,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 24,
+                "y": 50,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 189,
+                "y": 32,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 54,
+                "y": 61,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 133,
+                "y": 22,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 148,
+                "y": 62,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 68,
+                "y": 14,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 221,
+                "y": 19,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 85,
+                "y": 20,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 18,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -8,
+          "y": 74,
+          "temperature": -199,
+          "ringClass": 0,
+          "seed": 4915192,
+          "surface": {
+            "gravity": 27,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 2,
+            "distance": 1117,
+            "temperature": -199,
+            "tilt": 6,
+            "rotation": 205,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 71,
+                "y": 53,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 19,
+                "y": 12,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 168,
+                "y": 58,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 105,
+                "y": 49,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 166,
+                "y": 64,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 165,
+                "y": 23,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 183,
+                "y": 24,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 20,
+                "y": 19,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 211,
+                "y": 41,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 51,
+                "y": 27,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 48,
+                "y": 33,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 35,
+                "y": 38,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 17,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet Id",
+          "type": "Super-Dense",
+          "typeId": 21,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 95,
+          "x": -61,
+          "y": 73,
+          "temperature": -199,
+          "ringClass": 0,
+          "seed": 4849603,
+          "surface": {
+            "gravity": 63,
+            "atmosphere": 164,
+            "radius": 33,
+            "mass": 7,
+            "distance": 1117,
+            "temperature": -199,
+            "tilt": 5,
+            "rotation": 281,
+            "weather": 1,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 90,
+                "y": 34,
+                "type": 81,
+                "name": "Lead",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 35,
+                "y": 54,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 197,
+                "y": 46,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 181,
+                "y": 14,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 10,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 150,
+                "y": 58,
+                "type": 12,
+                "name": "Blood Monkey",
+                "amount": 2,
+                "hp": 2,
+                "attributes": 98
+              },
+              {
+                "x": 10,
+                "y": 33,
+                "type": 12,
+                "name": "Blood Monkey",
+                "amount": 2,
+                "hp": 2,
+                "attributes": 98
+              },
+              {
+                "x": 206,
+                "y": 16,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              },
+              {
+                "x": 165,
+                "y": 48,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              },
+              {
+                "x": 170,
+                "y": 66,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              },
+              {
+                "x": 178,
+                "y": 19,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              },
+              {
+                "x": 185,
+                "y": 30,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              },
+              {
+                "x": 141,
+                "y": 10,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 121,
+                "y": 49,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 35,
+                "y": 45,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 184,
+                "y": 30,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 9,
+                "y": 50,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 214,
+                "y": 60,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 136,
+                "y": 18,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              },
+              {
+                "x": 174,
+                "y": 12,
+                "type": 1,
+                "name": "Macrocillia",
+                "amount": 6,
+                "hp": 1,
+                "attributes": 0
+              }
+            ]
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 120,
+        "atmosphere": 65535,
+        "radius": 601,
+        "mass": 4342,
+        "distance": 1117,
+        "temperature": -199,
+        "tilt": 17,
+        "rotation": 143,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 735.89
+    },
+    {
+      "name": "Planet II",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 7305,
+      "x": -2796,
+      "y": 6748,
+      "temperature": -207,
+      "ringClass": 0,
+      "seed": 442299668,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 95,
+          "x": 73,
+          "y": -61,
+          "temperature": -207,
+          "ringClass": 0,
+          "seed": 4290969673,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 1,
+            "distance": 1427,
+            "temperature": -207,
+            "tilt": -20,
+            "rotation": 29292,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 248,
+        "atmosphere": 65535,
+        "radius": 1183,
+        "mass": 34768,
+        "distance": 1427,
+        "temperature": -207,
+        "tilt": 26,
+        "rotation": 105,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 890.45
+    }
+  ]
+}

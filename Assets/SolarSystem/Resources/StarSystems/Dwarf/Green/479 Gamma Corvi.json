@@ -1,0 +1,555 @@
+{
+  "id": 479,
+  "name": "Gamma Corvi",
+  "x": 62,
+  "y": 9479,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 598,
+      "x": -423,
+      "y": -423,
+      "temperature": 34,
+      "ringClass": 2,
+      "seed": 4267310681,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 24,
+        "radius": 35,
+        "mass": 4,
+        "distance": 117,
+        "temperature": 64,
+        "tilt": 12,
+        "rotation": 296,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 52,
+            "y": 53,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 17,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 21,
+            "y": 30,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 218,
+            "y": 11,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 36,
+            "y": 52,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 101,
+            "y": 60,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 40,
+            "y": 12,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 23,
+            "y": 25,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 74,
+            "y": 24,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 89,
+            "y": 10,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 126.42
+    },
+    {
+      "name": "Planet II",
+      "type": "Lanthanide",
+      "typeId": 3,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 1715,
+      "x": 0,
+      "y": 1715,
+      "temperature": -92,
+      "ringClass": 1,
+      "seed": 112394240,
+      "moons": [],
+      "surface": {
+        "gravity": 38,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 3,
+        "distance": 335,
+        "temperature": -92,
+        "tilt": -16,
+        "rotation": 150,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 114,
+            "y": 52,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 185,
+            "y": 39,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 36,
+            "y": 53,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 76,
+            "y": 15,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 99,
+            "y": 61,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 117,
+            "y": 51,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 217,
+            "y": 51,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 74,
+            "y": 60,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 106,
+            "y": 16,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 140,
+            "y": 46,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 215,
+            "y": 61,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 59,
+            "y": 48,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 17,
+            "y": 55,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 126,
+            "y": 35,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 166,
+            "y": 23,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 98,
+            "y": 13,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 194,
+            "y": 13,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 205,
+            "y": 45,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 153,
+            "y": 17,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 81,
+            "y": 27,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 193,
+            "y": 16,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 21,
+            "y": 16,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 26,
+            "y": 53,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 33,
+            "y": 29,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 30,
+            "y": 39,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 9,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 287.55
+    },
+    {
+      "name": "Planet III",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3058,
+      "x": 3043,
+      "y": -300,
+      "temperature": -137,
+      "ringClass": 1,
+      "seed": 4275309539,
+      "moons": [],
+      "surface": {
+        "gravity": 12,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 2,
+        "distance": 597,
+        "temperature": -137,
+        "tilt": 27,
+        "rotation": 160,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 123,
+            "y": 47,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 16,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 451.47
+    },
+    {
+      "name": "Planet IV",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4331,
+      "x": 3062,
+      "y": 3062,
+      "temperature": -159,
+      "ringClass": 0,
+      "seed": 200674294,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 5,
+        "distance": 846,
+        "temperature": -159,
+        "tilt": -27,
+        "rotation": 289,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 8,
+            "y": 30,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 38,
+            "y": 22,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 9,
+            "y": 45,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 121,
+            "y": 47,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 68,
+            "y": 42,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 174,
+            "y": 41,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 154,
+            "y": 34,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 10,
+            "y": 20,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 182,
+            "y": 58,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 129,
+            "y": 37,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 592.28
+    },
+    {
+      "name": "Planet V",
+      "type": "Ultraviolet",
+      "typeId": 30,
+      "size": 1,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 7291,
+      "x": -3437,
+      "y": 6429,
+      "temperature": -185,
+      "ringClass": 0,
+      "seed": 421393043,
+      "moons": [],
+      "surface": {
+        "gravity": 117,
+        "atmosphere": 210,
+        "radius": 78,
+        "mass": 72,
+        "distance": 1424,
+        "temperature": -185,
+        "tilt": -58,
+        "rotation": 175,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 49,
+            "y": 24,
+            "type": 14,
+            "name": "Phosphorus",
+            "amount": 12,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 889.12
+    }
+  ]
+}

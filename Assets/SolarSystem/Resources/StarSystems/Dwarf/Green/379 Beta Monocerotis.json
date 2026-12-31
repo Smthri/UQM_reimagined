@@ -1,0 +1,498 @@
+{
+  "id": 379,
+  "name": "Beta Monocerotis",
+  "x": 3854,
+  "y": 7291,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1804,
+      "x": -1395,
+      "y": 1144,
+      "temperature": -96,
+      "ringClass": 1,
+      "seed": 75037325,
+      "moons": [],
+      "surface": {
+        "gravity": 76,
+        "atmosphere": 0,
+        "radius": 76,
+        "mass": 44,
+        "distance": 352,
+        "temperature": -96,
+        "tilt": 8,
+        "rotation": 208,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 186,
+            "y": 15,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 120,
+            "y": 59,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 66,
+            "y": 31,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 102,
+            "y": 17,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 122,
+            "y": 8,
+            "type": 30,
+            "name": "Gallium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 299.12
+    },
+    {
+      "name": "Planet II",
+      "type": "Red Gas Giant",
+      "typeId": 56,
+      "size": 2,
+      "color": "Red",
+      "shielded": false,
+      "radius": 3366,
+      "x": 0,
+      "y": -3366,
+      "temperature": -144,
+      "ringClass": 1,
+      "seed": 4074373120,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Opalescent",
+          "typeId": 8,
+          "size": 0,
+          "color": "Cyan",
+          "shielded": false,
+          "radius": 35,
+          "x": 6,
+          "y": 34,
+          "temperature": -144,
+          "ringClass": 1,
+          "seed": 2228230,
+          "surface": {
+            "gravity": 22,
+            "atmosphere": 0,
+            "radius": 36,
+            "mass": 3,
+            "distance": 657,
+            "temperature": -144,
+            "tilt": -1,
+            "rotation": 171,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 218,
+                "y": 48,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 6,
+                "category": 4
+              },
+              {
+                "x": 141,
+                "y": 29,
+                "type": 17,
+                "name": "Argon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 38,
+                "y": 15,
+                "type": 17,
+                "name": "Argon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 197,
+                "y": 10,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 18,
+                "y": 28,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 4,
+                "category": 0
+              },
+              {
+                "x": 29,
+                "y": 21,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 3,
+                "category": 0
+              },
+              {
+                "x": 51,
+                "y": 47,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 58,
+                "y": 29,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 10,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 233,
+        "atmosphere": 65535,
+        "radius": 1114,
+        "mass": 29032,
+        "distance": 657,
+        "temperature": -144,
+        "tilt": -1,
+        "rotation": 104,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 486.56
+    },
+    {
+      "name": "Planet III",
+      "type": "Lanthanide",
+      "typeId": 3,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 4963,
+      "x": -4127,
+      "y": 2757,
+      "temperature": -167,
+      "ringClass": 0,
+      "seed": 180744161,
+      "moons": [],
+      "surface": {
+        "gravity": 45,
+        "atmosphere": 0,
+        "radius": 30,
+        "mass": 4,
+        "distance": 969,
+        "temperature": -167,
+        "tilt": 19,
+        "rotation": 201,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 156,
+            "y": 63,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 102,
+            "y": 35,
+            "type": 56,
+            "name": "Lanthanum",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 44,
+            "y": 28,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 56,
+            "y": 19,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 94,
+            "y": 32,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 37,
+            "y": 51,
+            "type": 57,
+            "name": "Cerium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 80,
+            "y": 57,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 154,
+            "y": 18,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 10,
+            "category": 4
+          },
+          {
+            "x": 199,
+            "y": 32,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 219,
+            "y": 26,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 30,
+            "y": 28,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 213,
+            "y": 17,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 98,
+            "y": 10,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 24,
+            "y": 29,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 68,
+            "y": 21,
+            "type": 60,
+            "name": "Promethium",
+            "amount": 8,
+            "category": 4
+          },
+          {
+            "x": 35,
+            "y": 36,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 10,
+            "y": 31,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 9,
+            "y": 21,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 209,
+            "y": 57,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 189,
+            "y": 48,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 9,
+            "category": 4
+          },
+          {
+            "x": 118,
+            "y": 37,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 18,
+            "y": 38,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 125,
+            "y": 13,
+            "type": 64,
+            "name": "Terbium",
+            "amount": 10,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 658.67
+    },
+    {
+      "name": "Planet IV",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 6156,
+      "x": -5891,
+      "y": 1786,
+      "temperature": -177,
+      "ringClass": 0,
+      "seed": 117106941,
+      "moons": [],
+      "surface": {
+        "gravity": 106,
+        "atmosphere": 150,
+        "radius": 103,
+        "mass": 113,
+        "distance": 1202,
+        "temperature": -177,
+        "tilt": -7,
+        "rotation": 46562,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 53,
+            "y": 29,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 164,
+            "y": 9,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 8,
+            "category": 5
+          },
+          {
+            "x": 139,
+            "y": 10,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 183,
+            "y": 42,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 165,
+            "y": 61,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 779.18
+    }
+  ]
+}

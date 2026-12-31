@@ -1,0 +1,314 @@
+{
+  "id": 501,
+  "name": "Microscopii",
+  "x": 4395,
+  "y": 9979,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 860,
+      "x": 608,
+      "y": 608,
+      "temperature": -16,
+      "ringClass": 2,
+      "seed": 39846496,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": 10,
+          "y": -34,
+          "temperature": -16,
+          "ringClass": 2,
+          "seed": 4292739082,
+          "surface": {
+            "gravity": 22,
+            "atmosphere": 166,
+            "radius": 37,
+            "mass": 3,
+            "distance": 168,
+            "temperature": 42,
+            "tilt": -2,
+            "rotation": 43977,
+            "weather": 3,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 38,
+                "y": 64,
+                "type": 48,
+                "name": "Indium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 97,
+                "y": 50,
+                "type": 48,
+                "name": "Indium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 58,
+                "y": 23,
+                "type": 48,
+                "name": "Indium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 189,
+                "y": 30,
+                "type": 48,
+                "name": "Indium",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 36,
+                "y": 33,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 225,
+                "y": 24,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 9,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 116,
+                "y": 20,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 48,
+                "y": 61,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              },
+              {
+                "x": 183,
+                "y": 11,
+                "type": 14,
+                "name": "Amorphous Trandicula",
+                "amount": 9,
+                "hp": 12,
+                "attributes": 226
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 95,
+          "x": 0,
+          "y": 95,
+          "temperature": -16,
+          "ringClass": 2,
+          "seed": 6225920,
+          "surface": {
+            "gravity": 21,
+            "atmosphere": 524,
+            "radius": 35,
+            "mass": 3,
+            "distance": 168,
+            "temperature": 71,
+            "tilt": -12,
+            "rotation": 266,
+            "weather": 5,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 74,
+                "y": 59,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 4,
+                "category": 0
+              },
+              {
+                "x": 63,
+                "y": 49,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 10,
+                "category": 0
+              },
+              {
+                "x": 14,
+                "y": 22,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 87,
+                "y": 39,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 26,
+                "y": 46,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 13,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 226,
+        "atmosphere": 65535,
+        "radius": 1132,
+        "mass": 29011,
+        "distance": 168,
+        "temperature": 66,
+        "tilt": -8,
+        "rotation": 80,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 167.84
+    },
+    {
+      "name": "Planet II",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 4793,
+      "x": -3041,
+      "y": -3705,
+      "temperature": -165,
+      "ringClass": 0,
+      "seed": 4052218911,
+      "moons": [],
+      "surface": {
+        "gravity": 70,
+        "atmosphere": 65535,
+        "radius": 354,
+        "mass": 887,
+        "distance": 936,
+        "temperature": -165,
+        "tilt": -13,
+        "rotation": 120,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 641.0
+    },
+    {
+      "name": "Planet III",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5776,
+      "x": -5337,
+      "y": -2211,
+      "temperature": -174,
+      "ringClass": 0,
+      "seed": 4150127399,
+      "moons": [],
+      "surface": {
+        "gravity": 283,
+        "atmosphere": 65535,
+        "radius": 1417,
+        "mass": 56904,
+        "distance": 1128,
+        "temperature": -174,
+        "tilt": -23,
+        "rotation": 101,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 741.41
+    },
+    {
+      "name": "Planet IV",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6501,
+      "x": -5406,
+      "y": 3611,
+      "temperature": -180,
+      "ringClass": 0,
+      "seed": 236710626,
+      "moons": [],
+      "surface": {
+        "gravity": 12,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 2,
+        "distance": 1270,
+        "temperature": -180,
+        "tilt": -13,
+        "rotation": 184,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 813.04
+    }
+  ]
+}

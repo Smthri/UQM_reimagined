@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ab4d9d2ea15624833c322669f349f1, type: 3}
+  m_Name: Precursor Flagship
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Melee.ShipWeapons
+  key: flagship
+  primary:
+    cost: 2
+    interval: 7
+    speed: 576
+    lifetime: 12
+    damage: 2
+    hitPoints: 2
+    radius: 2
+    volleyCost: 1
+    trackerCost: 3
+    trackingAngle: 22.5
+    period: 5
+    spread: 22.5
+    muzzle: 28
+    sideMuzzle: 20
+    aiRange: 288
+  secondary:
+    cost: 4
+    interval: 10
+    range: 100
+    damage: 1
+  extras:
+  - speed: 576
+    lifetime: 15
+    damage: 4
+    hitPoints: 4
+    radius: 3
+    cost: 4
+  - speed: 576
+    lifetime: 18
+    damage: 6
+    hitPoints: 6
+    radius: 4
+    cost: 6

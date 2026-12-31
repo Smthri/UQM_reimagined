@@ -1,0 +1,144 @@
+{
+  "ambient": [
+    {
+      "start": 4,
+      "count": 6,
+      "flags": 1,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 10,
+      "count": 5,
+      "flags": 1,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 15,
+      "count": 2,
+      "flags": 4,
+      "rate": 0.1,
+      "jitter": 0.1,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 17,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.1,
+      "jitter": 0.1,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 20,
+      "count": 2,
+      "flags": 2,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 0.1,
+      "variance": 3.0,
+      "mask": 128
+    },
+    {
+      "start": 22,
+      "count": 8,
+      "flags": 1,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 0.1,
+      "variance": 3.0,
+      "mask": 64
+    },
+    {
+      "start": 30,
+      "count": 3,
+      "flags": 1,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 0.1,
+      "variance": 3.0,
+      "mask": 32
+    },
+    {
+      "start": 33,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.1,
+      "jitter": 0.0,
+      "restart": 0.1,
+      "variance": 3.0,
+      "mask": 16
+    },
+    {
+      "start": 36,
+      "count": 25,
+      "flags": 1,
+      "rate": 0.016666666666666666,
+      "jitter": 0.06666666666666667,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 61,
+      "count": 15,
+      "flags": 1,
+      "rate": 0.016666666666666666,
+      "jitter": 0.06666666666666667,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    },
+    {
+      "start": 76,
+      "count": 17,
+      "flags": 1,
+      "rate": 0.016666666666666666,
+      "jitter": 0.06666666666666667,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 4096
+    },
+    {
+      "start": 93,
+      "count": 25,
+      "flags": 1,
+      "rate": 0.016666666666666666,
+      "jitter": 0.06666666666666667,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 0
+    }
+  ],
+  "transition": {
+    "start": 0,
+    "count": 0,
+    "flags": 0,
+    "rate": 0.0,
+    "jitter": 0.0,
+    "restart": 0.0,
+    "variance": 0.0,
+    "mask": 0
+  },
+  "talk": {
+    "start": 1,
+    "count": 3,
+    "flags": 0,
+    "rate": 0.06666666666666667,
+    "jitter": 0.06666666666666667,
+    "restart": 0.08333333333333333,
+    "variance": 0.375,
+    "mask": 0
+  }
+}

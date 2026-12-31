@@ -1,0 +1,67 @@
+{
+  "id": 349,
+  "name": "Beta Columbae",
+  "x": 770,
+  "y": 6602,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1228,
+      "x": -1083,
+      "y": 578,
+      "temperature": -220,
+      "ringClass": 0,
+      "seed": 37944261,
+      "moons": [],
+      "surface": {
+        "gravity": 50,
+        "atmosphere": 24,
+        "radius": 81,
+        "mass": 33,
+        "distance": 240,
+        "temperature": -220,
+        "tilt": -25,
+        "rotation": 283,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 223,
+            "y": 35,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 20,
+            "category": 1
+          },
+          {
+            "x": 20,
+            "y": 40,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 98,
+            "y": 22,
+            "type": 73,
+            "name": "Tungsten",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 221.6
+    }
+  ]
+}

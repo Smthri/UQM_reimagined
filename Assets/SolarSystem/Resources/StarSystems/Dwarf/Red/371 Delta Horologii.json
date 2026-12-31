@@ -1,0 +1,115 @@
+{
+  "id": 371,
+  "name": "Delta Horologii",
+  "x": 7360,
+  "y": 7184,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3586,
+      "x": 3162,
+      "y": -1691,
+      "temperature": -242,
+      "ringClass": 0,
+      "seed": 4184149082,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 25,
+        "mass": 1,
+        "distance": 700,
+        "temperature": -242,
+        "tilt": -9,
+        "rotation": 167,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 78,
+            "y": 16,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 511.19
+    },
+    {
+      "name": "Planet II",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6532,
+      "x": 6532,
+      "y": 0,
+      "temperature": -250,
+      "ringClass": 0,
+      "seed": 6532,
+      "moons": [],
+      "surface": {
+        "gravity": 61,
+        "atmosphere": 176,
+        "radius": 32,
+        "mass": 6,
+        "distance": 1276,
+        "temperature": -250,
+        "tilt": 13,
+        "rotation": 224,
+        "weather": 1,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 11,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 89,
+            "y": 16,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 205,
+            "y": 24,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 15,
+            "y": 38,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 816.06
+    }
+  ]
+}
