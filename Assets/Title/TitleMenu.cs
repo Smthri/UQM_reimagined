@@ -1,4 +1,7 @@
 using System.Collections;
+#if UNITY_STANDALONE_WIN && !UNITY_EDITOR
+using System.Runtime.InteropServices;
+#endif
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
@@ -21,7 +24,6 @@ namespace UQM.Title
         [Tooltip("Optional story prefabs after the two title cards. Empty slots use the static slides.")]
         public AnimatedImage[] introIllustrations = System.Array.Empty<AnimatedImage>();
         public GameObject logo;
-        public Texture2D unitySuffix;
         public Texture2D roster;
         public SetupPanel setup;
         public InputSystemUIInputModule input;
@@ -35,11 +37,25 @@ namespace UQM.Title
         LanguageSelector language;
         EventSystem Events => input.GetComponent<EventSystem>();
 
+#if UNITY_STANDALONE_WIN && !UNITY_EDITOR
+        // Keep the product name stable for existing save folders and PlayerPrefs.
+        [DllImport("user32.dll")]
+        static extern System.IntPtr GetActiveWindow();
+
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        static extern bool SetWindowText(System.IntPtr window, string text);
+
+        void OnApplicationFocus(bool focused)
+        {
+            if (focused && !Application.isBatchMode)
+                SetWindowText(GetActiveWindow(), "2155: A space exploration game");
+        }
+#endif
+
         void Awake()
         {
             PlayerProfile.ClearSelection();
             setup.Initialize(this);
-            TitlePanel.UnitySuffix(logo.transform, unitySuffix, new Vector2(.935f, -.60f), new Vector2(1.125f, -.05f));
             language = LanguageSelector.Create(this);
             // Both languages and the selection pointers are now in place.
             ApplyScanlines(menu);
