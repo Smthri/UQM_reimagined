@@ -43,18 +43,6 @@ namespace UQM.Title
             return image;
         }
 
-        // Part of the title in both languages. Scale with the artwork.
-        internal static GameObject UnitySuffix(Transform parent, Texture2D texture, Vector2 min, Vector2 max)
-        {
-            var rect = Rect(parent, "Unity", 0, 0, 0, 0);
-            rect.anchorMin = min;
-            rect.anchorMax = max;
-            var label = rect.gameObject.AddComponent<RawImage>();
-            label.texture = texture;
-            label.raycastTarget = false;
-            return rect.gameObject;
-        }
-
         protected SetupText Label(Transform parent, string text, int x, int y, int width, bool left = false,
             string russian = null)
         {

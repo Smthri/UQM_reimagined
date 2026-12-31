@@ -37,7 +37,7 @@ namespace UQM.Title
         Color tint;
         RawImage picture;
         AnimatedImage illustration;
-        GameObject presents, suffix;
+        GameObject presents;
         CanvasGroup subtitles, skip;
         Image fade;
         bool advance, finished;
@@ -86,7 +86,6 @@ namespace UQM.Title
             fit.aspectRatio = 320f / 200;
             picture = art.gameObject.AddComponent<RawImage>();
             picture.raycastTarget = false;
-            suffix = UnitySuffix(art, menu.unitySuffix, new Vector2(.845f, .434f), new Vector2(.995f, .524f));
 
             // The word PRESENTS is baked into title-001 below the IFL logo.
             if (GameLanguage.Russian)
@@ -216,7 +215,6 @@ namespace UQM.Title
             {
                 ++index;
                 ChangeArt();
-                suffix.SetActive(index == 1);
                 ColorUtility.TryParseHtmlString(slides[index].tint, out tint);
                 if (presents) presents.SetActive(index == 0);
                 caption = null;
