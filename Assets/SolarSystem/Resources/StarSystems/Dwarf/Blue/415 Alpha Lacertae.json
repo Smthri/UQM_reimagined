@@ -1,0 +1,438 @@
+{
+  "id": 415,
+  "name": "Alpha Lacertae",
+  "x": 8416,
+  "y": 8083,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Metal",
+      "typeId": 6,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 1798,
+      "x": -1790,
+      "y": 176,
+      "temperature": -51,
+      "ringClass": 1,
+      "seed": 11598082,
+      "moons": [],
+      "surface": {
+        "gravity": 40,
+        "atmosphere": 176,
+        "radius": 26,
+        "mass": 3,
+        "distance": 351,
+        "temperature": -51,
+        "tilt": 2,
+        "rotation": 262,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 154,
+            "y": 17,
+            "type": 25,
+            "name": "Iron",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 23,
+            "y": 52,
+            "type": 25,
+            "name": "Iron",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 80,
+            "y": 19,
+            "type": 25,
+            "name": "Iron",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 86,
+            "y": 41,
+            "type": 25,
+            "name": "Iron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 16,
+            "y": 44,
+            "type": 25,
+            "name": "Iron",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 81,
+            "y": 11,
+            "type": 25,
+            "name": "Iron",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 37,
+            "y": 42,
+            "type": 25,
+            "name": "Iron",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 49,
+            "y": 10,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 80,
+            "y": 50,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 125,
+            "y": 66,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 218,
+            "y": 24,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 20,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 71,
+            "y": 65,
+            "type": 46,
+            "name": "Silver",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 17,
+            "y": 62,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 111,
+            "y": 14,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 176,
+            "y": 41,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 195,
+            "y": 20,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 14,
+            "category": 1
+          },
+          {
+            "x": 180,
+            "y": 19,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 35,
+            "y": 52,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 98,
+            "y": 52,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 151,
+            "y": 32,
+            "type": 28,
+            "name": "Copper",
+            "amount": 19,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 298.35
+    },
+    {
+      "name": "Planet II",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 4483,
+      "x": -1302,
+      "y": -4290,
+      "temperature": -133,
+      "ringClass": 1,
+      "seed": 4013882090,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Quasi-Degenerate",
+          "typeId": 2,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 55,
+          "x": -35,
+          "y": 42,
+          "temperature": -133,
+          "ringClass": 1,
+          "seed": 2818013,
+          "surface": {
+            "gravity": 54,
+            "atmosphere": 0,
+            "radius": 37,
+            "mass": 7,
+            "distance": 876,
+            "temperature": -133,
+            "tilt": -4,
+            "rotation": 244,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 214,
+                "y": 21,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 8,
+                "category": 7
+              },
+              {
+                "x": 59,
+                "y": 53,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 9,
+                "category": 7
+              },
+              {
+                "x": 64,
+                "y": 34,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 9,
+                "category": 7
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 78,
+        "atmosphere": 202,
+        "radius": 80,
+        "mass": 50,
+        "distance": 876,
+        "temperature": -133,
+        "tilt": -11,
+        "rotation": 274,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 38,
+            "y": 39,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 57,
+            "y": 41,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 6,
+            "category": 5
+          },
+          {
+            "x": 167,
+            "y": 29,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 6,
+            "category": 5
+          },
+          {
+            "x": 191,
+            "y": 27,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 129,
+            "y": 49,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 207,
+            "y": 46,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 18,
+            "y": 12,
+            "type": 80,
+            "name": "Thallium",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 81,
+            "y": 53,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 196,
+            "y": 15,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          }
+        ]
+      },
+      "periodSeconds": 608.43
+    },
+    {
+      "name": "Planet III",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 7090,
+      "x": 6953,
+      "y": -1384,
+      "temperature": -162,
+      "ringClass": 0,
+      "seed": 4204272425,
+      "moons": [],
+      "surface": {
+        "gravity": 20,
+        "atmosphere": 208,
+        "radius": 34,
+        "mass": 2,
+        "distance": 1385,
+        "temperature": -162,
+        "tilt": -16,
+        "rotation": 27807,
+        "weather": 1,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 17,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 5,
+            "category": 0
+          },
+          {
+            "x": 207,
+            "y": 58,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 3,
+            "category": 0
+          },
+          {
+            "x": 202,
+            "y": 11,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 64,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 8,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 869.94
+    }
+  ]
+}

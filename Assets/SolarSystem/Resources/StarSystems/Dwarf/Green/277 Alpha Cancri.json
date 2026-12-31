@@ -1,0 +1,621 @@
+{
+  "id": 277,
+  "name": "Alpha Cancri",
+  "x": 4937,
+  "y": 5145,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Treasure",
+      "typeId": 4,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 1010,
+      "x": 561,
+      "y": -840,
+      "temperature": -36,
+      "ringClass": 2,
+      "seed": 4239917617,
+      "moons": [],
+      "surface": {
+        "gravity": 70,
+        "atmosphere": 24,
+        "radius": 35,
+        "mass": 9,
+        "distance": 197,
+        "temperature": -7,
+        "tilt": 28,
+        "rotation": 233,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 155,
+            "y": 36,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 75,
+            "y": 54,
+            "type": 78,
+            "name": "Gold",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 188,
+            "y": 36,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 67,
+            "y": 40,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 19,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 32,
+            "y": 57,
+            "type": 9,
+            "name": "Carousel Beast",
+            "amount": 10,
+            "hp": 15,
+            "attributes": 212
+          }
+        ]
+      },
+      "periodSeconds": 190.26
+    },
+    {
+      "name": "Planet II",
+      "type": "Acid",
+      "typeId": 10,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1813,
+      "x": -1008,
+      "y": -1508,
+      "temperature": -97,
+      "ringClass": 1,
+      "seed": 4196203536,
+      "moons": [],
+      "surface": {
+        "gravity": 32,
+        "atmosphere": 0,
+        "radius": 34,
+        "mass": 4,
+        "distance": 354,
+        "temperature": -97,
+        "tilt": 30,
+        "rotation": 237,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 121,
+            "y": 36,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 32,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 197,
+            "y": 21,
+            "type": 100,
+            "name": "Sulfuric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 129,
+            "y": 53,
+            "type": 103,
+            "name": "Formic Acid",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 72,
+            "y": 24,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 201,
+            "y": 19,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 34,
+            "y": 22,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 102,
+            "y": 66,
+            "type": 102,
+            "name": "Hydrocyanic Acid",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 15,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 176,
+            "y": 14,
+            "type": 104,
+            "name": "Phosphoric Acid",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 35,
+            "y": 29,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 232,
+            "y": 38,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 210,
+            "y": 17,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 100,
+            "y": 38,
+            "type": 132,
+            "name": "Nitric Acid",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 300.29
+    },
+    {
+      "name": "Planet III",
+      "type": "Ultraviolet",
+      "typeId": 30,
+      "size": 1,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 3025,
+      "x": 2515,
+      "y": 1680,
+      "temperature": -137,
+      "ringClass": 1,
+      "seed": 110102995,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": 3,
+          "y": 34,
+          "temperature": -137,
+          "ringClass": 1,
+          "seed": 2228227,
+          "surface": {
+            "gravity": 30,
+            "atmosphere": 0,
+            "radius": 30,
+            "mass": 3,
+            "distance": 591,
+            "temperature": -137,
+            "tilt": 13,
+            "rotation": 29340,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 207,
+                "y": 41,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 232,
+                "y": 49,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 27,
+                "y": 41,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 191,
+                "y": 54,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 150,
+                "y": 57,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 159,
+                "y": 46,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 111,
+                "y": 11,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 13,
+                "y": 61,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 10,
+                "y": 31,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 74,
+                "y": 9,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 49,
+                "y": 9,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 20,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 155,
+        "atmosphere": 154,
+        "radius": 105,
+        "mass": 171,
+        "distance": 591,
+        "temperature": -137,
+        "tilt": -42,
+        "rotation": 296,
+        "weather": 2,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 23,
+            "y": 15,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 62,
+            "y": 30,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 19,
+            "category": 6
+          },
+          {
+            "x": 45,
+            "y": 44,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 15,
+            "category": 6
+          },
+          {
+            "x": 225,
+            "y": 44,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 150,
+            "y": 38,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 18,
+            "category": 6
+          },
+          {
+            "x": 118,
+            "y": 16,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 15,
+            "category": 6
+          },
+          {
+            "x": 157,
+            "y": 58,
+            "type": 83,
+            "name": "Polonium",
+            "amount": 20,
+            "category": 6
+          },
+          {
+            "x": 82,
+            "y": 54,
+            "type": 78,
+            "name": "Gold",
+            "amount": 17,
+            "category": 5
+          },
+          {
+            "x": 155,
+            "y": 61,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 57,
+            "y": 27,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 36,
+            "y": 17,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          },
+          {
+            "x": 50,
+            "y": 40,
+            "type": 20,
+            "name": "Scandium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 191,
+            "y": 34,
+            "type": 20,
+            "name": "Scandium",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 61,
+            "y": 36,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 29,
+            "y": 60,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 25,
+            "y": 51,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 107,
+            "y": 9,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 84,
+            "y": 54,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 171,
+            "y": 18,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 98,
+            "y": 11,
+            "type": 10,
+            "name": "Mysterious Bees",
+            "amount": 3,
+            "hp": 3,
+            "attributes": 100
+          },
+          {
+            "x": 55,
+            "y": 58,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 189,
+            "y": 9,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 220,
+            "y": 60,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 26,
+            "y": 13,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 188,
+            "y": 22,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 18,
+            "y": 8,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 34,
+            "y": 36,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 206,
+            "y": 8,
+            "type": 1,
+            "name": "Macrocillia",
+            "amount": 6,
+            "hp": 1,
+            "attributes": 0
+          }
+        ]
+      },
+      "periodSeconds": 447.67
+    }
+  ]
+}

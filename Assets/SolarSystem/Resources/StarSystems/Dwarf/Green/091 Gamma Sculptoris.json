@@ -1,0 +1,51 @@
+{
+  "id": 91,
+  "name": "Gamma Sculptoris",
+  "x": 6083,
+  "y": 1625,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 2648,
+      "x": 1471,
+      "y": 2201,
+      "temperature": -127,
+      "ringClass": 1,
+      "seed": 144246207,
+      "moons": [],
+      "surface": {
+        "gravity": 14,
+        "atmosphere": 0,
+        "radius": 25,
+        "mass": 1,
+        "distance": 517,
+        "temperature": -127,
+        "tilt": -3,
+        "rotation": 219,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 191,
+            "y": 10,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 6,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 403.52
+    }
+  ]
+}

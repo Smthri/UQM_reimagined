@@ -1,0 +1,235 @@
+{
+  "id": 147,
+  "name": "Delta Bootis",
+  "x": 217,
+  "y": 2509,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4557,
+      "x": -4210,
+      "y": 1743,
+      "temperature": -218,
+      "ringClass": 0,
+      "seed": 114290574,
+      "moons": [],
+      "surface": {
+        "gravity": 44,
+        "atmosphere": 0,
+        "radius": 31,
+        "mass": 4,
+        "distance": 890,
+        "temperature": -218,
+        "tilt": -9,
+        "rotation": 282,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 82,
+            "y": 21,
+            "type": 99,
+            "name": "Methane",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 177,
+            "y": 34,
+            "type": 99,
+            "name": "Methane",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 44,
+            "y": 64,
+            "type": 99,
+            "name": "Methane",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 25,
+            "y": 20,
+            "type": 99,
+            "name": "Methane",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 65,
+            "y": 18,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 119,
+            "y": 66,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 616.25
+    },
+    {
+      "name": "Planet II",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5961,
+      "x": 1162,
+      "y": 5846,
+      "temperature": -225,
+      "ringClass": 0,
+      "seed": 383124618,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Alkali",
+          "typeId": 11,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -74,
+          "y": -15,
+          "temperature": -225,
+          "ringClass": 0,
+          "seed": 4294049718,
+          "surface": {
+            "gravity": 35,
+            "atmosphere": 30,
+            "radius": 34,
+            "mass": 4,
+            "distance": 1164,
+            "temperature": -225,
+            "tilt": 5,
+            "rotation": 289,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 108,
+                "y": 50,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 173,
+                "y": 54,
+                "type": 55,
+                "name": "Barium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 79,
+                "y": 29,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 184,
+                "y": 32,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 15,
+                "category": 2
+              },
+              {
+                "x": 39,
+                "y": 18,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 19,
+                "y": 15,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 14,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 82,
+        "atmosphere": 150,
+        "radius": 83,
+        "mass": 57,
+        "distance": 1164,
+        "temperature": -225,
+        "tilt": 16,
+        "rotation": 188,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 107,
+            "y": 18,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 9,
+            "category": 5
+          },
+          {
+            "x": 9,
+            "y": 29,
+            "type": 76,
+            "name": "Iridium",
+            "amount": 8,
+            "category": 5
+          },
+          {
+            "x": 163,
+            "y": 61,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 23,
+            "y": 29,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 759.86
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 428,
+  "name": "Zeta Aquarii",
+  "x": 8625,
+  "y": 8562,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 4859,
+      "x": -4040,
+      "y": 2699,
+      "temperature": -220,
+      "ringClass": 0,
+      "seed": 176943160,
+      "moons": [],
+      "surface": {
+        "gravity": 83,
+        "atmosphere": 0,
+        "radius": 84,
+        "mass": 59,
+        "distance": 949,
+        "temperature": -220,
+        "tilt": 2,
+        "rotation": 237,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 32,
+            "y": 14,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 37,
+            "y": 38,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 10,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 123,
+            "y": 57,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 79,
+            "y": 8,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 4,
+            "category": 0
+          },
+          {
+            "x": 111,
+            "y": 29,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 5,
+            "category": 0
+          },
+          {
+            "x": 57,
+            "y": 16,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 1,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 647.88
+    },
+    {
+      "name": "Planet II",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 6954,
+      "x": -6425,
+      "y": -2661,
+      "temperature": -228,
+      "ringClass": 0,
+      "seed": 4120635111,
+      "moons": [],
+      "surface": {
+        "gravity": 66,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 7,
+        "distance": 1358,
+        "temperature": -228,
+        "tilt": -16,
+        "rotation": 172,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 8,
+            "y": 51,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 173,
+            "y": 45,
+            "type": 86,
+            "name": "Francium",
+            "amount": 8,
+            "category": 6
+          },
+          {
+            "x": 22,
+            "y": 27,
+            "type": 86,
+            "name": "Francium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 178,
+            "y": 22,
+            "type": 86,
+            "name": "Francium",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 93,
+            "y": 14,
+            "type": 87,
+            "name": "Radium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 81,
+            "y": 28,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 30,
+            "y": 61,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 33,
+            "y": 49,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 117,
+            "y": 48,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 185,
+            "y": 27,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 94,
+            "y": 17,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 66,
+            "y": 30,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 22,
+            "y": 15,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 13,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 856.9
+    }
+  ]
+}

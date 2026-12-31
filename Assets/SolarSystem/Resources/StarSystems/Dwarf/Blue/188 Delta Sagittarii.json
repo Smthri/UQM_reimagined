@@ -1,0 +1,553 @@
+{
+  "id": 188,
+  "name": "Delta Sagittarii",
+  "x": 6562,
+  "y": 3020,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Fluorescent",
+      "typeId": 29,
+      "size": 1,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 2284,
+      "x": -2186,
+      "y": 663,
+      "temperature": -77,
+      "ringClass": 1,
+      "seed": 43513718,
+      "moons": [],
+      "surface": {
+        "gravity": 162,
+        "atmosphere": 0,
+        "radius": 107,
+        "mass": 186,
+        "distance": 446,
+        "temperature": -77,
+        "tilt": -4,
+        "rotation": 13479,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 74,
+            "y": 66,
+            "type": 42,
+            "name": "Technetium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 96,
+            "y": 12,
+            "type": 42,
+            "name": "Technetium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 181,
+            "y": 64,
+            "type": 42,
+            "name": "Technetium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 10,
+            "y": 11,
+            "type": 42,
+            "name": "Technetium",
+            "amount": 19,
+            "category": 6
+          },
+          {
+            "x": 217,
+            "y": 53,
+            "type": 42,
+            "name": "Technetium",
+            "amount": 19,
+            "category": 6
+          },
+          {
+            "x": 193,
+            "y": 54,
+            "type": 9,
+            "name": "Neon",
+            "amount": 14,
+            "category": 3
+          },
+          {
+            "x": 201,
+            "y": 28,
+            "type": 9,
+            "name": "Neon",
+            "amount": 14,
+            "category": 3
+          },
+          {
+            "x": 15,
+            "y": 51,
+            "type": 9,
+            "name": "Neon",
+            "amount": 11,
+            "category": 3
+          },
+          {
+            "x": 18,
+            "y": 22,
+            "type": 9,
+            "name": "Neon",
+            "amount": 20,
+            "category": 3
+          },
+          {
+            "x": 49,
+            "y": 34,
+            "type": 85,
+            "name": "Radon",
+            "amount": 1,
+            "category": 3
+          },
+          {
+            "x": 152,
+            "y": 61,
+            "type": 85,
+            "name": "Radon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 57,
+            "y": 8,
+            "type": 85,
+            "name": "Radon",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 143,
+            "y": 43,
+            "type": 85,
+            "name": "Radon",
+            "amount": 5,
+            "category": 3
+          },
+          {
+            "x": 18,
+            "y": 61,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 155,
+            "y": 14,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 177,
+            "y": 34,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 124,
+            "y": 58,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 5,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 359.56
+    },
+    {
+      "name": "Planet II",
+      "type": "Metal",
+      "typeId": 6,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 6662,
+      "x": 3701,
+      "y": -5539,
+      "temperature": -158,
+      "ringClass": 0,
+      "seed": 3931967093,
+      "moons": [],
+      "surface": {
+        "gravity": 42,
+        "atmosphere": 184,
+        "radius": 29,
+        "mass": 4,
+        "distance": 1301,
+        "temperature": -158,
+        "tilt": 29,
+        "rotation": 161,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 197,
+            "y": 63,
+            "type": 25,
+            "name": "Iron",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 122,
+            "y": 52,
+            "type": 25,
+            "name": "Iron",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 147,
+            "y": 29,
+            "type": 25,
+            "name": "Iron",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 192,
+            "y": 45,
+            "type": 25,
+            "name": "Iron",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 181,
+            "y": 31,
+            "type": 25,
+            "name": "Iron",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 35,
+            "y": 58,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 151,
+            "y": 31,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 232,
+            "y": 37,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 9,
+            "y": 62,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 184,
+            "y": 17,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 122,
+            "y": 60,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 37,
+            "y": 18,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 226,
+            "y": 44,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 13,
+            "category": 6
+          },
+          {
+            "x": 65,
+            "y": 31,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 78,
+            "y": 61,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 197,
+            "y": 50,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 18,
+            "category": 6
+          },
+          {
+            "x": 220,
+            "y": 49,
+            "type": 28,
+            "name": "Copper",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 14,
+            "y": 52,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 124,
+            "y": 45,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 38,
+            "y": 16,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 33,
+            "y": 17,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 192,
+            "y": 15,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 20,
+            "y": 50,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 91,
+            "y": 49,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 87,
+            "y": 21,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 213,
+            "y": 36,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 98,
+            "y": 23,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 16,
+            "y": 64,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 76,
+            "y": 46,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 38,
+            "y": 33,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          },
+          {
+            "x": 128,
+            "y": 51,
+            "type": 8,
+            "name": "Glowing Medusa",
+            "amount": 3,
+            "hp": 8,
+            "attributes": 146
+          }
+        ]
+      },
+      "periodSeconds": 828.7
+    },
+    {
+      "name": "Planet III",
+      "type": "Azure",
+      "typeId": 18,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7285,
+      "x": -2788,
+      "y": 6730,
+      "temperature": -163,
+      "ringClass": 0,
+      "seed": 441120028,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 30,
+        "radius": 26,
+        "mass": 1,
+        "distance": 1423,
+        "temperature": -163,
+        "tilt": -1,
+        "rotation": 252,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 188,
+            "y": 36,
+            "type": 48,
+            "name": "Indium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 101,
+            "y": 53,
+            "type": 48,
+            "name": "Indium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 18,
+            "y": 10,
+            "type": 48,
+            "name": "Indium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 191,
+            "y": 35,
+            "type": 48,
+            "name": "Indium",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 114,
+            "y": 25,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 63,
+            "y": 43,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 888.55
+    }
+  ]
+}

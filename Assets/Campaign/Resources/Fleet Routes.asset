@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5aeba4cf04049a40b8ae7136b409e3f, type: 3}
+  m_Name: Fleet Routes
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Campaign.FleetRoutes
+  pkunkMeeting: {x: 4970, y: 400}
+  thraddashRaid: {x: 4879, y: 7201}
+  ilwrathApproach: {x: 2500, y: 8070}
+  ilwrathBattle: {x: 2517, y: 8214}
+  organon: {x: 6858, y: 577}
+  utwigFront: {x: 7208, y: 7000}
+  supoxFront: {x: 6479, y: 7541}
+  rebelBase: {x: 5150, y: 0}
+  pkunkDays: 182
+  thraddashDays: 14
+  thraddashRecallDays: 10
+  ilwrathDays: 90
+  myconDays: 30
+  interventionDays: 21
+  thraddashBattleDays: 14
+  ilwrathBattleDays: 128
+  myconBattleDays: 14
+  interventionHalfDays: 80
+  marchUnitsPerDay: 158

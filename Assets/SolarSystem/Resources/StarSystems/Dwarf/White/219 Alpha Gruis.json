@@ -1,0 +1,123 @@
+{
+  "id": 219,
+  "name": "Alpha Gruis",
+  "x": 2274,
+  "y": 3663,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6969,
+      "x": 682,
+      "y": -6936,
+      "temperature": -138,
+      "ringClass": 1,
+      "seed": 3840410282,
+      "moons": [],
+      "surface": {
+        "gravity": 91,
+        "atmosphere": 0,
+        "radius": 87,
+        "mass": 69,
+        "distance": 1361,
+        "temperature": -138,
+        "tilt": 29,
+        "rotation": 256,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 55,
+            "y": 9,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 16,
+            "y": 14,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 125,
+            "y": 37,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 16,
+            "y": 19,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 150,
+            "y": 44,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 94,
+            "y": 35,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 172,
+            "y": 20,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 162,
+            "y": 14,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 57,
+            "y": 25,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 173,
+            "y": 49,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 3,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 858.34
+    }
+  ]
+}

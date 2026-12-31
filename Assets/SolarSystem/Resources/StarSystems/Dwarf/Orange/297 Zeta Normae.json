@@ -1,0 +1,75 @@
+{
+  "id": 297,
+  "name": "Zeta Normae",
+  "x": 2159,
+  "y": 5614,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 5982,
+      "x": -5527,
+      "y": -2289,
+      "temperature": -225,
+      "ringClass": 0,
+      "seed": 4145015401,
+      "moons": [],
+      "surface": {
+        "gravity": 26,
+        "atmosphere": 218,
+        "radius": 27,
+        "mass": 2,
+        "distance": 1168,
+        "temperature": -225,
+        "tilt": 2,
+        "rotation": 45574,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 112,
+            "y": 13,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 18,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 232,
+            "y": 45,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 91,
+            "y": 11,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 761.95
+    }
+  ]
+}

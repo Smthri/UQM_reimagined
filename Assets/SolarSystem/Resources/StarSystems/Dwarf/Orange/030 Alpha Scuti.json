@@ -1,0 +1,209 @@
+{
+  "id": 30,
+  "name": "Alpha Scuti",
+  "x": 5039,
+  "y": 373,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Magnetic",
+      "typeId": 41,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5202,
+      "x": -2453,
+      "y": -4588,
+      "temperature": -221,
+      "ringClass": 0,
+      "seed": 3994351211,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Green",
+          "typeId": 13,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -29,
+          "y": -70,
+          "temperature": -221,
+          "ringClass": 0,
+          "seed": 4290445283,
+          "surface": {
+            "gravity": 31,
+            "atmosphere": 162,
+            "radius": 32,
+            "mass": 3,
+            "distance": 1016,
+            "temperature": -221,
+            "tilt": -8,
+            "rotation": 216,
+            "weather": 2,
+            "tectonics": 4,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Carbide",
+          "typeId": 15,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 95,
+          "x": 94,
+          "y": 9,
+          "temperature": -221,
+          "ringClass": 0,
+          "seed": 589918,
+          "surface": {
+            "gravity": 29,
+            "atmosphere": 0,
+            "radius": 28,
+            "mass": 2,
+            "distance": 1016,
+            "temperature": -221,
+            "tilt": -4,
+            "rotation": 230,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 227,
+                "y": 45,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 231,
+                "y": 15,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 153,
+                "y": 63,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 213,
+                "y": 11,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 24,
+                "y": 42,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 220,
+                "y": 52,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 20,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 136,
+        "atmosphere": 0,
+        "radius": 89,
+        "mass": 108,
+        "distance": 1016,
+        "temperature": -221,
+        "tilt": -15,
+        "rotation": 285,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 208,
+            "y": 43,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 18,
+            "y": 36,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 186,
+            "y": 20,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 151,
+            "y": 65,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 40,
+            "y": 24,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 15,
+            "type": 40,
+            "name": "Niobium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 93,
+            "y": 9,
+            "type": 25,
+            "name": "Iron",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 683.28
+    }
+  ]
+}

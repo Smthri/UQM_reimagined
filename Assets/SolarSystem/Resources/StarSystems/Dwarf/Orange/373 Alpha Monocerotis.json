@@ -1,0 +1,147 @@
+{
+  "id": 373,
+  "name": "Alpha Monocerotis",
+  "x": 3875,
+  "y": 7187,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4744,
+      "x": 4744,
+      "y": 0,
+      "temperature": -219,
+      "ringClass": 0,
+      "seed": 4744,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 22,
+        "radius": 35,
+        "mass": 4,
+        "distance": 927,
+        "temperature": -219,
+        "tilt": -4,
+        "rotation": 259,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 188,
+            "y": 53,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 218,
+            "y": 24,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 118,
+            "y": 26,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 635.89
+    },
+    {
+      "name": "Planet II",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 6134,
+      "x": 6016,
+      "y": 1196,
+      "temperature": -225,
+      "ringClass": 0,
+      "seed": 78387072,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 4,
+        "distance": 1198,
+        "temperature": -225,
+        "tilt": 16,
+        "rotation": 247,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 23,
+            "y": 49,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 18,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 184,
+            "y": 47,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 220,
+            "y": 21,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 211,
+            "y": 32,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 176,
+            "y": 23,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 777.01
+    }
+  ]
+}

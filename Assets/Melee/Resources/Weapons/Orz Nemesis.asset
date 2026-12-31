@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ab4d9d2ea15624833c322669f349f1, type: 3}
+  m_Name: Orz Nemesis
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Melee.ShipWeapons
+  key: nemesis
+  primary:
+    cost: 6
+    interval: 5
+    speed: 720
+    lifetime: 12
+    damage: 3
+    hitPoints: 2
+    radius: 3
+    aiRange: 360
+  secondary:
+    cost: 0
+    interval: 13
+    speed: 240
+    lifetime: 900
+    damage: 1
+    hitPoints: 3
+    radius: 3
+    count: 8
+    turnRate: 340
+    period: 12
+  extras: []

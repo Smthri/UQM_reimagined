@@ -1,0 +1,115 @@
+{
+  "id": 186,
+  "name": "Beta Puppis",
+  "x": 8291,
+  "y": 2979,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 3228,
+      "x": -2496,
+      "y": -2048,
+      "temperature": -207,
+      "ringClass": 0,
+      "seed": 4160812608,
+      "moons": [],
+      "surface": {
+        "gravity": 53,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 7,
+        "distance": 630,
+        "temperature": -207,
+        "tilt": 0,
+        "rotation": 207,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 105,
+            "y": 49,
+            "type": 99,
+            "name": "Methane",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 18,
+            "y": 8,
+            "type": 99,
+            "name": "Methane",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 73,
+            "y": 26,
+            "type": 99,
+            "name": "Methane",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 133,
+            "y": 33,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 16,
+            "y": 12,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 21,
+            "y": 44,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 203,
+            "y": 30,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 90,
+            "y": 29,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 182,
+            "y": 20,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 470.93
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": 383,
+  "name": "Delta Geminorum",
+  "x": 4645,
+  "y": 7479,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2405,
+      "x": -921,
+      "y": 2221,
+      "temperature": -235,
+      "ringClass": 0,
+      "seed": 145620071,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 172,
+        "radius": 35,
+        "mass": 1,
+        "distance": 470,
+        "temperature": -235,
+        "tilt": -10,
+        "rotation": 51536,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 169,
+            "y": 57,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 13,
+            "category": 3
+          },
+          {
+            "x": 207,
+            "y": 48,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 23,
+            "y": 34,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 13,
+            "category": 3
+          },
+          {
+            "x": 182,
+            "y": 35,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 34,
+            "y": 19,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 13,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 210,
+            "y": 16,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 178,
+            "y": 23,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 199,
+            "y": 55,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          }
+        ]
+      },
+      "periodSeconds": 374.33
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "id": 114,
+  "name": "Vela",
+  "x": 3345,
+  "y": 1931,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "START_COLONY",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": true,
+      "radius": 588,
+      "x": 543,
+      "y": -225,
+      "temperature": -41,
+      "ringClass": 2,
+      "seed": 4284547454,
+      "moons": [],
+      "surface": {
+        "gravity": 87,
+        "atmosphere": 98,
+        "radius": 84,
+        "mass": 62,
+        "distance": 115,
+        "temperature": 28,
+        "tilt": -28,
+        "rotation": 212,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 124.77
+    },
+    {
+      "name": "Planet II",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1281,
+      "x": -250,
+      "y": -1257,
+      "temperature": -116,
+      "ringClass": 1,
+      "seed": 4212653830,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 0,
+        "radius": 31,
+        "mass": 1,
+        "distance": 250,
+        "temperature": -116,
+        "tilt": -10,
+        "rotation": 181,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 103,
+            "y": 10,
+            "type": 9,
+            "name": "Neon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 117,
+            "y": 8,
+            "type": 17,
+            "name": "Argon",
+            "amount": 3,
+            "category": 3
+          },
+          {
+            "x": 155,
+            "y": 60,
+            "type": 17,
+            "name": "Argon",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 153,
+            "y": 28,
+            "type": 17,
+            "name": "Argon",
+            "amount": 4,
+            "category": 3
+          },
+          {
+            "x": 33,
+            "y": 53,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 1,
+            "category": 3
+          },
+          {
+            "x": 14,
+            "y": 31,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 142,
+            "y": 29,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 6,
+            "category": 3
+          },
+          {
+            "x": 14,
+            "y": 50,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 221,
+            "y": 35,
+            "type": 1,
+            "name": "Helium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 135,
+            "y": 45,
+            "type": 1,
+            "name": "Helium",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 33,
+            "y": 64,
+            "type": 1,
+            "name": "Helium",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 126,
+            "y": 53,
+            "type": 1,
+            "name": "Helium",
+            "amount": 7,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 229.02
+    },
+    {
+      "name": "Planet III",
+      "type": "Redux",
+      "typeId": 37,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2690,
+      "x": 1706,
+      "y": 2079,
+      "temperature": -165,
+      "ringClass": 0,
+      "seed": 136251050,
+      "moons": [],
+      "surface": {
+        "gravity": 96,
+        "atmosphere": 0,
+        "radius": 101,
+        "mass": 99,
+        "distance": 525,
+        "temperature": -165,
+        "tilt": -10,
+        "rotation": 283,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 77,
+            "y": 51,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 7,
+            "category": 1
+          },
+          {
+            "x": 209,
+            "y": 39,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 10,
+            "category": 1
+          },
+          {
+            "x": 97,
+            "y": 46,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 221,
+            "y": 36,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 208,
+            "y": 8,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 117,
+            "y": 11,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 202,
+            "y": 14,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 9,
+            "category": 1
+          },
+          {
+            "x": 155,
+            "y": 29,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 191,
+            "y": 19,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 7,
+            "category": 1
+          },
+          {
+            "x": 131,
+            "y": 66,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 87,
+            "y": 35,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 7,
+            "category": 1
+          },
+          {
+            "x": 58,
+            "y": 19,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 71,
+            "y": 32,
+            "type": 39,
+            "name": "Zirconium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 31,
+            "y": 28,
+            "type": 39,
+            "name": "Zirconium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 106,
+            "y": 46,
+            "type": 39,
+            "name": "Zirconium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 38,
+            "y": 22,
+            "type": 39,
+            "name": "Zirconium",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 408.5
+    },
+    {
+      "name": "Planet IV",
+      "type": "Violet Gas Giant",
+      "typeId": 57,
+      "size": 2,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 4362,
+      "x": -851,
+      "y": -4279,
+      "temperature": -188,
+      "ringClass": 0,
+      "seed": 4014603437,
+      "moons": [],
+      "surface": {
+        "gravity": 98,
+        "atmosphere": 65535,
+        "radius": 492,
+        "mass": 2382,
+        "distance": 852,
+        "temperature": -188,
+        "tilt": 6,
+        "rotation": 142,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 595.58
+    },
+    {
+      "name": "Planet V",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6393,
+      "x": -5907,
+      "y": 2446,
+      "temperature": -203,
+      "ringClass": 0,
+      "seed": 160360685,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 1,
+        "distance": 1249,
+        "temperature": -203,
+        "tilt": -4,
+        "rotation": 289,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 96,
+            "y": 35,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 53,
+            "y": 61,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 183,
+            "y": 13,
+            "type": 8,
+            "name": "Fluorine",
+            "amount": 7,
+            "category": 1
+          },
+          {
+            "x": 103,
+            "y": 9,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 9,
+            "category": 1
+          },
+          {
+            "x": 19,
+            "y": 64,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 175,
+            "y": 20,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 14,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 802.49
+    },
+    {
+      "name": "Planet VI",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 7332,
+      "x": -2129,
+      "y": -7017,
+      "temperature": -208,
+      "ringClass": 0,
+      "seed": 3835164591,
+      "moons": [],
+      "surface": {
+        "gravity": 105,
+        "atmosphere": 0,
+        "radius": 109,
+        "mass": 126,
+        "distance": 1432,
+        "temperature": -208,
+        "tilt": -6,
+        "rotation": 285,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 159,
+            "y": 44,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 43,
+            "y": 55,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 168,
+            "y": 20,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 224,
+            "y": 22,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 83,
+            "y": 66,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 108,
+            "y": 22,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 1,
+            "category": 0
+          },
+          {
+            "x": 203,
+            "y": 35,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 15,
+            "y": 27,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 47,
+            "y": 20,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 30,
+            "y": 50,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 106,
+            "y": 13,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 166,
+            "y": 14,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 893.02
+    }
+  ]
+}

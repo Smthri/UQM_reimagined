@@ -1,0 +1,131 @@
+{
+  "id": 165,
+  "name": "Achernar",
+  "x": 5375,
+  "y": 2729,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 5540,
+      "x": -5514,
+      "y": -543,
+      "temperature": -147,
+      "ringClass": 1,
+      "seed": 4259441270,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 1,
+        "distance": 1082,
+        "temperature": -147,
+        "tilt": 23,
+        "rotation": 252,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 80,
+            "y": 51,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 132,
+            "y": 19,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 129,
+            "y": 66,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 11,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 717.67
+    },
+    {
+      "name": "Planet II",
+      "type": "Yttric",
+      "typeId": 1,
+      "size": 0,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 6260,
+      "x": -4427,
+      "y": 4426,
+      "temperature": -154,
+      "ringClass": 0,
+      "seed": 290123445,
+      "moons": [],
+      "surface": {
+        "gravity": 51,
+        "atmosphere": 20,
+        "radius": 35,
+        "mass": 6,
+        "distance": 1223,
+        "temperature": -154,
+        "tilt": 3,
+        "rotation": 250,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 232,
+            "y": 25,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 19,
+            "category": 4
+          },
+          {
+            "x": 19,
+            "y": 44,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 18,
+            "category": 4
+          },
+          {
+            "x": 217,
+            "y": 11,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 52,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 789.43
+    }
+  ]
+}

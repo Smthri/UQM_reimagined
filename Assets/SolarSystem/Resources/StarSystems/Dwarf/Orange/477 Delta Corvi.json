@@ -1,0 +1,75 @@
+{
+  "id": 477,
+  "name": "Delta Corvi",
+  "x": 1000,
+  "y": 9395,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 4616,
+      "x": -2929,
+      "y": -3568,
+      "temperature": -218,
+      "ringClass": 0,
+      "seed": 4061197455,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 2,
+        "distance": 902,
+        "temperature": -218,
+        "tilt": 9,
+        "rotation": 296,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 184,
+            "y": 50,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 12,
+            "y": 47,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 54,
+            "y": 27,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 169,
+            "y": 11,
+            "type": 47,
+            "name": "Cadmium",
+            "amount": 11,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 622.46
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 153,
+  "name": "Alpha Vulpeculae",
+  "x": 3654,
+  "y": 2587,
+  "starColor": "Green",
+  "starSize": "Supergiant",
+  "special": "MELNORME3",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4857,
+      "x": 3080,
+      "y": 3754,
+      "temperature": 1892,
+      "ringClass": 4,
+      "seed": 246025224,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Opalescent",
+          "typeId": 8,
+          "size": 0,
+          "color": "Cyan",
+          "shielded": false,
+          "radius": 35,
+          "x": 10,
+          "y": 33,
+          "temperature": 1892,
+          "ringClass": 4,
+          "seed": 2162698,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 2,
+            "distance": 949,
+            "temperature": 1892,
+            "tilt": -16,
+            "rotation": 52021,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 20,
+                "y": 24,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 206,
+                "y": 38,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 20,
+                "category": 4
+              },
+              {
+                "x": 124,
+                "y": 26,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 17,
+                "category": 4
+              },
+              {
+                "x": 29,
+                "y": 54,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 185,
+                "y": 21,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 12,
+                "category": 4
+              },
+              {
+                "x": 27,
+                "y": 18,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 14,
+                "category": 4
+              },
+              {
+                "x": 14,
+                "y": 15,
+                "type": 17,
+                "name": "Argon",
+                "amount": 12,
+                "category": 3
+              },
+              {
+                "x": 78,
+                "y": 44,
+                "type": 17,
+                "name": "Argon",
+                "amount": 18,
+                "category": 3
+              },
+              {
+                "x": 20,
+                "y": 57,
+                "type": 17,
+                "name": "Argon",
+                "amount": 13,
+                "category": 3
+              },
+              {
+                "x": 95,
+                "y": 8,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 135,
+                "y": 18,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 87,
+                "y": 35,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 147,
+                "y": 63,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 23,
+                "y": 43,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 21,
+                "y": 63,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 164,
+                "y": 29,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 34,
+                "y": 36,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 11,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 418,
+        "radius": 107,
+        "mass": 74,
+        "distance": 949,
+        "temperature": 2377,
+        "tilt": -2,
+        "rotation": 216,
+        "weather": 4,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 144,
+            "y": 63,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 25,
+            "category": 1
+          },
+          {
+            "x": 47,
+            "y": 13,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 58,
+            "y": 40,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 103,
+            "y": 37,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 20,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 647.67
+    }
+  ]
+}

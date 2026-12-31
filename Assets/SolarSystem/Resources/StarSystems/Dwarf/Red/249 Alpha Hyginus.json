@@ -1,0 +1,401 @@
+{
+  "id": 249,
+  "name": "Alpha Hyginus",
+  "x": 8520,
+  "y": 4166,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1077,
+      "x": 832,
+      "y": -684,
+      "temperature": -216,
+      "ringClass": 0,
+      "seed": 4250141504,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 190,
+        "radius": 34,
+        "mass": 1,
+        "distance": 210,
+        "temperature": -216,
+        "tilt": -2,
+        "rotation": 151,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 98,
+            "y": 49,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 68,
+            "y": 11,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 127,
+            "y": 14,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 9,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 200.04
+    },
+    {
+      "name": "Planet II",
+      "type": "Magnetic",
+      "typeId": 41,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2236,
+      "x": -2236,
+      "y": 0,
+      "temperature": -234,
+      "ringClass": 0,
+      "seed": 63300,
+      "moons": [],
+      "surface": {
+        "gravity": 155,
+        "atmosphere": 0,
+        "radius": 107,
+        "mass": 178,
+        "distance": 437,
+        "temperature": -234,
+        "tilt": 7,
+        "rotation": 194,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 223,
+            "y": 40,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 92,
+            "y": 19,
+            "type": 27,
+            "name": "Nickel",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 49,
+            "y": 11,
+            "type": 25,
+            "name": "Iron",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 43,
+            "type": 25,
+            "name": "Iron",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 195,
+            "y": 64,
+            "type": 25,
+            "name": "Iron",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 31,
+            "type": 25,
+            "name": "Iron",
+            "amount": 19,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 353.65
+    },
+    {
+      "name": "Planet III",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3227,
+      "x": -2846,
+      "y": 1521,
+      "temperature": -240,
+      "ringClass": 0,
+      "seed": 99742946,
+      "moons": [],
+      "surface": {
+        "gravity": 25,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 2,
+        "distance": 630,
+        "temperature": -240,
+        "tilt": 32,
+        "rotation": 189,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 25,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 37,
+            "y": 66,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 17,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 470.82
+    },
+    {
+      "name": "Planet IV",
+      "type": "Yellow Gas Giant",
+      "typeId": 58,
+      "size": 2,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 4927,
+      "x": -2323,
+      "y": -4346,
+      "temperature": -247,
+      "ringClass": 0,
+      "seed": 4010211053,
+      "moons": [
+        {
+          "name": "Planet IVa",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 55,
+          "x": -6,
+          "y": 54,
+          "temperature": -247,
+          "ringClass": 0,
+          "seed": 3604474,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 0,
+            "radius": 30,
+            "mass": 2,
+            "distance": 962,
+            "temperature": -247,
+            "tilt": 9,
+            "rotation": 227,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 227,
+                "y": 26,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 231,
+                "y": 41,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 165,
+                "y": 43,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 39,
+                "y": 21,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 169,
+                "y": 20,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 223,
+                "y": 63,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 6,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IVb",
+          "type": "Chondrite",
+          "typeId": 19,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 95,
+          "x": 78,
+          "y": 52,
+          "temperature": -247,
+          "ringClass": 0,
+          "seed": 3407950,
+          "surface": {
+            "gravity": 26,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 2,
+            "distance": 962,
+            "temperature": -247,
+            "tilt": 20,
+            "rotation": 176,
+            "weather": 0,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 125,
+                "y": 26,
+                "type": 108,
+                "name": "Ethanol",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 189,
+                "y": 44,
+                "type": 95,
+                "name": "Free Radicals",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 207,
+                "y": 20,
+                "type": 95,
+                "name": "Free Radicals",
+                "amount": 18,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 204,
+        "atmosphere": 65535,
+        "radius": 975,
+        "mass": 19464,
+        "distance": 962,
+        "temperature": -247,
+        "tilt": -16,
+        "rotation": 102,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 654.94
+    },
+    {
+      "name": "Planet V",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7124,
+      "x": -2726,
+      "y": -6582,
+      "temperature": -251,
+      "ringClass": 0,
+      "seed": 3863672154,
+      "moons": [],
+      "surface": {
+        "gravity": 30,
+        "atmosphere": 170,
+        "radius": 30,
+        "mass": 3,
+        "distance": 1391,
+        "temperature": -251,
+        "tilt": 20,
+        "rotation": 281,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 212,
+            "y": 29,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 20,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 873.2
+    }
+  ]
+}

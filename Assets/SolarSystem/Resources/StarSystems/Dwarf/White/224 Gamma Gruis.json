@@ -1,0 +1,540 @@
+{
+  "id": 224,
+  "name": "Gamma Gruis",
+  "x": 2250,
+  "y": 3708,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 1515,
+      "x": -580,
+      "y": -1400,
+      "temperature": 16,
+      "ringClass": 2,
+      "seed": 4203281852,
+      "moons": [],
+      "surface": {
+        "gravity": 48,
+        "atmosphere": 0,
+        "radius": 80,
+        "mass": 31,
+        "distance": 296,
+        "temperature": 16,
+        "tilt": -2,
+        "rotation": 237,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 20,
+            "y": 23,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 223,
+            "y": 58,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 19,
+            "category": 7
+          },
+          {
+            "x": 100,
+            "y": 59,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 7,
+            "category": 7
+          },
+          {
+            "x": 76,
+            "y": 42,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 58,
+            "y": 35,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 15,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 261.04
+    },
+    {
+      "name": "Planet II",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 2174,
+      "x": 2132,
+      "y": -425,
+      "temperature": -31,
+      "ringClass": 2,
+      "seed": 4267116628,
+      "moons": [],
+      "surface": {
+        "gravity": 99,
+        "atmosphere": 24,
+        "radius": 95,
+        "mass": 90,
+        "distance": 425,
+        "temperature": -4,
+        "tilt": 7,
+        "rotation": 221,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 211,
+            "y": 34,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 102,
+            "y": 33,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 29,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 116,
+            "y": 48,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 15,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 133,
+            "y": 48,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 184,
+            "y": 37,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 62,
+            "y": 11,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 40,
+            "y": 38,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 224,
+            "y": 39,
+            "type": 96,
+            "name": "Carbon Dioxide",
+            "amount": 19,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 345.98
+    },
+    {
+      "name": "Planet III",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5726,
+      "x": -2700,
+      "y": 5049,
+      "temperature": -124,
+      "ringClass": 1,
+      "seed": 330954100,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Treasure",
+          "typeId": 4,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 35,
+          "x": -25,
+          "y": 24,
+          "temperature": -124,
+          "ringClass": 1,
+          "seed": 1638375,
+          "surface": {
+            "gravity": 57,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 5,
+            "distance": 1118,
+            "temperature": -124,
+            "tilt": -26,
+            "rotation": 152,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 166,
+                "y": 18,
+                "type": 46,
+                "name": "Silver",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 62,
+                "y": 65,
+                "type": 46,
+                "name": "Silver",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 101,
+                "y": 38,
+                "type": 46,
+                "name": "Silver",
+                "amount": 17,
+                "category": 5
+              },
+              {
+                "x": 26,
+                "y": 17,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 12,
+                "category": 5
+              },
+              {
+                "x": 13,
+                "y": 11,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 17,
+                "category": 5
+              },
+              {
+                "x": 172,
+                "y": 25,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 80,
+                "y": 39,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 183,
+                "y": 61,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 199,
+                "y": 66,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 11,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Alkali",
+          "typeId": 11,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -67,
+          "y": 35,
+          "temperature": -124,
+          "ringClass": 1,
+          "seed": 2359229,
+          "surface": {
+            "gravity": 33,
+            "atmosphere": 20,
+            "radius": 32,
+            "mass": 3,
+            "distance": 1118,
+            "temperature": -124,
+            "tilt": 11,
+            "rotation": 216,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 16,
+                "y": 62,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 17,
+                "y": 23,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 16,
+                "y": 18,
+                "type": 19,
+                "name": "Calcium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 221,
+                "y": 29,
+                "type": 55,
+                "name": "Barium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 173,
+                "y": 27,
+                "type": 55,
+                "name": "Barium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 41,
+                "y": 11,
+                "type": 55,
+                "name": "Barium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 35,
+                "y": 8,
+                "type": 55,
+                "name": "Barium",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 125,
+                "y": 50,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 133,
+                "y": 59,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 43,
+                "y": 64,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 179,
+                "y": 35,
+                "type": 37,
+                "name": "Strontium",
+                "amount": 9,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 78,
+                "y": 64,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 227,
+                "y": 22,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 195,
+                "y": 10,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 192,
+                "y": 10,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 48,
+                "y": 49,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 77,
+                "y": 58,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 153,
+                "y": 24,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 16,
+                "y": 50,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 24,
+                "y": 17,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 36,
+                "y": 47,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              }
+            ]
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 119,
+        "atmosphere": 65535,
+        "radius": 567,
+        "mass": 3828,
+        "distance": 1118,
+        "temperature": -124,
+        "tilt": -18,
+        "rotation": 149,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 736.4
+    }
+  ]
+}

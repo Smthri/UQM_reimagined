@@ -1,0 +1,155 @@
+{
+  "id": 6,
+  "name": "Pollux",
+  "x": 5652,
+  "y": 98,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 3386,
+      "x": -1296,
+      "y": 3128,
+      "temperature": -79,
+      "ringClass": 1,
+      "seed": 205060848,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 3,
+        "distance": 661,
+        "temperature": -79,
+        "tilt": -15,
+        "rotation": 195,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 173,
+            "y": 8,
+            "type": 25,
+            "name": "Iron",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 8,
+            "y": 54,
+            "type": 25,
+            "name": "Iron",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 22,
+            "y": 25,
+            "type": 25,
+            "name": "Iron",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 165,
+            "y": 25,
+            "type": 25,
+            "name": "Iron",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 228,
+            "y": 24,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 177,
+            "y": 33,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 89,
+            "y": 48,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 204,
+            "y": 18,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 488.81
+    },
+    {
+      "name": "Planet II",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5381,
+      "x": -2537,
+      "y": -4746,
+      "temperature": -120,
+      "ringClass": 1,
+      "seed": 3983996439,
+      "moons": [],
+      "surface": {
+        "gravity": 8,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 1,
+        "distance": 1051,
+        "temperature": -120,
+        "tilt": 2,
+        "rotation": 242,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 148,
+            "y": 21,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 32,
+            "y": 12,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 701.55
+    }
+  ]
+}

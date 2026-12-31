@@ -1,0 +1,51 @@
+{
+  "id": 185,
+  "name": "Gamma Puppis",
+  "x": 8270,
+  "y": 2958,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7810,
+      "x": -1524,
+      "y": -7660,
+      "temperature": -188,
+      "ringClass": 0,
+      "seed": 3793025548,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 24,
+        "radius": 34,
+        "mass": 4,
+        "distance": 1525,
+        "temperature": -188,
+        "tilt": -23,
+        "rotation": 258,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 33,
+            "y": 52,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 938.11
+    }
+  ]
+}

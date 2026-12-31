@@ -1,0 +1,91 @@
+{
+  "id": 368,
+  "name": "Beta Andromedae",
+  "x": 8666,
+  "y": 7104,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5741,
+      "x": 2706,
+      "y": -5063,
+      "temperature": -174,
+      "ringClass": 0,
+      "seed": 3963161234,
+      "moons": [],
+      "surface": {
+        "gravity": 55,
+        "atmosphere": 184,
+        "radius": 27,
+        "mass": 4,
+        "distance": 1121,
+        "temperature": -174,
+        "tilt": -17,
+        "rotation": 178,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 91,
+            "y": 41,
+            "type": 81,
+            "name": "Lead",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 40,
+            "y": 47,
+            "type": 81,
+            "name": "Lead",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 65,
+            "y": 60,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 27,
+            "y": 46,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 187,
+            "y": 16,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 71,
+            "y": 38,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 737.9
+    }
+  ]
+}

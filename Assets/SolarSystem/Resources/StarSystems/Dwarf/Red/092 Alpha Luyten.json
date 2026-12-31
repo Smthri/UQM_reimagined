@@ -1,0 +1,203 @@
+{
+  "id": 92,
+  "name": "Alpha Luyten",
+  "x": 4250,
+  "y": 1645,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 293,
+      "x": 280,
+      "y": 85,
+      "temperature": -163,
+      "ringClass": 0,
+      "seed": 5570840,
+      "moons": [],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 188,
+        "radius": 33,
+        "mass": 7,
+        "distance": 57,
+        "temperature": -163,
+        "tilt": -9,
+        "rotation": 29481,
+        "weather": 3,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 99,
+            "y": 8,
+            "type": 81,
+            "name": "Lead",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 36,
+            "y": 30,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 204,
+            "y": 25,
+            "type": 81,
+            "name": "Lead",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 21,
+            "y": 64,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 72.47
+    },
+    {
+      "name": "Planet II",
+      "type": "Cimmerian",
+      "typeId": 25,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 6815,
+      "x": -2608,
+      "y": -6296,
+      "temperature": -251,
+      "ringClass": 0,
+      "seed": 3882415568,
+      "moons": [],
+      "surface": {
+        "gravity": 38,
+        "atmosphere": 0,
+        "radius": 25,
+        "mass": 2,
+        "distance": 1331,
+        "temperature": -251,
+        "tilt": -8,
+        "rotation": 194,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 211,
+            "y": 25,
+            "type": 99,
+            "name": "Methane",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 86,
+            "y": 29,
+            "type": 99,
+            "name": "Methane",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 164,
+            "y": 66,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 97,
+            "y": 59,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 111,
+            "y": 44,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 14,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 44,
+            "y": 23,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 64,
+            "y": 62,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 10,
+            "category": 0
+          },
+          {
+            "x": 56,
+            "y": 58,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 47,
+            "type": 107,
+            "name": "Methanol",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 21,
+            "y": 44,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 109,
+            "y": 61,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 843.51
+    }
+  ]
+}

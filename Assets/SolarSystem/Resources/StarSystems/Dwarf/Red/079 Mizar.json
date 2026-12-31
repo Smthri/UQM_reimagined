@@ -1,0 +1,67 @@
+{
+  "id": 79,
+  "name": "Mizar",
+  "x": 416,
+  "y": 1301,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Infrared",
+      "typeId": 26,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2566,
+      "x": 2553,
+      "y": 251,
+      "temperature": -236,
+      "ringClass": 0,
+      "seed": 16452089,
+      "moons": [],
+      "surface": {
+        "gravity": 26,
+        "atmosphere": 202,
+        "radius": 27,
+        "mass": 2,
+        "distance": 501,
+        "temperature": -236,
+        "tilt": 12,
+        "rotation": 150,
+        "weather": 2,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 227,
+            "y": 45,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 19,
+            "y": 19,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 92,
+            "y": 13,
+            "type": 79,
+            "name": "Mercury",
+            "amount": 16,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 393.74
+    }
+  ]
+}

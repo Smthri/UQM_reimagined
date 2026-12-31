@@ -1,0 +1,324 @@
+{
+  "id": 470,
+  "name": "Eta Librae",
+  "x": 7889,
+  "y": 9181,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Auric",
+      "typeId": 28,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 2418,
+      "x": -1710,
+      "y": -1710,
+      "temperature": -120,
+      "ringClass": 1,
+      "seed": 4182964562,
+      "moons": [],
+      "surface": {
+        "gravity": 39,
+        "atmosphere": 30,
+        "radius": 26,
+        "mass": 3,
+        "distance": 472,
+        "temperature": -120,
+        "tilt": -3,
+        "rotation": 249,
+        "weather": 1,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 226,
+            "y": 44,
+            "type": 78,
+            "name": "Gold",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 58,
+            "y": 10,
+            "type": 78,
+            "name": "Gold",
+            "amount": 12,
+            "category": 5
+          },
+          {
+            "x": 220,
+            "y": 25,
+            "type": 78,
+            "name": "Gold",
+            "amount": 11,
+            "category": 5
+          },
+          {
+            "x": 185,
+            "y": 44,
+            "type": 78,
+            "name": "Gold",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 41,
+            "y": 24,
+            "type": 78,
+            "name": "Gold",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 141,
+            "y": 19,
+            "type": 78,
+            "name": "Gold",
+            "amount": 20,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 375.91
+    },
+    {
+      "name": "Planet II",
+      "type": "Emerald",
+      "typeId": 39,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 4950,
+      "x": 4926,
+      "y": 484,
+      "temperature": -166,
+      "ringClass": 0,
+      "seed": 31724350,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": 10,
+          "y": 33,
+          "temperature": -166,
+          "ringClass": 0,
+          "seed": 2162698,
+          "surface": {
+            "gravity": 16,
+            "atmosphere": 30,
+            "radius": 26,
+            "mass": 1,
+            "distance": 967,
+            "temperature": -166,
+            "tilt": -29,
+            "rotation": 230,
+            "weather": 1,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 206,
+                "y": 38,
+                "type": 48,
+                "name": "Indium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 124,
+                "y": 26,
+                "type": 48,
+                "name": "Indium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 29,
+                "y": 54,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 185,
+                "y": 21,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 27,
+                "y": 18,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 14,
+                "y": 15,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 78,
+                "y": 44,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 20,
+                "y": 57,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 3,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Super-Dense",
+          "typeId": 21,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": 74,
+          "y": 7,
+          "temperature": -166,
+          "ringClass": 0,
+          "seed": 458826,
+          "surface": {
+            "gravity": 71,
+            "atmosphere": 166,
+            "radius": 35,
+            "mass": 9,
+            "distance": 967,
+            "temperature": -166,
+            "tilt": -3,
+            "rotation": 253,
+            "weather": 2,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 22,
+                "y": 10,
+                "type": 81,
+                "name": "Lead",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 66,
+                "y": 64,
+                "type": 81,
+                "name": "Lead",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 13,
+                "y": 8,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 208,
+                "y": 64,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 11,
+                "category": 2
+              },
+              {
+                "x": 60,
+                "y": 14,
+                "type": 75,
+                "name": "Osmium",
+                "amount": 14,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 223,
+                "y": 18,
+                "type": 20,
+                "name": "Bubble Vine",
+                "amount": 6,
+                "hp": 2,
+                "attributes": 82
+              }
+            ]
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 0,
+        "radius": 89,
+        "mass": 43,
+        "distance": 967,
+        "temperature": -166,
+        "tilt": -13,
+        "rotation": 275,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 18,
+            "y": 13,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 161,
+            "y": 27,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 211,
+            "y": 40,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 18,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 657.32
+    }
+  ]
+}

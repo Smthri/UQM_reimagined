@@ -1,0 +1,385 @@
+{
+  "id": 388,
+  "name": "Gamma Eridani",
+  "x": 5791,
+  "y": 7583,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 2332,
+      "x": 0,
+      "y": 2332,
+      "temperature": -39,
+      "ringClass": 2,
+      "seed": 152829952,
+      "moons": [],
+      "surface": {
+        "gravity": 63,
+        "atmosphere": 0,
+        "radius": 104,
+        "mass": 69,
+        "distance": 455,
+        "temperature": -39,
+        "tilt": -18,
+        "rotation": 293,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 32,
+            "y": 33,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 129,
+            "y": 8,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 231,
+            "y": 51,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 22,
+            "y": 65,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 19,
+            "category": 7
+          },
+          {
+            "x": 111,
+            "y": 45,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 195,
+            "y": 45,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 6,
+            "category": 7
+          },
+          {
+            "x": 75,
+            "y": 16,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 159,
+            "y": 15,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 96,
+            "y": 30,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 8,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 365.44
+    },
+    {
+      "name": "Planet II",
+      "type": "Yellow Gas Giant",
+      "typeId": 58,
+      "size": 2,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 4067,
+      "x": 1556,
+      "y": -3758,
+      "temperature": -96,
+      "ringClass": 1,
+      "seed": 4048684564,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Quasi-Degenerate",
+          "typeId": 2,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 55,
+          "x": -49,
+          "y": 25,
+          "temperature": -96,
+          "ringClass": 1,
+          "seed": 1703887,
+          "surface": {
+            "gravity": 41,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 3,
+            "distance": 794,
+            "temperature": -96,
+            "tilt": -12,
+            "rotation": 227,
+            "weather": 0,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 224,
+                "y": 25,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 15,
+                "category": 7
+              },
+              {
+                "x": 189,
+                "y": 11,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 9,
+                "category": 7
+              },
+              {
+                "x": 136,
+                "y": 35,
+                "type": 118,
+                "name": "Degenerate Matter",
+                "amount": 9,
+                "category": 7
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Radioactive",
+          "typeId": 7,
+          "size": 0,
+          "color": "Orange",
+          "shielded": false,
+          "radius": 95,
+          "x": 78,
+          "y": -53,
+          "temperature": -96,
+          "ringClass": 1,
+          "seed": 4291493966,
+          "surface": {
+            "gravity": 64,
+            "atmosphere": 0,
+            "radius": 32,
+            "mass": 7,
+            "distance": 794,
+            "temperature": -96,
+            "tilt": -11,
+            "rotation": 170,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 28,
+                "y": 52,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 24,
+                "y": 26,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 124,
+                "y": 48,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 16,
+                "y": 63,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 9,
+                "category": 6
+              },
+              {
+                "x": 146,
+                "y": 44,
+                "type": 86,
+                "name": "Francium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 68,
+                "y": 31,
+                "type": 86,
+                "name": "Francium",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 31,
+                "y": 17,
+                "type": 86,
+                "name": "Francium",
+                "amount": 15,
+                "category": 6
+              },
+              {
+                "x": 92,
+                "y": 25,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 16,
+                "y": 64,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 11,
+                "category": 6
+              },
+              {
+                "x": 44,
+                "y": 28,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 7,
+                "category": 6
+              },
+              {
+                "x": 19,
+                "y": 10,
+                "type": 88,
+                "name": "Actinium",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 172,
+                "y": 24,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 15,
+                "category": 6
+              },
+              {
+                "x": 37,
+                "y": 57,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 74,
+                "y": 13,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 9,
+                "category": 6
+              },
+              {
+                "x": 32,
+                "y": 13,
+                "type": 89,
+                "name": "Thorium",
+                "amount": 10,
+                "category": 6
+              },
+              {
+                "x": 190,
+                "y": 9,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 8,
+                "category": 6
+              },
+              {
+                "x": 20,
+                "y": 47,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 6,
+                "category": 6
+              },
+              {
+                "x": 82,
+                "y": 48,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 14,
+                "category": 6
+              },
+              {
+                "x": 142,
+                "y": 50,
+                "type": 90,
+                "name": "Protactinium",
+                "amount": 8,
+                "category": 6
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 182,
+        "atmosphere": 65535,
+        "radius": 868,
+        "mass": 13733,
+        "distance": 794,
+        "temperature": -96,
+        "tilt": 15,
+        "rotation": 85,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 563.92
+    }
+  ]
+}

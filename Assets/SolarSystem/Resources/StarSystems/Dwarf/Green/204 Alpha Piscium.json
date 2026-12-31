@@ -1,0 +1,296 @@
+{
+  "id": 204,
+  "name": "Alpha Piscium",
+  "x": 8437,
+  "y": 3458,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Quasi-Degenerate",
+      "typeId": 2,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 398,
+      "x": 187,
+      "y": -351,
+      "temperature": 104,
+      "ringClass": 3,
+      "seed": 4271964347,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 0,
+        "radius": 25,
+        "mass": 2,
+        "distance": 78,
+        "temperature": 104,
+        "tilt": -5,
+        "rotation": 299,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 86,
+            "y": 42,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 107,
+            "y": 33,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 154,
+            "y": 44,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 14,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 92.02
+    },
+    {
+      "name": "Planet II",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1900,
+      "x": 1055,
+      "y": 1579,
+      "temperature": -100,
+      "ringClass": 1,
+      "seed": 103482399,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 208,
+        "radius": 34,
+        "mass": 1,
+        "distance": 371,
+        "temperature": -100,
+        "tilt": -4,
+        "rotation": 279,
+        "weather": 2,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 193,
+            "y": 23,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 11,
+            "y": 50,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 75,
+            "y": 29,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 12,
+            "y": 62,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 102,
+            "y": 59,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 59,
+            "y": 30,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 35,
+            "y": 39,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 33,
+            "y": 32,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 200,
+            "y": 32,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 96,
+            "y": 9,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 35,
+            "y": 10,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 214,
+            "y": 23,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 161,
+            "y": 49,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 178,
+            "y": 37,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          }
+        ]
+      },
+      "periodSeconds": 311.47
+    },
+    {
+      "name": "Planet III",
+      "type": "Selenic",
+      "typeId": 27,
+      "size": 0,
+      "color": "White",
+      "shielded": false,
+      "radius": 2923,
+      "x": 2259,
+      "y": 1854,
+      "temperature": -134,
+      "ringClass": 1,
+      "seed": 121506003,
+      "moons": [],
+      "surface": {
+        "gravity": 22,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 3,
+        "distance": 571,
+        "temperature": -134,
+        "tilt": -4,
+        "rotation": 267,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 81,
+            "y": 35,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 196,
+            "y": 50,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 36,
+            "y": 25,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 199,
+            "y": 22,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 223,
+            "y": 62,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 435.85
+    }
+  ]
+}

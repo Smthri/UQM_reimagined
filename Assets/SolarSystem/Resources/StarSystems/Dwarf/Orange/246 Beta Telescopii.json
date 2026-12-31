@@ -1,0 +1,75 @@
+{
+  "id": 246,
+  "name": "Beta Telescopii",
+  "x": 291,
+  "y": 4104,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 4702,
+      "x": 3634,
+      "y": -2983,
+      "temperature": -219,
+      "ringClass": 0,
+      "seed": 4099477042,
+      "moons": [],
+      "surface": {
+        "gravity": 31,
+        "atmosphere": 0,
+        "radius": 30,
+        "mass": 3,
+        "distance": 918,
+        "temperature": -219,
+        "tilt": -7,
+        "rotation": 230,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 193,
+            "y": 34,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 161,
+            "y": 26,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 75,
+            "y": 26,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 44,
+            "y": 21,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 15,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 631.49
+    }
+  ]
+}

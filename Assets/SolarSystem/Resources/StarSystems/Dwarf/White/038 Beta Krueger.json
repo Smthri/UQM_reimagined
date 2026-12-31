@@ -1,0 +1,235 @@
+{
+  "id": 38,
+  "name": "Beta Krueger",
+  "x": 530,
+  "y": 442,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3962,
+      "x": -3295,
+      "y": 2201,
+      "temperature": -94,
+      "ringClass": 1,
+      "seed": 144306977,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 0,
+        "radius": 30,
+        "mass": 1,
+        "distance": 774,
+        "temperature": -94,
+        "tilt": 6,
+        "rotation": 273,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 197,
+            "y": 43,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 103,
+            "y": 9,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 8,
+            "y": 61,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 231,
+            "y": 33,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 19,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 552.54
+    },
+    {
+      "name": "Planet II",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5250,
+      "x": 5023,
+      "y": -1524,
+      "temperature": -118,
+      "ringClass": 1,
+      "seed": 4195095455,
+      "moons": [],
+      "surface": {
+        "gravity": 32,
+        "atmosphere": 26,
+        "radius": 34,
+        "mass": 4,
+        "distance": 1025,
+        "temperature": -118,
+        "tilt": -3,
+        "rotation": 216,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 214,
+            "y": 60,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 53,
+            "y": 60,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 88,
+            "y": 11,
+            "type": 55,
+            "name": "Barium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 128,
+            "y": 58,
+            "type": 55,
+            "name": "Barium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 143,
+            "y": 55,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 102,
+            "y": 58,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 688.2
+    },
+    {
+      "name": "Planet III",
+      "type": "Xenolithic",
+      "typeId": 36,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 6165,
+      "x": -5696,
+      "y": 2358,
+      "temperature": -130,
+      "ringClass": 1,
+      "seed": 154593728,
+      "moons": [],
+      "surface": {
+        "gravity": 84,
+        "atmosphere": 22,
+        "radius": 84,
+        "mass": 59,
+        "distance": 1204,
+        "temperature": -130,
+        "tilt": 45,
+        "rotation": 157,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 113,
+            "y": 66,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 36,
+            "y": 10,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 116,
+            "y": 55,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 5,
+            "category": 5
+          },
+          {
+            "x": 66,
+            "y": 66,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 9,
+            "category": 5
+          },
+          {
+            "x": 124,
+            "y": 56,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 4,
+            "category": 5
+          },
+          {
+            "x": 34,
+            "y": 17,
+            "type": 77,
+            "name": "Platinum",
+            "amount": 8,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 780.07
+    }
+  ]
+}

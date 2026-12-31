@@ -1,0 +1,354 @@
+{
+  "id": 94,
+  "name": "Gamma Arietis",
+  "x": 9477,
+  "y": 1670,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Treasure",
+      "typeId": 4,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 5863,
+      "x": -4532,
+      "y": 3719,
+      "temperature": -200,
+      "ringClass": 0,
+      "seed": 243789388,
+      "moons": [],
+      "surface": {
+        "gravity": 68,
+        "atmosphere": 0,
+        "radius": 34,
+        "mass": 8,
+        "distance": 1145,
+        "temperature": -200,
+        "tilt": 30,
+        "rotation": 24814,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 26,
+            "y": 20,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 79,
+            "y": 35,
+            "type": 45,
+            "name": "Palladium",
+            "amount": 16,
+            "category": 5
+          },
+          {
+            "x": 212,
+            "y": 61,
+            "type": 46,
+            "name": "Silver",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 44,
+            "y": 8,
+            "type": 46,
+            "name": "Silver",
+            "amount": 19,
+            "category": 5
+          },
+          {
+            "x": 140,
+            "y": 54,
+            "type": 46,
+            "name": "Silver",
+            "amount": 15,
+            "category": 5
+          },
+          {
+            "x": 188,
+            "y": 29,
+            "type": 78,
+            "name": "Gold",
+            "amount": 20,
+            "category": 5
+          },
+          {
+            "x": 137,
+            "y": 64,
+            "type": 78,
+            "name": "Gold",
+            "amount": 18,
+            "category": 5
+          },
+          {
+            "x": 85,
+            "y": 38,
+            "type": 78,
+            "name": "Gold",
+            "amount": 13,
+            "category": 5
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 750.1
+    },
+    {
+      "name": "Planet II",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 7545,
+      "x": 6273,
+      "y": 4191,
+      "temperature": -208,
+      "ringClass": 0,
+      "seed": 274667649,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Dust",
+          "typeId": 23,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 35,
+          "x": 29,
+          "y": -20,
+          "temperature": -208,
+          "ringClass": 0,
+          "seed": 4293656605,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 20,
+            "radius": 36,
+            "mass": 3,
+            "distance": 1474,
+            "temperature": -208,
+            "tilt": -22,
+            "rotation": 229,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 62,
+                "y": 11,
+                "type": 82,
+                "name": "Bismuth",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 27,
+                "y": 52,
+                "type": 82,
+                "name": "Bismuth",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 106,
+                "y": 52,
+                "type": 82,
+                "name": "Bismuth",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 19,
+                "y": 16,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 222,
+                "y": 25,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 89,
+                "y": 49,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 5,
+                "category": 2
+              },
+              {
+                "x": 49,
+                "y": 57,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 3,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": 69,
+          "y": 28,
+          "temperature": -208,
+          "ringClass": 0,
+          "seed": 1835077,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 33,
+            "mass": 2,
+            "distance": 1474,
+            "temperature": -208,
+            "tilt": 4,
+            "rotation": 246,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 208,
+                "y": 52,
+                "type": 130,
+                "name": "Tzo Crystals",
+                "amount": 10,
+                "category": 7
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 77,
+        "atmosphere": 0,
+        "radius": 75,
+        "mass": 43,
+        "distance": 1474,
+        "temperature": -208,
+        "tilt": -15,
+        "rotation": 155,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 35,
+            "y": 21,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 24,
+            "y": 51,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 210,
+            "y": 38,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 46,
+            "y": 24,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 12,
+            "y": 8,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 3,
+            "category": 0
+          },
+          {
+            "x": 83,
+            "y": 28,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 8,
+            "category": 0
+          },
+          {
+            "x": 130,
+            "y": 55,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 66,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 230,
+            "y": 25,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 198,
+            "y": 18,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 145,
+            "y": 16,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 913.19
+    }
+  ]
+}

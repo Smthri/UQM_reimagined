@@ -1,0 +1,374 @@
+{
+  "id": 19,
+  "name": "Delta Scuti",
+  "x": 5160,
+  "y": 280,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3278,
+      "x": -2318,
+      "y": 2317,
+      "temperature": -175,
+      "ringClass": 0,
+      "seed": 151910130,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 35,
+          "x": 24,
+          "y": -25,
+          "temperature": -175,
+          "ringClass": 0,
+          "seed": 4293328920,
+          "surface": {
+            "gravity": 30,
+            "atmosphere": 150,
+            "radius": 30,
+            "mass": 3,
+            "distance": 640,
+            "temperature": -175,
+            "tilt": 17,
+            "rotation": 176,
+            "weather": 2,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 13,
+                "y": 13,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 18,
+                "category": 2
+              },
+              {
+                "x": 53,
+                "y": 25,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 13,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 28,
+        "radius": 105,
+        "mass": 71,
+        "distance": 640,
+        "temperature": -175,
+        "tilt": -9,
+        "rotation": 158,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 108,
+            "y": 25,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 226,
+            "y": 17,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 205,
+            "y": 64,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 22,
+            "y": 14,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 133,
+            "y": 48,
+            "type": 73,
+            "name": "Tungsten",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 50,
+            "y": 28,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 78,
+            "y": 18,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 176,
+            "y": 59,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 202,
+            "y": 12,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 194,
+            "y": 27,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 157,
+            "y": 48,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 12,
+            "y": 34,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 38,
+            "y": 45,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 44,
+            "y": 16,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          },
+          {
+            "x": 104,
+            "y": 18,
+            "type": 17,
+            "name": "Fungal Squid",
+            "amount": 7,
+            "hp": 8,
+            "attributes": 176
+          }
+        ]
+      },
+      "periodSeconds": 476.61
+    },
+    {
+      "name": "Planet II",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 4964,
+      "x": 0,
+      "y": 4964,
+      "temperature": -193,
+      "ringClass": 0,
+      "seed": 325320704,
+      "moons": [],
+      "surface": {
+        "gravity": 95,
+        "atmosphere": 0,
+        "radius": 94,
+        "mass": 85,
+        "distance": 970,
+        "temperature": -193,
+        "tilt": 20,
+        "rotation": 278,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 19,
+            "y": 37,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 206,
+            "y": 43,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 96,
+            "y": 44,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 139,
+            "y": 21,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 91,
+            "y": 13,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 45,
+            "y": 44,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 45,
+            "y": 47,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 213,
+            "y": 39,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 95,
+            "y": 41,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 658.77
+    },
+    {
+      "name": "Planet III",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6968,
+      "x": -2023,
+      "y": 6667,
+      "temperature": -206,
+      "ringClass": 0,
+      "seed": 436992025,
+      "moons": [],
+      "surface": {
+        "gravity": 62,
+        "atmosphere": 160,
+        "radius": 30,
+        "mass": 6,
+        "distance": 1361,
+        "temperature": -206,
+        "tilt": -11,
+        "rotation": 267,
+        "weather": 1,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 56,
+            "y": 42,
+            "type": 81,
+            "name": "Lead",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 180,
+            "y": 28,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 858.25
+    }
+  ]
+}

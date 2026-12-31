@@ -1,0 +1,274 @@
+{
+  "id": 3,
+  "name": "Deneb",
+  "x": 2187,
+  "y": 83,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chlorine",
+      "typeId": 40,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 293,
+      "x": -259,
+      "y": -139,
+      "temperature": -52,
+      "ringClass": 1,
+      "seed": 4285923069,
+      "moons": [],
+      "surface": {
+        "gravity": 75,
+        "atmosphere": 0,
+        "radius": 77,
+        "mass": 45,
+        "distance": 57,
+        "temperature": -52,
+        "tilt": 21,
+        "rotation": 275,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 59,
+            "y": 49,
+            "type": 16,
+            "name": "Chlorine",
+            "amount": 20,
+            "category": 1
+          },
+          {
+            "x": 194,
+            "y": 58,
+            "type": 101,
+            "name": "Hydrochloric Acid",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 56,
+            "y": 51,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 51,
+            "y": 26,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 192,
+            "y": 47,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 145,
+            "y": 19,
+            "type": 29,
+            "name": "Zinc",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 72.47
+    },
+    {
+      "name": "Planet II",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2270,
+      "x": 222,
+      "y": 2259,
+      "temperature": -194,
+      "ringClass": 0,
+      "seed": 148046046,
+      "moons": [],
+      "surface": {
+        "gravity": 33,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 4,
+        "distance": 443,
+        "temperature": -194,
+        "tilt": -10,
+        "rotation": 266,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 16,
+            "y": 40,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 198,
+            "y": 27,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 82,
+            "y": 55,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 47,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 107,
+            "y": 51,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 50,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 140,
+            "y": 18,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 357.84
+    },
+    {
+      "name": "Planet III",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 6263,
+      "x": 4428,
+      "y": 4428,
+      "temperature": -226,
+      "ringClass": 0,
+      "seed": 290197836,
+      "moons": [],
+      "surface": {
+        "gravity": 52,
+        "atmosphere": 216,
+        "radius": 27,
+        "mass": 4,
+        "distance": 1223,
+        "temperature": -226,
+        "tilt": 18,
+        "rotation": 195,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 142,
+            "y": 23,
+            "type": 81,
+            "name": "Lead",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 82,
+            "y": 26,
+            "type": 81,
+            "name": "Lead",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 225,
+            "y": 28,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 171,
+            "y": 36,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 789.73
+    },
+    {
+      "name": "Planet IV",
+      "type": "Red Gas Giant",
+      "typeId": 56,
+      "size": 2,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7753,
+      "x": -3655,
+      "y": -6838,
+      "temperature": -231,
+      "ringClass": 0,
+      "seed": 3846894009,
+      "moons": [],
+      "surface": {
+        "gravity": 174,
+        "atmosphere": 65535,
+        "radius": 832,
+        "mass": 12095,
+        "distance": 1514,
+        "temperature": -231,
+        "tilt": -3,
+        "rotation": 86,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 932.77
+    }
+  ]
+}

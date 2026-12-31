@@ -1,0 +1,51 @@
+{
+  "id": 142,
+  "name": "Gamma Saurus",
+  "x": 2298,
+  "y": 2385,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Pellucid",
+      "typeId": 22,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 281,
+      "x": -28,
+      "y": -280,
+      "temperature": -161,
+      "ringClass": 0,
+      "seed": 4276682724,
+      "moons": [],
+      "surface": {
+        "gravity": 22,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 3,
+        "distance": 55,
+        "temperature": -161,
+        "tilt": 1,
+        "rotation": 250,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 95,
+            "y": 35,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 4,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 70.14
+    }
+  ]
+}

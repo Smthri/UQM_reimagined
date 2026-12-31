@@ -1,0 +1,395 @@
+{
+  "id": 131,
+  "name": "Gamma Olber",
+  "x": 312,
+  "y": 2250,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Copper",
+      "typeId": 14,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2588,
+      "x": -1438,
+      "y": -2152,
+      "temperature": -88,
+      "ringClass": 1,
+      "seed": 4153997922,
+      "moons": [],
+      "surface": {
+        "gravity": 56,
+        "atmosphere": 28,
+        "radius": 36,
+        "mass": 7,
+        "distance": 505,
+        "temperature": -88,
+        "tilt": 15,
+        "rotation": 215,
+        "weather": 1,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 228,
+            "y": 65,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 200,
+            "y": 11,
+            "type": 28,
+            "name": "Copper",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 200,
+            "y": 12,
+            "type": 28,
+            "name": "Copper",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 75,
+            "y": 66,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 71,
+            "y": 64,
+            "type": 28,
+            "name": "Copper",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 16,
+            "y": 41,
+            "type": 28,
+            "name": "Copper",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 17,
+            "y": 58,
+            "type": 28,
+            "name": "Copper",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 111,
+            "y": 38,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 228,
+            "y": 22,
+            "type": 28,
+            "name": "Copper",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 129,
+            "y": 27,
+            "type": 28,
+            "name": "Copper",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 15,
+            "y": 50,
+            "type": 28,
+            "name": "Copper",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 35,
+            "y": 65,
+            "type": 28,
+            "name": "Copper",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 396.37
+    },
+    {
+      "name": "Planet II",
+      "type": "Organic",
+      "typeId": 35,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 5563,
+      "x": -5324,
+      "y": 1614,
+      "temperature": -147,
+      "ringClass": 1,
+      "seed": 105835316,
+      "moons": [],
+      "surface": {
+        "gravity": 107,
+        "atmosphere": 0,
+        "radius": 103,
+        "mass": 114,
+        "distance": 1087,
+        "temperature": -147,
+        "tilt": 0,
+        "rotation": 168,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 165,
+            "y": 24,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 10,
+            "y": 37,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 141,
+            "y": 43,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 149,
+            "y": 21,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 86,
+            "y": 41,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 47,
+            "y": 38,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 128,
+            "y": 31,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 719.99
+    },
+    {
+      "name": "Planet III",
+      "type": "Primordial",
+      "typeId": 38,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7376,
+      "x": -2142,
+      "y": 7058,
+      "temperature": -164,
+      "ringClass": 0,
+      "seed": 462616482,
+      "moons": [],
+      "surface": {
+        "gravity": 81,
+        "atmosphere": 178,
+        "radius": 78,
+        "mass": 50,
+        "distance": 1441,
+        "temperature": -164,
+        "tilt": 16,
+        "rotation": 229,
+        "weather": 1,
+        "tectonics": 7,
+        "minerals": [
+          {
+            "x": 218,
+            "y": 41,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 160,
+            "y": 12,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 54,
+            "y": 43,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 24,
+            "y": 29,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 10,
+            "y": 36,
+            "type": 55,
+            "name": "Barium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 43,
+            "y": 9,
+            "type": 55,
+            "name": "Barium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 56,
+            "y": 54,
+            "type": 55,
+            "name": "Barium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 87,
+            "y": 29,
+            "type": 99,
+            "name": "Methane",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 220,
+            "y": 19,
+            "type": 99,
+            "name": "Methane",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 188,
+            "y": 25,
+            "type": 99,
+            "name": "Methane",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 162,
+            "y": 20,
+            "type": 99,
+            "name": "Methane",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 193,
+            "y": 38,
+            "type": 99,
+            "name": "Methane",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 225,
+            "y": 16,
+            "type": 99,
+            "name": "Methane",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 183,
+            "y": 17,
+            "type": 99,
+            "name": "Methane",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 180,
+            "y": 53,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 220,
+            "y": 25,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 48,
+            "y": 14,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 19,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 897.2
+    }
+  ]
+}

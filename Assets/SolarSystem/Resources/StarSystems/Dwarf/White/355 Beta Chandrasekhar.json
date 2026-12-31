@@ -1,0 +1,179 @@
+{
+  "id": 355,
+  "name": "Beta Chandrasekhar",
+  "x": 375,
+  "y": 6716,
+  "starColor": "White",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Quasi-Degenerate",
+      "typeId": 2,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5400,
+      "x": -4490,
+      "y": -3000,
+      "temperature": -120,
+      "ringClass": 1,
+      "seed": 4098420342,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 3,
+        "distance": 1055,
+        "temperature": -120,
+        "tilt": -7,
+        "rotation": 236,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 126,
+            "y": 35,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 9,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 703.48
+    },
+    {
+      "name": "Planet II",
+      "type": "Emerald",
+      "typeId": 39,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7816,
+      "x": 6498,
+      "y": -4343,
+      "temperature": -146,
+      "ringClass": 1,
+      "seed": 4010350946,
+      "moons": [],
+      "surface": {
+        "gravity": 58,
+        "atmosphere": 0,
+        "radius": 96,
+        "mass": 54,
+        "distance": 1527,
+        "temperature": -146,
+        "tilt": 3,
+        "rotation": 248,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 141,
+            "y": 36,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 190,
+            "y": 25,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 158,
+            "y": 56,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 197,
+            "y": 61,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 20,
+            "category": 7
+          },
+          {
+            "x": 220,
+            "y": 45,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 16,
+            "category": 7
+          },
+          {
+            "x": 78,
+            "y": 33,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 11,
+            "y": 36,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 123,
+            "y": 57,
+            "type": 120,
+            "name": "Aguuti Nodules",
+            "amount": 12,
+            "category": 7
+          },
+          {
+            "x": 81,
+            "y": 28,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 21,
+            "y": 42,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 6,
+            "category": 7
+          },
+          {
+            "x": 77,
+            "y": 15,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 117,
+            "y": 37,
+            "type": 127,
+            "name": "Antimatter",
+            "amount": 6,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 938.68
+    }
+  ]
+}

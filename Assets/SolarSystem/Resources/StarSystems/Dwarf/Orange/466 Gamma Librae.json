@@ -1,0 +1,225 @@
+{
+  "id": 466,
+  "name": "Gamma Librae",
+  "x": 7545,
+  "y": 9107,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Green Gas Giant",
+      "typeId": 52,
+      "size": 2,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3998,
+      "x": -3694,
+      "y": 1529,
+      "temperature": -214,
+      "ringClass": 0,
+      "seed": 100266386,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 35,
+          "x": 24,
+          "y": 24,
+          "temperature": -214,
+          "ringClass": 0,
+          "seed": 1572888,
+          "surface": {
+            "gravity": 29,
+            "atmosphere": 174,
+            "radius": 29,
+            "mass": 3,
+            "distance": 781,
+            "temperature": -214,
+            "tilt": 8,
+            "rotation": 261,
+            "weather": 2,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 120,
+                "y": 20,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 16,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 130,
+                "y": 38,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 56,
+                "y": 23,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 24,
+                "y": 62,
+                "type": 5,
+                "name": "Neon Worm",
+                "amount": 1,
+                "hp": 2,
+                "attributes": 18
+              },
+              {
+                "x": 53,
+                "y": 15,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 127,
+                "y": 25,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 26,
+                "y": 36,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              },
+              {
+                "x": 213,
+                "y": 15,
+                "type": 17,
+                "name": "Fungal Squid",
+                "amount": 7,
+                "hp": 8,
+                "attributes": 176
+              }
+            ]
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 55,
+          "x": 45,
+          "y": 30,
+          "temperature": -214,
+          "ringClass": 0,
+          "seed": 1966125,
+          "surface": {
+            "gravity": 18,
+            "atmosphere": 28,
+            "radius": 30,
+            "mass": 2,
+            "distance": 781,
+            "temperature": -214,
+            "tilt": 29,
+            "rotation": 168,
+            "weather": 1,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 168,
+                "y": 54,
+                "type": 48,
+                "name": "Indium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 176,
+                "y": 38,
+                "type": 48,
+                "name": "Indium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 85,
+                "y": 8,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 108,
+                "y": 26,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 132,
+                "y": 14,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 144,
+                "y": 23,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 1,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 296,
+        "atmosphere": 65535,
+        "radius": 1412,
+        "mass": 59118,
+        "distance": 781,
+        "temperature": -214,
+        "tilt": 11,
+        "rotation": 139,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 556.45
+    }
+  ]
+}

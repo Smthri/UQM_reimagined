@@ -1,0 +1,548 @@
+{
+  "id": 141,
+  "name": "Almagest",
+  "x": 9909,
+  "y": 2359,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Opalescent",
+      "typeId": 8,
+      "size": 0,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 521,
+      "x": 368,
+      "y": -369,
+      "temperature": 142,
+      "ringClass": 3,
+      "seed": 4270784880,
+      "moons": [],
+      "surface": {
+        "gravity": 15,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 1,
+        "distance": 102,
+        "temperature": 142,
+        "tilt": 3,
+        "rotation": 184,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 73,
+            "y": 24,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 6,
+            "category": 4
+          },
+          {
+            "x": 199,
+            "y": 18,
+            "type": 61,
+            "name": "Samarium",
+            "amount": 2,
+            "category": 4
+          },
+          {
+            "x": 17,
+            "y": 21,
+            "type": 63,
+            "name": "Gadolinium",
+            "amount": 7,
+            "category": 4
+          },
+          {
+            "x": 31,
+            "y": 29,
+            "type": 17,
+            "name": "Argon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 63,
+            "y": 66,
+            "type": 17,
+            "name": "Argon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 67,
+            "y": 25,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 7,
+            "category": 0
+          },
+          {
+            "x": 42,
+            "y": 42,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 91,
+            "y": 66,
+            "type": 2,
+            "name": "Lithium",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 10,
+            "y": 46,
+            "type": 13,
+            "name": "Silicon",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 204,
+            "y": 26,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 8,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 113.53
+    },
+    {
+      "name": "Planet II",
+      "type": "Yttric",
+      "typeId": 1,
+      "size": 0,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 2840,
+      "x": 2717,
+      "y": -825,
+      "temperature": -97,
+      "ringClass": 1,
+      "seed": 4240902813,
+      "moons": [],
+      "surface": {
+        "gravity": 49,
+        "atmosphere": 30,
+        "radius": 34,
+        "mass": 6,
+        "distance": 555,
+        "temperature": -97,
+        "tilt": -7,
+        "rotation": 173,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 11,
+            "y": 53,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 163,
+            "y": 49,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 19,
+            "category": 4
+          },
+          {
+            "x": 109,
+            "y": 24,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 19,
+            "category": 4
+          },
+          {
+            "x": 14,
+            "y": 12,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 211,
+            "y": 36,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 19,
+            "category": 4
+          },
+          {
+            "x": 224,
+            "y": 27,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 148,
+            "y": 59,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 20,
+            "category": 4
+          },
+          {
+            "x": 24,
+            "y": 41,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 90,
+            "y": 23,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 118,
+            "y": 25,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 17,
+            "category": 2
+          },
+          {
+            "x": 157,
+            "y": 9,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 97,
+            "y": 22,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 193,
+            "y": 17,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 133,
+            "y": 35,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 19,
+            "category": 2
+          },
+          {
+            "x": 13,
+            "y": 8,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 15,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 158,
+            "y": 36,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 124,
+            "y": 49,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 94,
+            "y": 46,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 212,
+            "y": 19,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 58,
+            "y": 57,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 122,
+            "y": 8,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 218,
+            "y": 43,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 95,
+            "y": 38,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 21,
+            "y": 12,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 148,
+            "y": 26,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 119,
+            "y": 33,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 180,
+            "y": 17,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 56,
+            "y": 56,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 209,
+            "y": 45,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 105,
+            "y": 47,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 62,
+            "y": 48,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          }
+        ]
+      },
+      "periodSeconds": 426.16
+    },
+    {
+      "name": "Planet III",
+      "type": "Quasi-Degenerate",
+      "typeId": 2,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5371,
+      "x": -2532,
+      "y": -4737,
+      "temperature": -145,
+      "ringClass": 1,
+      "seed": 3984586268,
+      "moons": [],
+      "surface": {
+        "gravity": 38,
+        "atmosphere": 0,
+        "radius": 26,
+        "mass": 3,
+        "distance": 1049,
+        "temperature": -145,
+        "tilt": 2,
+        "rotation": 51329,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 200,
+            "y": 36,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 188,
+            "y": 37,
+            "type": 118,
+            "name": "Degenerate Matter",
+            "amount": 14,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 700.54
+    },
+    {
+      "name": "Planet IV",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 7004,
+      "x": 6869,
+      "y": 1366,
+      "temperature": -161,
+      "ringClass": 0,
+      "seed": 89529045,
+      "moons": [],
+      "surface": {
+        "gravity": 10,
+        "atmosphere": 0,
+        "radius": 32,
+        "mass": 1,
+        "distance": 1368,
+        "temperature": -161,
+        "tilt": -2,
+        "rotation": 187,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 45,
+            "y": 50,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 70,
+            "y": 26,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 19,
+            "y": 13,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 231,
+            "y": 47,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 122,
+            "y": 46,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 55,
+            "y": 16,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 861.7
+    }
+  ]
+}

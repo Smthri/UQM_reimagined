@@ -1,0 +1,174 @@
+{
+  "ambient": [
+    {
+      "start": 4,
+      "count": 3,
+      "flags": 10,
+      "rate": 0.1,
+      "jitter": 0.1,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 192
+    },
+    {
+      "start": 7,
+      "count": 3,
+      "flags": 10,
+      "rate": 0.1,
+      "jitter": 0.1,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 192
+    },
+    {
+      "start": 10,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.05,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 16400
+    },
+    {
+      "start": 13,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.05,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 32
+    },
+    {
+      "start": 16,
+      "count": 5,
+      "flags": 2,
+      "rate": 0.06666666666666667,
+      "jitter": 0.06666666666666667,
+      "restart": 10.0,
+      "variance": 3.0,
+      "mask": 16388
+    },
+    {
+      "start": 21,
+      "count": 5,
+      "flags": 2,
+      "rate": 0.06666666666666667,
+      "jitter": 0.06666666666666667,
+      "restart": 10.0,
+      "variance": 3.0,
+      "mask": 8
+    },
+    {
+      "start": 26,
+      "count": 2,
+      "flags": 10,
+      "rate": 0.06666666666666667,
+      "jitter": 0.06666666666666667,
+      "restart": 10.0,
+      "variance": 3.0,
+      "mask": 3
+    },
+    {
+      "start": 28,
+      "count": 2,
+      "flags": 10,
+      "rate": 0.06666666666666667,
+      "jitter": 0.06666666666666667,
+      "restart": 10.0,
+      "variance": 3.0,
+      "mask": 3
+    },
+    {
+      "start": 30,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 33,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 36,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 39,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 42,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 45,
+      "count": 3,
+      "flags": 2,
+      "rate": 0.03333333333333333,
+      "jitter": 0.03333333333333333,
+      "restart": 0.03333333333333333,
+      "variance": 0.03333333333333333,
+      "mask": 0
+    },
+    {
+      "start": 48,
+      "count": 4,
+      "flags": 10,
+      "rate": 0.03333333333333333,
+      "jitter": 0.0,
+      "restart": 1.0,
+      "variance": 3.0,
+      "mask": 20
+    }
+  ],
+  "transition": {
+    "start": 0,
+    "count": 0,
+    "flags": 0,
+    "rate": 0.0,
+    "jitter": 0.0,
+    "restart": 0.0,
+    "variance": 0.0,
+    "mask": 0
+  },
+  "talk": {
+    "start": 1,
+    "count": 3,
+    "flags": 0,
+    "rate": 0.06666666666666667,
+    "jitter": 0.0,
+    "restart": 0.08333333333333333,
+    "variance": 0.0,
+    "mask": 0
+  }
+}

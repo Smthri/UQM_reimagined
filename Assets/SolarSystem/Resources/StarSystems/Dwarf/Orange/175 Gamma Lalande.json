@@ -1,0 +1,91 @@
+{
+  "id": 175,
+  "name": "Gamma Lalande",
+  "x": 3619,
+  "y": 2830,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1667,
+      "x": -484,
+      "y": -1596,
+      "temperature": -181,
+      "ringClass": 0,
+      "seed": 4190436892,
+      "moons": [],
+      "surface": {
+        "gravity": 27,
+        "atmosphere": 30,
+        "radius": 26,
+        "mass": 2,
+        "distance": 326,
+        "temperature": -181,
+        "tilt": 2,
+        "rotation": 186,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 225,
+            "y": 46,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 64,
+            "y": 42,
+            "type": 19,
+            "name": "Calcium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 49,
+            "y": 9,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 132,
+            "y": 50,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 20,
+            "y": 26,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 192,
+            "y": 24,
+            "type": 37,
+            "name": "Strontium",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 281.25
+    }
+  ]
+}

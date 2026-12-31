@@ -1,0 +1,172 @@
+{
+  "id": 471,
+  "name": "Delta Librae",
+  "x": 7791,
+  "y": 9187,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 1792,
+      "x": -1490,
+      "y": -996,
+      "temperature": -185,
+      "ringClass": 0,
+      "seed": 4229757486,
+      "moons": [],
+      "surface": {
+        "gravity": 97,
+        "atmosphere": 65535,
+        "radius": 462,
+        "mass": 2071,
+        "distance": 350,
+        "temperature": -185,
+        "tilt": 12,
+        "rotation": 88,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 297.57
+    },
+    {
+      "name": "Planet II",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 7570,
+      "x": -7244,
+      "y": 2197,
+      "temperature": -230,
+      "ringClass": 0,
+      "seed": 144040884,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Urea",
+          "typeId": 5,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 75,
+          "x": -42,
+          "y": -63,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 4290904022,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 158,
+            "radius": 35,
+            "mass": 3,
+            "distance": 1479,
+            "temperature": -230,
+            "tilt": 4,
+            "rotation": 283,
+            "weather": 1,
+            "tectonics": 6,
+            "minerals": [
+              {
+                "x": 227,
+                "y": 39,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 37,
+                "y": 19,
+                "type": 98,
+                "name": "Ammonia",
+                "amount": 8,
+                "category": 0
+              },
+              {
+                "x": 169,
+                "y": 17,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 38,
+                "y": 34,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 214,
+                "y": 11,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 9,
+                "category": 0
+              },
+              {
+                "x": 34,
+                "y": 36,
+                "type": 105,
+                "name": "Formaldehyde",
+                "amount": 6,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": [
+              {
+                "x": 208,
+                "y": 17,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              },
+              {
+                "x": 107,
+                "y": 16,
+                "type": 9,
+                "name": "Carousel Beast",
+                "amount": 10,
+                "hp": 15,
+                "attributes": 212
+              }
+            ]
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 203,
+        "atmosphere": 65535,
+        "radius": 1018,
+        "mass": 21100,
+        "distance": 1479,
+        "temperature": -230,
+        "tilt": 13,
+        "rotation": 106,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 915.55
+    }
+  ]
+}

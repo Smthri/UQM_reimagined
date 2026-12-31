@@ -1,0 +1,407 @@
+{
+  "id": 27,
+  "name": "Zeta Ptolemae",
+  "x": 1787,
+  "y": 338,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 885,
+      "x": -736,
+      "y": -492,
+      "temperature": -20,
+      "ringClass": 2,
+      "seed": 4262788384,
+      "moons": [],
+      "surface": {
+        "gravity": 25,
+        "atmosphere": 436,
+        "radius": 25,
+        "mass": 2,
+        "distance": 173,
+        "temperature": 82,
+        "tilt": 11,
+        "rotation": 297,
+        "weather": 5,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 28,
+            "y": 25,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 209,
+            "y": 61,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 17,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 194,
+            "y": 41,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 188,
+            "y": 27,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 79,
+            "y": 65,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 225,
+            "y": 30,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 127,
+            "y": 53,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 56,
+            "y": 27,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 92,
+            "y": 30,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 148,
+            "y": 44,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 114,
+            "y": 13,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 24,
+            "y": 13,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 27,
+            "y": 13,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          },
+          {
+            "x": 140,
+            "y": 30,
+            "type": 5,
+            "name": "Neon Worm",
+            "amount": 1,
+            "hp": 2,
+            "attributes": 18
+          }
+        ]
+      },
+      "periodSeconds": 171.63
+    },
+    {
+      "name": "Planet II",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 1993,
+      "x": 1757,
+      "y": 939,
+      "temperature": -105,
+      "ringClass": 1,
+      "seed": 61540061,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Opalescent",
+          "typeId": 8,
+          "size": 0,
+          "color": "Cyan",
+          "shielded": false,
+          "radius": 35,
+          "x": -35,
+          "y": -7,
+          "temperature": -105,
+          "ringClass": 1,
+          "seed": 4294574045,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 1,
+            "distance": 389,
+            "temperature": -105,
+            "tilt": 15,
+            "rotation": 154,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 118,
+                "y": 14,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 2,
+                "category": 4
+              },
+              {
+                "x": 222,
+                "y": 32,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 9,
+                "category": 4
+              },
+              {
+                "x": 221,
+                "y": 59,
+                "type": 17,
+                "name": "Argon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 15,
+                "y": 17,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 32,
+                "y": 30,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 150,
+                "y": 65,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 2,
+                "category": 0
+              },
+              {
+                "x": 174,
+                "y": 49,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 6,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        }
+      ],
+      "surface": {
+        "gravity": 224,
+        "atmosphere": 65535,
+        "radius": 1070,
+        "mass": 25726,
+        "distance": 389,
+        "temperature": -105,
+        "tilt": -1,
+        "rotation": 111,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 323.3
+    },
+    {
+      "name": "Planet III",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2592,
+      "x": 0,
+      "y": 2592,
+      "temperature": -126,
+      "ringClass": 1,
+      "seed": 169869312,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 1,
+        "distance": 506,
+        "temperature": -126,
+        "tilt": 5,
+        "rotation": 224,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 84,
+            "y": 14,
+            "type": 9,
+            "name": "Neon",
+            "amount": 1,
+            "category": 3
+          },
+          {
+            "x": 112,
+            "y": 37,
+            "type": 9,
+            "name": "Neon",
+            "amount": 1,
+            "category": 3
+          },
+          {
+            "x": 195,
+            "y": 16,
+            "type": 85,
+            "name": "Radon",
+            "amount": 2,
+            "category": 3
+          },
+          {
+            "x": 68,
+            "y": 17,
+            "type": 17,
+            "name": "Argon",
+            "amount": 5,
+            "category": 3
+          },
+          {
+            "x": 115,
+            "y": 14,
+            "type": 17,
+            "name": "Argon",
+            "amount": 2,
+            "category": 3
+          },
+          {
+            "x": 16,
+            "y": 48,
+            "type": 17,
+            "name": "Argon",
+            "amount": 5,
+            "category": 3
+          },
+          {
+            "x": 52,
+            "y": 15,
+            "type": 17,
+            "name": "Argon",
+            "amount": 3,
+            "category": 3
+          },
+          {
+            "x": 184,
+            "y": 47,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 8,
+            "category": 3
+          },
+          {
+            "x": 60,
+            "y": 17,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 201,
+            "y": 42,
+            "type": 1,
+            "name": "Helium",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 124,
+            "y": 19,
+            "type": 1,
+            "name": "Helium",
+            "amount": 7,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 396.85
+    }
+  ]
+}

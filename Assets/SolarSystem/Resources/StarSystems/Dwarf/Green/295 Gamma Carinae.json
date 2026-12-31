@@ -1,0 +1,153 @@
+{
+  "id": 295,
+  "name": "Gamma Carinae",
+  "x": 3583,
+  "y": 5479,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1807,
+      "x": -1799,
+      "y": -178,
+      "temperature": -96,
+      "ringClass": 1,
+      "seed": 4283365625,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 35,
+          "x": 30,
+          "y": 16,
+          "temperature": -96,
+          "ringClass": 1,
+          "seed": 1048606,
+          "surface": {
+            "gravity": 17,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 1,
+            "distance": 353,
+            "temperature": -96,
+            "tilt": -7,
+            "rotation": 272,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 171,
+                "y": 59,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 12,
+                "category": 2
+              },
+              {
+                "x": 31,
+                "y": 17,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 203,
+                "y": 53,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 26,
+                "y": 17,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 11,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Cyanic",
+          "typeId": 9,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 55,
+          "x": -39,
+          "y": -39,
+          "temperature": -96,
+          "ringClass": 1,
+          "seed": 4292476889,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 0,
+            "radius": 37,
+            "mass": 2,
+            "distance": 353,
+            "temperature": -96,
+            "tilt": -19,
+            "rotation": 199,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 22,
+                "y": 16,
+                "type": 106,
+                "name": "Cyanoacetylene",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 29,
+                "y": 48,
+                "type": 106,
+                "name": "Cyanoacetylene",
+                "amount": 19,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 218,
+        "atmosphere": 65535,
+        "radius": 1092,
+        "mass": 26043,
+        "distance": 353,
+        "temperature": -96,
+        "tilt": -10,
+        "rotation": 106,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 299.51
+    }
+  ]
+}

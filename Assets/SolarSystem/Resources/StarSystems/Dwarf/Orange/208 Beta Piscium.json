@@ -1,0 +1,107 @@
+{
+  "id": 208,
+  "name": "Beta Piscium",
+  "x": 8791,
+  "y": 3541,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 2440,
+      "x": 1725,
+      "y": 1725,
+      "temperature": -197,
+      "ringClass": 0,
+      "seed": 113051325,
+      "moons": [],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 0,
+        "radius": 31,
+        "mass": 6,
+        "distance": 477,
+        "temperature": -197,
+        "tilt": -10,
+        "rotation": 262,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 37,
+            "y": 53,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 78,
+            "y": 9,
+            "type": 86,
+            "name": "Francium",
+            "amount": 8,
+            "category": 6
+          },
+          {
+            "x": 53,
+            "y": 15,
+            "type": 87,
+            "name": "Radium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 11,
+            "y": 36,
+            "type": 87,
+            "name": "Radium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 176,
+            "y": 60,
+            "type": 87,
+            "name": "Radium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 50,
+            "y": 12,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 26,
+            "y": 21,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 152,
+            "y": 11,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 13,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 378.57
+    }
+  ]
+}

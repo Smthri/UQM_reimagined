@@ -1,0 +1,203 @@
+{
+  "id": 132,
+  "name": "Gamma Mira",
+  "x": 3884,
+  "y": 2262,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5124,
+      "x": 4733,
+      "y": 1960,
+      "temperature": -195,
+      "ringClass": 0,
+      "seed": 128455293,
+      "moons": [],
+      "surface": {
+        "gravity": 28,
+        "atmosphere": 20,
+        "radius": 27,
+        "mass": 2,
+        "distance": 1001,
+        "temperature": -195,
+        "tilt": 5,
+        "rotation": 263,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 203,
+            "y": 8,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 34,
+            "y": 31,
+            "type": 55,
+            "name": "Barium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 96,
+            "y": 20,
+            "type": 55,
+            "name": "Barium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 675.28
+    },
+    {
+      "name": "Planet II",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7809,
+      "x": 4953,
+      "y": 6035,
+      "temperature": -210,
+      "ringClass": 0,
+      "seed": 395514713,
+      "moons": [],
+      "surface": {
+        "gravity": 77,
+        "atmosphere": 28,
+        "radius": 76,
+        "mass": 45,
+        "distance": 1525,
+        "temperature": -210,
+        "tilt": 23,
+        "rotation": 275,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 63,
+            "y": 37,
+            "type": 25,
+            "name": "Iron",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 48,
+            "y": 32,
+            "type": 25,
+            "name": "Iron",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 120,
+            "y": 12,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 233,
+            "y": 18,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 210,
+            "y": 61,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 144,
+            "y": 60,
+            "type": 49,
+            "name": "Tin",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 84,
+            "y": 16,
+            "type": 49,
+            "name": "Tin",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 181,
+            "y": 18,
+            "type": 49,
+            "name": "Tin",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 141,
+            "y": 61,
+            "type": 49,
+            "name": "Tin",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 46,
+            "y": 12,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 138,
+            "y": 23,
+            "type": 81,
+            "name": "Lead",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 231,
+            "y": 44,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 207,
+            "y": 8,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 938.02
+    }
+  ]
+}

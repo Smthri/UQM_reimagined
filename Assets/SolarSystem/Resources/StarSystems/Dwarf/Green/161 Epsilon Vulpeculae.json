@@ -1,0 +1,219 @@
+{
+  "id": 161,
+  "name": "Epsilon Vulpeculae",
+  "x": 3668,
+  "y": 2666,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Noble",
+      "typeId": 17,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5179,
+      "x": 4784,
+      "y": -1982,
+      "temperature": -169,
+      "ringClass": 0,
+      "seed": 4165079728,
+      "moons": [],
+      "surface": {
+        "gravity": 10,
+        "atmosphere": 0,
+        "radius": 30,
+        "mass": 1,
+        "distance": 1012,
+        "temperature": -169,
+        "tilt": -11,
+        "rotation": 254,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 120,
+            "y": 55,
+            "type": 9,
+            "name": "Neon",
+            "amount": 2,
+            "category": 3
+          },
+          {
+            "x": 183,
+            "y": 9,
+            "type": 9,
+            "name": "Neon",
+            "amount": 9,
+            "category": 3
+          },
+          {
+            "x": 30,
+            "y": 37,
+            "type": 17,
+            "name": "Argon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 94,
+            "y": 13,
+            "type": 17,
+            "name": "Argon",
+            "amount": 6,
+            "category": 3
+          },
+          {
+            "x": 127,
+            "y": 19,
+            "type": 17,
+            "name": "Argon",
+            "amount": 10,
+            "category": 3
+          },
+          {
+            "x": 55,
+            "y": 8,
+            "type": 17,
+            "name": "Argon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 23,
+            "y": 8,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 6,
+            "category": 3
+          },
+          {
+            "x": 36,
+            "y": 59,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 4,
+            "category": 3
+          },
+          {
+            "x": 77,
+            "y": 51,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 7,
+            "category": 3
+          },
+          {
+            "x": 70,
+            "y": 40,
+            "type": 53,
+            "name": "Xenon",
+            "amount": 3,
+            "category": 3
+          },
+          {
+            "x": 11,
+            "y": 36,
+            "type": 1,
+            "name": "Helium",
+            "amount": 2,
+            "category": 0
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "type": 1,
+            "name": "Helium",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 128,
+            "y": 52,
+            "type": 1,
+            "name": "Helium",
+            "amount": 3,
+            "category": 0
+          },
+          {
+            "x": 189,
+            "y": 17,
+            "type": 1,
+            "name": "Helium",
+            "amount": 5,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 680.92
+    },
+    {
+      "name": "Planet II",
+      "type": "Urea",
+      "typeId": 5,
+      "size": 0,
+      "color": "Yellow",
+      "shielded": false,
+      "radius": 7247,
+      "x": 4026,
+      "y": -6026,
+      "temperature": -185,
+      "ringClass": 0,
+      "seed": 3900051386,
+      "moons": [],
+      "surface": {
+        "gravity": 17,
+        "atmosphere": 192,
+        "radius": 29,
+        "mass": 1,
+        "distance": 1415,
+        "temperature": -185,
+        "tilt": 14,
+        "rotation": 240,
+        "weather": 1,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 223,
+            "y": 8,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 6,
+            "category": 0
+          },
+          {
+            "x": 28,
+            "y": 31,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 3,
+            "category": 0
+          },
+          {
+            "x": 103,
+            "y": 16,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 119,
+            "y": 21,
+            "type": 105,
+            "name": "Formaldehyde",
+            "amount": 7,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 884.93
+    }
+  ]
+}

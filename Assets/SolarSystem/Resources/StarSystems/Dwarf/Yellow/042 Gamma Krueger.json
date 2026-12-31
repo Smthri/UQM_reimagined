@@ -1,0 +1,811 @@
+{
+  "id": 42,
+  "name": "Gamma Krueger",
+  "x": 522,
+  "y": 525,
+  "starColor": "Yellow",
+  "starSize": "Dwarf",
+  "special": "PKUNK",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 532,
+      "x": 491,
+      "y": 203,
+      "temperature": -27,
+      "ringClass": 2,
+      "seed": 26608598,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Halide",
+          "typeId": 12,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -29,
+          "y": 69,
+          "temperature": -27,
+          "ringClass": 2,
+          "seed": 4587491,
+          "surface": {
+            "gravity": 14,
+            "atmosphere": 28,
+            "radius": 25,
+            "mass": 1,
+            "distance": 104,
+            "temperature": -3,
+            "tilt": -19,
+            "rotation": 276,
+            "weather": 2,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 32,
+                "y": 25,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 15,
+                "category": 1
+              },
+              {
+                "x": 84,
+                "y": 63,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 15,
+                "category": 1
+              },
+              {
+                "x": 70,
+                "y": 25,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 8,
+                "category": 1
+              },
+              {
+                "x": 233,
+                "y": 29,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 8,
+                "category": 1
+              },
+              {
+                "x": 126,
+                "y": 24,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 11,
+                "category": 1
+              },
+              {
+                "x": 28,
+                "y": 60,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 13,
+                "category": 1
+              },
+              {
+                "x": 208,
+                "y": 39,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 13,
+                "category": 1
+              },
+              {
+                "x": 80,
+                "y": 35,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 7,
+                "category": 1
+              },
+              {
+                "x": 88,
+                "y": 24,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 11,
+                "category": 1
+              },
+              {
+                "x": 45,
+                "y": 48,
+                "type": 34,
+                "name": "Bromine",
+                "amount": 9,
+                "category": 1
+              },
+              {
+                "x": 109,
+                "y": 30,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 12,
+                "category": 6
+              },
+              {
+                "x": 144,
+                "y": 17,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 13,
+                "category": 6
+              },
+              {
+                "x": 10,
+                "y": 17,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 14,
+                "category": 1
+              },
+              {
+                "x": 198,
+                "y": 12,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 6,
+                "category": 1
+              },
+              {
+                "x": 27,
+                "y": 66,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 15,
+                "category": 1
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 78,
+        "atmosphere": 202,
+        "radius": 75,
+        "mass": 44,
+        "distance": 104,
+        "temperature": 13,
+        "tilt": 2,
+        "rotation": 165,
+        "weather": 3,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 190,
+            "y": 59,
+            "type": 25,
+            "name": "Iron",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 10,
+            "y": 62,
+            "type": 49,
+            "name": "Tin",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 74,
+            "y": 30,
+            "type": 49,
+            "name": "Tin",
+            "amount": 3,
+            "category": 2
+          },
+          {
+            "x": 135,
+            "y": 15,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 30,
+            "y": 22,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [
+          {
+            "x": 64,
+            "y": 17,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nTHESE RUINS BEAR SAD EVIDENCE TO THE DEMISE OF THE PKUNK PEOPLES.\n\nCAPTAIN, IF YOU HAD ANY HOPE THAT THERE WOULD BE SURVIVORS -- SORRY, NO ONE COULD HAVE WITHSTOOD THE RAIN OF DEVASTATION THAT MUST HAVE FALLEN HERE NOT LONG AGO. IT WAS THE WORK OF THE KOHR-AH, I'D BET ON IT!\n\nALTHOUGH WE HAVE FOUND NO SURVIVORS, WE DID DISCOVER AN INTERESTING ARTIFACT!\n\nIT IS A CLEAR, CRYSTALLINE OBJECT, SHAPED SOMEWHAT LIKE A SPINDLE.\n\nSINCE THERE IS NOTHING MORE FOR US TO LEARN HERE, WE ARE RETURNING TO THE FLAGSHIP WITH THE SPINDLE OBJECT.\n\n        ---- END OF REPORT ----",
+            "takeoff": true,
+            "casualties": 0
+          },
+          {
+            "x": 210,
+            "y": 56,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "---- REPORT FROM SURFACE ----\n\nCAPTAIN, WE HAVE SEARCHED THE PKUNK RUINS AND FOUND NOTHING MORE OF NOTE.\n\n        ---- END OF REPORT ----",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 190,
+            "y": 59,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 73,
+            "y": 18,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 200,
+            "y": 58,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 160,
+            "y": 18,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 10,
+            "y": 62,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 186,
+            "y": 55,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 74,
+            "y": 30,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 38,
+            "y": 15,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 159,
+            "y": 55,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 132,
+            "y": 18,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 135,
+            "y": 15,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 209,
+            "y": 38,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 138,
+            "y": 53,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          },
+          {
+            "x": 30,
+            "y": 22,
+            "name": "City ruins",
+            "model": "ruins",
+            "report": "",
+            "takeoff": false,
+            "casualties": 0
+          }
+        ],
+        "life": []
+      },
+      "periodSeconds": 115.4
+    },
+    {
+      "name": "Planet II",
+      "type": "Ultramarine",
+      "typeId": 16,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2132,
+      "x": -1353,
+      "y": -1648,
+      "temperature": -151,
+      "ringClass": 0,
+      "seed": 4187028151,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 192,
+        "radius": 28,
+        "mass": 1,
+        "distance": 416,
+        "temperature": -151,
+        "tilt": 21,
+        "rotation": 188,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 231,
+            "y": 50,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 13,
+            "category": 3
+          },
+          {
+            "x": 23,
+            "y": 37,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 12,
+            "category": 3
+          },
+          {
+            "x": 143,
+            "y": 18,
+            "type": 35,
+            "name": "Krypton",
+            "amount": 6,
+            "category": 3
+          },
+          {
+            "x": 180,
+            "y": 27,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 79,
+            "y": 29,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 117,
+            "y": 31,
+            "type": 26,
+            "name": "Cobalt",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 62,
+            "y": 48,
+            "type": 66,
+            "name": "Holmium",
+            "amount": 14,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 88,
+            "y": 60,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 88,
+            "y": 42,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 88,
+            "y": 9,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 209,
+            "y": 40,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 210,
+            "y": 11,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 153,
+            "y": 59,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 140,
+            "y": 23,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 162,
+            "y": 19,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 42,
+            "y": 46,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 12,
+            "y": 49,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 10,
+            "y": 22,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 191,
+            "y": 30,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 99,
+            "y": 29,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          },
+          {
+            "x": 27,
+            "y": 15,
+            "type": 19,
+            "name": "Chicken",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 113
+          }
+        ]
+      },
+      "periodSeconds": 340.75
+    },
+    {
+      "name": "Planet III",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5607,
+      "x": -1628,
+      "y": 5365,
+      "temperature": -198,
+      "ringClass": 0,
+      "seed": 351664548,
+      "moons": [],
+      "surface": {
+        "gravity": 59,
+        "atmosphere": 0,
+        "radius": 29,
+        "mass": 5,
+        "distance": 1095,
+        "temperature": -198,
+        "tilt": -14,
+        "rotation": 239,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 85,
+            "y": 39,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 123,
+            "y": 33,
+            "type": 84,
+            "name": "Astatine",
+            "amount": 7,
+            "category": 6
+          },
+          {
+            "x": 203,
+            "y": 8,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 41,
+            "y": 33,
+            "type": 88,
+            "name": "Actinium",
+            "amount": 12,
+            "category": 6
+          },
+          {
+            "x": 29,
+            "y": 49,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 54,
+            "y": 30,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 160,
+            "y": 16,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 155,
+            "y": 50,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 166,
+            "y": 38,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 11,
+            "category": 6
+          },
+          {
+            "x": 37,
+            "y": 42,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 9,
+            "category": 6
+          },
+          {
+            "x": 45,
+            "y": 33,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 201,
+            "y": 59,
+            "type": 90,
+            "name": "Protactinium",
+            "amount": 7,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 724.43
+    },
+    {
+      "name": "Planet IV",
+      "type": "Super-Dense",
+      "typeId": 21,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 7311,
+      "x": -1427,
+      "y": -7171,
+      "temperature": -207,
+      "ringClass": 0,
+      "seed": 3825072749,
+      "moons": [],
+      "surface": {
+        "gravity": 71,
+        "atmosphere": 214,
+        "radius": 37,
+        "mass": 10,
+        "distance": 1428,
+        "temperature": -207,
+        "tilt": -20,
+        "rotation": 193,
+        "weather": 1,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 58,
+            "y": 28,
+            "type": 81,
+            "name": "Lead",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 219,
+            "y": 29,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 59,
+            "y": 18,
+            "type": 81,
+            "name": "Lead",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 140,
+            "y": 48,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 210,
+            "y": 36,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 87,
+            "y": 24,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 11,
+            "y": 54,
+            "type": 75,
+            "name": "Osmium",
+            "amount": 13,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 891.02
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7780593981883706372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1491393398653815956}
+  - component: {fileID: 5302876197456381108}
+  - component: {fileID: 4757229636615752926}
+  m_Layer: 5
+  m_Name: Artifact Gallery
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1491393398653815956
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7780593981883706372}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -108}
+  m_SizeDelta: {x: 900, y: 344}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5302876197456381108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7780593981883706372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 4
+  m_StartCorner: 0
+  m_StartAxis: 0
+  m_CellSize: {x: 216, y: 166}
+  m_Spacing: {x: 12, y: 12}
+  m_Constraint: 1
+  m_ConstraintCount: 4
+--- !u!114 &4757229636615752926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7780593981883706372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06cf97dd9142d384bb4208d71c23ad65, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.PlanetSurface.ArtifactGallery
+  tile: {fileID: 502068250662290882, guid: 761d3ddb35f4bc742b5b3a88dae7a52f, type: 3}
+  grid: {fileID: 5302876197456381108}
+  singleRowSize: {x: 292, y: 244}
+  portal: {fileID: 493914733838201105, guid: a32b599e19a50024083a91d66f795865, type: 3}
+  pet: {fileID: 5385071709184433413, guid: 3d084667e23a5b34ba68a66c46620ec1, type: 3}
+  bomb: {fileID: 2555232824117685457, guid: 56cb0ed9cb539894babd2ed9585dbff8, type: 3}
+  sun: {fileID: 624223700006027560, guid: 5c2d9a6a513467240ab817e158b30cc3, type: 3}
+  sphere: {fileID: 8908317025098533435, guid: a6514159099d57e45bd770ca3c9276e4, type: 3}
+  helix: {fileID: 1153590221802993578, guid: 860f08254b74d3b4a8da6cfc3ff38fe0, type: 3}
+  spindle: {fileID: 6183843513721256841, guid: 62a56954a8c683144b3a2ca5ac630267, type: 3}
+  ultron: {fileID: 8550798985787646356, guid: 4499e8b79f919d34cb0707dceb43f4de, type: 3}
+  maidens: {fileID: 7145258209804306409, guid: 5d017af47c3e55347b3d5703214bf1bd, type: 3}
+  umgahCaster: {fileID: 3890192853243966738, guid: 9b540183bcc3b8b4197a5f9e34918637, type: 3}
+  burvixCaster: {fileID: 8008977053895247478, guid: 4594022c873e02f4fb0d7e6a7fc6ed42, type: 3}
+  shield: {fileID: 820196956376165457, guid: 48e1738541bc64841b22c9819990e6c4, type: 3}
+  eggCase: {fileID: 5253725061733375926, guid: 36b858f8f4f72da4eae79718086b814a, type: 3}
+  shuttle: {fileID: 7179981845951075223, guid: 170f4caafb7027c4e8745c00897a42f6, type: 3}
+  beast: {fileID: 2506633591643892448, guid: 0d04b62789be6b4449922b6bb67f0c9a, type: 3}
+  code: {fileID: 7610534846053398785, guid: 503b96e5e7345894eb5dd17f8f3c0cad, type: 3}
+  warpPod: {fileID: 4756512468954731015, guid: 36bda0fc9a3d1344e8217b5b38b92ec4, type: 3}
+  trident: {fileID: 8478838376225825903, guid: 8fdb6ac796a060d4da741d8d6aae55e9, type: 3}
+  rod: {fileID: 142346358210180161, guid: 311a30bbc4f5da54c94dd96c3b677834, type: 3}
+  moonbase: {fileID: 5468062285343170451, guid: 4f66b0e4dcb06234daad865b2b3669a5, type: 3}

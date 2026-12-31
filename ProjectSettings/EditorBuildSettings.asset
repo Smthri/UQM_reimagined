@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu/MainMenu.unity
+    guid: 0ba3b008c82f95845ad4cc5f14aa231e
+  - enabled: 1
+    path: Assets/Scenes/Melee/Melee.unity
+    guid: 157da18954434746a19ee1c28d56cef8
+  - enabled: 1
+    path: Assets/Scenes/SolarSystem/Solar System.unity
+    guid: 04228307f29b4ee7a53649ca15713852
+  - enabled: 1
+    path: Assets/Scenes/PlanetSurface/Planet Surface.unity
+    guid: 783086ba16704879bddac2b671f164f5
+  - enabled: 1
+    path: Assets/Scenes/Dialogue/Dialogue.unity
+    guid: ff4b5cccd1a44ed1a0be3cd25bfee784
+  - enabled: 1
+    path: Assets/Scenes/StarbaseMenu/Starbase Menu.unity
+    guid: 078de50aa3f143f49841c8a57f111ff6
+  - enabled: 1
+    path: Assets/Scenes/OutfitStarship/Outfit Starship.unity
+    guid: 82459cc0eca842e58693b56caab44135
+  - enabled: 1
+    path: Assets/Scenes/Shipyard/Shipyard.unity
+    guid: acfe02447e714cfba014e4cec079e0f7
+  - enabled: 1
+    path: Assets/Scenes/Hyperspace/Hyperspace.unity
+    guid: 75e36b662d7e47808b7b392f08df08f6
+  - enabled: 1
+    path: Assets/Scenes/QuasiSpace/QuasiSpace.unity
+    guid: c96660a6368b4d1a829431c52709f8f6
+  - enabled: 1
+    path: Assets/Scenes/PlanetEncounter/Planet Encounter.unity
+    guid: 8f07caa8a6364765b2e78b7ef77b666a
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

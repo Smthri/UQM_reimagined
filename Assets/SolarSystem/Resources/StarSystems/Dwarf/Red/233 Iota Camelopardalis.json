@@ -1,0 +1,402 @@
+{
+  "id": 233,
+  "name": "Iota Camelopardalis",
+  "x": 6291,
+  "y": 3937,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 4387,
+      "x": 2437,
+      "y": -3648,
+      "temperature": -245,
+      "ringClass": 0,
+      "seed": 4055894405,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Azure",
+          "typeId": 18,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 95,
+          "x": -94,
+          "y": -19,
+          "temperature": -245,
+          "ringClass": 0,
+          "seed": 4293787554,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 28,
+            "radius": 27,
+            "mass": 1,
+            "distance": 857,
+            "temperature": -245,
+            "tilt": -2,
+            "rotation": 233,
+            "weather": 1,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 55,
+                "y": 58,
+                "type": 48,
+                "name": "Indium",
+                "amount": 3,
+                "category": 2
+              },
+              {
+                "x": 164,
+                "y": 58,
+                "type": 48,
+                "name": "Indium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 181,
+                "y": 21,
+                "type": 41,
+                "name": "Molybdenum",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 20,
+                "y": 32,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 8,
+                "category": 2
+              },
+              {
+                "x": 20,
+                "y": 66,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 9,
+                "category": 2
+              },
+              {
+                "x": 173,
+                "y": 31,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 174,
+                "y": 28,
+                "type": 22,
+                "name": "Vanadium",
+                "amount": 2,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 204,
+        "atmosphere": 65535,
+        "radius": 1023,
+        "mass": 21412,
+        "distance": 857,
+        "temperature": -245,
+        "tilt": -30,
+        "rotation": 121,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 598.24
+    },
+    {
+      "name": "Planet II",
+      "type": "Vinylogous",
+      "typeId": 46,
+      "size": 1,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 5371,
+      "x": -4466,
+      "y": -2984,
+      "temperature": -248,
+      "ringClass": 0,
+      "seed": 4099468942,
+      "moons": [],
+      "surface": {
+        "gravity": 95,
+        "atmosphere": 0,
+        "radius": 92,
+        "mass": 81,
+        "distance": 1049,
+        "temperature": -248,
+        "tilt": -14,
+        "rotation": 58175,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 64,
+            "y": 38,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 220,
+            "y": 21,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 39,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 31,
+            "y": 17,
+            "type": 21,
+            "name": "Titanium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 24,
+            "y": 21,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 9,
+            "category": 0
+          },
+          {
+            "x": 16,
+            "y": 42,
+            "type": 32,
+            "name": "Arsenic",
+            "amount": 5,
+            "category": 0
+          },
+          {
+            "x": 64,
+            "y": 48,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 220,
+            "y": 55,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 130,
+            "y": 26,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 184,
+            "y": 21,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 700.54
+    },
+    {
+      "name": "Planet III",
+      "type": "Metal",
+      "typeId": 6,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5891,
+      "x": -5443,
+      "y": 2254,
+      "temperature": -249,
+      "ringClass": 0,
+      "seed": 147778237,
+      "moons": [],
+      "surface": {
+        "gravity": 46,
+        "atmosphere": 164,
+        "radius": 31,
+        "mass": 4,
+        "distance": 1151,
+        "temperature": -249,
+        "tilt": -6,
+        "rotation": 285,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 40,
+            "y": 65,
+            "type": 25,
+            "name": "Iron",
+            "amount": 16,
+            "category": 2
+          },
+          {
+            "x": 59,
+            "y": 54,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 144,
+            "y": 16,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 179,
+            "y": 44,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 164,
+            "y": 40,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 27,
+            "y": 41,
+            "type": 46,
+            "name": "Silver",
+            "amount": 10,
+            "category": 5
+          },
+          {
+            "x": 24,
+            "y": 10,
+            "type": 46,
+            "name": "Silver",
+            "amount": 14,
+            "category": 5
+          },
+          {
+            "x": 49,
+            "y": 53,
+            "type": 46,
+            "name": "Silver",
+            "amount": 7,
+            "category": 5
+          },
+          {
+            "x": 133,
+            "y": 14,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 18,
+            "category": 6
+          },
+          {
+            "x": 92,
+            "y": 21,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 52,
+            "y": 22,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 82,
+            "y": 63,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 14,
+            "category": 1
+          },
+          {
+            "x": 117,
+            "y": 65,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 9,
+            "category": 1
+          },
+          {
+            "x": 28,
+            "y": 42,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 88,
+            "y": 43,
+            "type": 28,
+            "name": "Copper",
+            "amount": 18,
+            "category": 2
+          },
+          {
+            "x": 162,
+            "y": 55,
+            "type": 28,
+            "name": "Copper",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 752.9
+    }
+  ]
+}

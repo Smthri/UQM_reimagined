@@ -1,0 +1,115 @@
+{
+  "id": 377,
+  "name": "Epsilon Horologii",
+  "x": 7532,
+  "y": 7258,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple",
+      "typeId": 20,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 556,
+      "x": 108,
+      "y": 545,
+      "temperature": -194,
+      "ringClass": 0,
+      "seed": 35717228,
+      "moons": [],
+      "surface": {
+        "gravity": 16,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 1,
+        "distance": 109,
+        "temperature": -194,
+        "tilt": -8,
+        "rotation": 180,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 83,
+            "y": 42,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 35,
+            "y": 66,
+            "type": 74,
+            "name": "Rhenium",
+            "amount": 9,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 119.44
+    },
+    {
+      "name": "Planet II",
+      "type": "Ruby",
+      "typeId": 47,
+      "size": 1,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4778,
+      "x": 2252,
+      "y": 4213,
+      "temperature": -246,
+      "ringClass": 0,
+      "seed": 276105420,
+      "moons": [],
+      "surface": {
+        "gravity": 48,
+        "atmosphere": 0,
+        "radius": 79,
+        "mass": 30,
+        "distance": 933,
+        "temperature": -246,
+        "tilt": 12,
+        "rotation": 239,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 200,
+            "y": 60,
+            "type": 130,
+            "name": "Tzo Crystals",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 223,
+            "y": 65,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 72,
+            "y": 35,
+            "type": 116,
+            "name": "Neutronium",
+            "amount": 13,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 639.44
+    }
+  ]
+}

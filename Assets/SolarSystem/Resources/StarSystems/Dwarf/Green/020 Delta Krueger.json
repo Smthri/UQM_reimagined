@@ -1,0 +1,693 @@
+{
+  "id": 20,
+  "name": "Delta Krueger",
+  "x": 570,
+  "y": 289,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1217,
+      "x": 860,
+      "y": 860,
+      "temperature": -58,
+      "ringClass": 1,
+      "seed": 56361820,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Halide",
+          "typeId": 12,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": -30,
+          "y": 19,
+          "temperature": -58,
+          "ringClass": 1,
+          "seed": 1310690,
+          "surface": {
+            "gravity": 16,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 1,
+            "distance": 238,
+            "temperature": -58,
+            "tilt": 0,
+            "rotation": 21848,
+            "weather": 0,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 105,
+                "y": 21,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 11,
+                "category": 1
+              },
+              {
+                "x": 60,
+                "y": 66,
+                "type": 8,
+                "name": "Fluorine",
+                "amount": 9,
+                "category": 1
+              },
+              {
+                "x": 87,
+                "y": 62,
+                "type": 84,
+                "name": "Astatine",
+                "amount": 6,
+                "category": 6
+              },
+              {
+                "x": 57,
+                "y": 49,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 12,
+                "category": 1
+              },
+              {
+                "x": 73,
+                "y": 29,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 10,
+                "category": 1
+              },
+              {
+                "x": 17,
+                "y": 60,
+                "type": 52,
+                "name": "Iodine",
+                "amount": 8,
+                "category": 1
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Noble",
+          "typeId": 17,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 75,
+          "x": 28,
+          "y": -70,
+          "temperature": -58,
+          "ringClass": 1,
+          "seed": 4290379804,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 1,
+            "distance": 238,
+            "temperature": -58,
+            "tilt": -13,
+            "rotation": 201,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 61,
+                "y": 56,
+                "type": 85,
+                "name": "Radon",
+                "amount": 2,
+                "category": 3
+              },
+              {
+                "x": 233,
+                "y": 43,
+                "type": 85,
+                "name": "Radon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 61,
+                "y": 54,
+                "type": 17,
+                "name": "Argon",
+                "amount": 1,
+                "category": 3
+              },
+              {
+                "x": 19,
+                "y": 15,
+                "type": 17,
+                "name": "Argon",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 153,
+                "y": 30,
+                "type": 17,
+                "name": "Argon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 164,
+                "y": 37,
+                "type": 17,
+                "name": "Argon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 33,
+                "y": 53,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 6,
+                "category": 3
+              },
+              {
+                "x": 178,
+                "y": 18,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 219,
+                "y": 12,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 65,
+                "y": 39,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 107,
+                "y": 55,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 224,
+                "y": 18,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 9,
+                "category": 3
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Treasure",
+          "typeId": 4,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 95,
+          "x": 87,
+          "y": -37,
+          "temperature": -58,
+          "ringClass": 1,
+          "seed": 4292542551,
+          "surface": {
+            "gravity": 62,
+            "atmosphere": 0,
+            "radius": 32,
+            "mass": 6,
+            "distance": 238,
+            "temperature": -58,
+            "tilt": -26,
+            "rotation": 234,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 32,
+                "y": 13,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 12,
+                "category": 5
+              },
+              {
+                "x": 17,
+                "y": 34,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 29,
+                "y": 62,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 82,
+                "y": 25,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 20,
+                "category": 5
+              },
+              {
+                "x": 50,
+                "y": 44,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 16,
+                "category": 5
+              },
+              {
+                "x": 48,
+                "y": 54,
+                "type": 77,
+                "name": "Platinum",
+                "amount": 12,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 250,
+        "atmosphere": 65535,
+        "radius": 1251,
+        "mass": 39156,
+        "distance": 238,
+        "temperature": -58,
+        "tilt": -14,
+        "rotation": 156,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 220.05
+    },
+    {
+      "name": "Planet II",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1717,
+      "x": 1717,
+      "y": 0,
+      "temperature": -92,
+      "ringClass": 1,
+      "seed": 1717,
+      "moons": [],
+      "surface": {
+        "gravity": 106,
+        "atmosphere": 65535,
+        "radius": 506,
+        "mass": 2721,
+        "distance": 335,
+        "temperature": -92,
+        "tilt": -1,
+        "rotation": 149,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 287.81
+    },
+    {
+      "name": "Planet III",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3482,
+      "x": 1641,
+      "y": -3071,
+      "temperature": -146,
+      "ringClass": 1,
+      "seed": 4093707881,
+      "moons": [],
+      "surface": {
+        "gravity": 11,
+        "atmosphere": 0,
+        "radius": 35,
+        "mass": 1,
+        "distance": 680,
+        "temperature": -146,
+        "tilt": -11,
+        "rotation": 206,
+        "weather": 0,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 206,
+            "y": 37,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 82,
+            "y": 35,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 64,
+            "y": 55,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 14,
+            "y": 41,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 71,
+            "y": 40,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 61,
+            "y": 66,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 499.59
+    },
+    {
+      "name": "Planet IV",
+      "type": "Iodine",
+      "typeId": 45,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6628,
+      "x": 3682,
+      "y": -5511,
+      "temperature": -181,
+      "ringClass": 0,
+      "seed": 3933802082,
+      "moons": [],
+      "surface": {
+        "gravity": 56,
+        "atmosphere": 20,
+        "radius": 96,
+        "mass": 52,
+        "distance": 1295,
+        "temperature": -181,
+        "tilt": -20,
+        "rotation": 165,
+        "weather": 0,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 143,
+            "y": 45,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 22,
+            "y": 48,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 17,
+            "category": 1
+          },
+          {
+            "x": 210,
+            "y": 23,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 15,
+            "category": 1
+          },
+          {
+            "x": 10,
+            "y": 39,
+            "type": 11,
+            "name": "Magnesium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 129,
+            "y": 53,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 159,
+            "y": 24,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 105,
+            "y": 27,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 174,
+            "y": 26,
+            "type": 12,
+            "name": "Blood Monkey",
+            "amount": 2,
+            "hp": 2,
+            "attributes": 98
+          },
+          {
+            "x": 196,
+            "y": 20,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 156,
+            "y": 41,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 179,
+            "y": 55,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 152,
+            "y": 38,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 16,
+            "y": 17,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 180,
+            "y": 11,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 215,
+            "y": 30,
+            "type": 11,
+            "name": "Hopping Blobby",
+            "amount": 2,
+            "hp": 1,
+            "attributes": 37
+          },
+          {
+            "x": 14,
+            "y": 10,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 206,
+            "y": 20,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 12,
+            "y": 40,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 113,
+            "y": 64,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 24,
+            "y": 21,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 144,
+            "y": 60,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 25,
+            "y": 66,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 72,
+            "y": 35,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 65,
+            "y": 49,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          },
+          {
+            "x": 55,
+            "y": 15,
+            "type": 4,
+            "name": "Slot Machine Tree",
+            "amount": 2,
+            "hp": 10,
+            "attributes": 0
+          }
+        ]
+      },
+      "periodSeconds": 825.4
+    }
+  ]
+}

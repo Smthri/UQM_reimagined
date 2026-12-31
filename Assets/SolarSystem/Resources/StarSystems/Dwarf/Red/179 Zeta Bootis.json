@@ -1,0 +1,210 @@
+{
+  "id": 179,
+  "name": "Zeta Bootis",
+  "x": 167,
+  "y": 2875,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Green Gas Giant",
+      "typeId": 52,
+      "size": 2,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3217,
+      "x": 3155,
+      "y": -628,
+      "temperature": -240,
+      "ringClass": 0,
+      "seed": 4253813843,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": 74,
+          "y": -8,
+          "temperature": -240,
+          "ringClass": 0,
+          "seed": 4294443082,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 25,
+            "mass": 1,
+            "distance": 628,
+            "temperature": -240,
+            "tilt": -6,
+            "rotation": 295,
+            "weather": 0,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 200,
+                "y": 38,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 14,
+                "category": 2
+              },
+              {
+                "x": 76,
+                "y": 59,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 11,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 134,
+        "atmosphere": 65535,
+        "radius": 674,
+        "mass": 6124,
+        "distance": 628,
+        "temperature": -240,
+        "tilt": -13,
+        "rotation": 86,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 469.68
+    },
+    {
+      "name": "Planet II",
+      "type": "Crimson",
+      "typeId": 24,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4566,
+      "x": 4478,
+      "y": 890,
+      "temperature": -246,
+      "ringClass": 0,
+      "seed": 58331518,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 158,
+        "radius": 36,
+        "mass": 5,
+        "distance": 892,
+        "temperature": -246,
+        "tilt": 1,
+        "rotation": 231,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 180,
+            "y": 43,
+            "type": 4,
+            "name": "Boron",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 107,
+            "y": 63,
+            "type": 4,
+            "name": "Boron",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 149,
+            "y": 58,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 137,
+            "y": 41,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 193,
+            "y": 66,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 89,
+            "y": 62,
+            "type": 3,
+            "name": "Beryllium",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 166,
+            "y": 60,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 57,
+            "y": 25,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 229,
+            "y": 26,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 124,
+            "y": 8,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 17,
+            "y": 63,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 9,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 617.2
+    }
+  ]
+}

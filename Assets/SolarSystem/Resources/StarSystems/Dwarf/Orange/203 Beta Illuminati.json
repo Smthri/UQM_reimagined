@@ -1,0 +1,360 @@
+{
+  "id": 203,
+  "name": "Beta Illuminati",
+  "x": 2520,
+  "y": 3437,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Green",
+      "typeId": 13,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1628,
+      "x": -1152,
+      "y": 1151,
+      "temperature": -180,
+      "ringClass": 0,
+      "seed": 75496320,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 202,
+        "radius": 37,
+        "mass": 5,
+        "distance": 318,
+        "temperature": -180,
+        "tilt": 28,
+        "rotation": 227,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 70,
+            "y": 36,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 41,
+            "y": 10,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 13,
+            "category": 4
+          },
+          {
+            "x": 28,
+            "y": 64,
+            "type": 58,
+            "name": "Praseodymium",
+            "amount": 15,
+            "category": 4
+          },
+          {
+            "x": 163,
+            "y": 18,
+            "type": 59,
+            "name": "Neodymium",
+            "amount": 18,
+            "category": 4
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 276.11
+    },
+    {
+      "name": "Planet II",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 3828,
+      "x": 3663,
+      "y": -1112,
+      "temperature": -213,
+      "ringClass": 0,
+      "seed": 4222094927,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": 10,
+          "y": 33,
+          "temperature": -213,
+          "ringClass": 0,
+          "seed": 2162698,
+          "surface": {
+            "gravity": 27,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 2,
+            "distance": 748,
+            "temperature": -213,
+            "tilt": -29,
+            "rotation": 230,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 29,
+                "y": 25,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 147,
+                "y": 37,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 151,
+                "y": 42,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 34,
+                "y": 31,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 184,
+                "y": 50,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 14,
+                "y": 15,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 78,
+                "y": 44,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 20,
+                "y": 57,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 95,
+                "y": 8,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 135,
+                "y": 18,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 87,
+                "y": 35,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 147,
+                "y": 63,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 23,
+                "y": 43,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 19,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Purple",
+          "typeId": 20,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 75,
+          "x": 47,
+          "y": 57,
+          "temperature": -213,
+          "ringClass": 0,
+          "seed": 3735599,
+          "surface": {
+            "gravity": 15,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 1,
+            "distance": 748,
+            "temperature": -213,
+            "tilt": -2,
+            "rotation": 266,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 211,
+                "y": 18,
+                "type": 74,
+                "name": "Rhenium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 191,
+                "y": 44,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 15,
+                "category": 2
+              },
+              {
+                "x": 156,
+                "y": 11,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 7,
+                "category": 2
+              },
+              {
+                "x": 164,
+                "y": 8,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 10,
+                "category": 2
+              },
+              {
+                "x": 86,
+                "y": 58,
+                "type": 47,
+                "name": "Cadmium",
+                "amount": 14,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet IIc",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 95,
+          "x": 87,
+          "y": -37,
+          "temperature": -213,
+          "ringClass": 0,
+          "seed": 4292542551,
+          "surface": {
+            "gravity": 32,
+            "atmosphere": 198,
+            "radius": 32,
+            "mass": 3,
+            "distance": 748,
+            "temperature": -213,
+            "tilt": -26,
+            "rotation": 234,
+            "weather": 2,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 22,
+                "y": 46,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 11,
+                "category": 2
+              },
+              {
+                "x": 24,
+                "y": 56,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 18,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 62,
+        "atmosphere": 65535,
+        "radius": 312,
+        "mass": 607,
+        "distance": 748,
+        "temperature": -213,
+        "tilt": -24,
+        "rotation": 145,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 537.9
+    }
+  ]
+}

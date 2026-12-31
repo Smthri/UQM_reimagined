@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1452718857236038634
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2854452980080806801}
+  - component: {fileID: 5287086192308846444}
+  m_Layer: 5
+  m_Name: Campaign Ending
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2854452980080806801
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1452718857236038634}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5287086192308846444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1452718857236038634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6ae9ffc70c04433a3af6d9c6c243201, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UQM.Title.OutroPanel
+  script: {fileID: 4900000, guid: 6c0a57c782114b4498c637987f4c628d, type: 3}
+  credits: {fileID: 4900000, guid: c14575c0ce154e8b9173f63158590b69, type: 3}
+  score: {fileID: 8300000, guid: 0a69fdfa440d45ea837bf13ebe1231e7, type: 3}
+  creditsMusic: {fileID: 8300000, guid: 6071a5039a7f4452ba6ef415a9b1bdd5, type: 3}
+  docking: {fileID: 7164068088430434354, guid: ad6402d457a85d24399e4bc2831914db, type: 3}
+  stars: {fileID: 2800000, guid: 80a97865a71e444ab4a853c1a886d75b, type: 3}
+  illustrations:
+  - {fileID: 2800000, guid: f69896cda1a7414483e60f435a607607, type: 3}
+  - {fileID: 2800000, guid: 2104c6fd7e8b4dbfae46f8850969a273, type: 3}
+  - {fileID: 2800000, guid: 3049b710fff64b8ea1527d24dbc9e1a5, type: 3}
+  - {fileID: 2800000, guid: ec9b70e315bc4c2499c3fc2985ec2a22, type: 3}
+  - {fileID: 2800000, guid: f489caf94b0442fba933fa947280b529, type: 3}

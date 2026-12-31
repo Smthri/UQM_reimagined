@@ -1,0 +1,67 @@
+{
+  "id": 155,
+  "name": "Alpha Copernicus",
+  "x": 5791,
+  "y": 2625,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Azure",
+      "typeId": 18,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 3161,
+      "x": 0,
+      "y": 3161,
+      "temperature": -139,
+      "ringClass": 1,
+      "seed": 207159296,
+      "moons": [],
+      "surface": {
+        "gravity": 18,
+        "atmosphere": 22,
+        "radius": 30,
+        "mass": 2,
+        "distance": 617,
+        "temperature": -139,
+        "tilt": -9,
+        "rotation": 261,
+        "weather": 1,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 127,
+            "y": 58,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 209,
+            "y": 18,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 126,
+            "y": 10,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 6,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 463.29
+    }
+  ]
+}

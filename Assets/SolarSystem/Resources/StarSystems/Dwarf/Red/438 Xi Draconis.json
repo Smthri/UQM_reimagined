@@ -1,0 +1,289 @@
+{
+  "id": 438,
+  "name": "Xi Draconis",
+  "x": 2588,
+  "y": 8653,
+  "starColor": "Red",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1748,
+      "x": 1453,
+      "y": -972,
+      "temperature": -228,
+      "ringClass": 0,
+      "seed": 4231267757,
+      "moons": [],
+      "surface": {
+        "gravity": 110,
+        "atmosphere": 0,
+        "radius": 112,
+        "mass": 139,
+        "distance": 341,
+        "temperature": -228,
+        "tilt": -32,
+        "rotation": 263,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 88,
+            "y": 35,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 231,
+            "y": 24,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 195,
+            "y": 8,
+            "type": 72,
+            "name": "Tantalum",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 291.86
+    },
+    {
+      "name": "Planet II",
+      "type": "Green Gas Giant",
+      "typeId": 52,
+      "size": 2,
+      "color": "Green",
+      "shielded": false,
+      "radius": 2899,
+      "x": 2410,
+      "y": -1611,
+      "temperature": -238,
+      "ringClass": 0,
+      "seed": 4189391210,
+      "moons": [
+        {
+          "name": "Planet IIa",
+          "type": "Noble",
+          "typeId": 17,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 55,
+          "x": -49,
+          "y": -26,
+          "temperature": -238,
+          "ringClass": 0,
+          "seed": 4293328847,
+          "surface": {
+            "gravity": 9,
+            "atmosphere": 0,
+            "radius": 29,
+            "mass": 1,
+            "distance": 566,
+            "temperature": -238,
+            "tilt": -31,
+            "rotation": 201,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 106,
+                "y": 29,
+                "type": 85,
+                "name": "Radon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 38,
+                "y": 63,
+                "type": 17,
+                "name": "Argon",
+                "amount": 3,
+                "category": 3
+              },
+              {
+                "x": 156,
+                "y": 8,
+                "type": 17,
+                "name": "Argon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 138,
+                "y": 62,
+                "type": 17,
+                "name": "Argon",
+                "amount": 4,
+                "category": 3
+              },
+              {
+                "x": 29,
+                "y": 53,
+                "type": 17,
+                "name": "Argon",
+                "amount": 10,
+                "category": 3
+              },
+              {
+                "x": 16,
+                "y": 52,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 7,
+                "category": 3
+              },
+              {
+                "x": 86,
+                "y": 37,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 2,
+                "category": 3
+              },
+              {
+                "x": 122,
+                "y": 32,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 9,
+                "category": 3
+              },
+              {
+                "x": 192,
+                "y": 10,
+                "type": 53,
+                "name": "Xenon",
+                "amount": 8,
+                "category": 3
+              },
+              {
+                "x": 128,
+                "y": 28,
+                "type": 1,
+                "name": "Helium",
+                "amount": 6,
+                "category": 0
+              },
+              {
+                "x": 174,
+                "y": 33,
+                "type": 1,
+                "name": "Helium",
+                "amount": 4,
+                "category": 0
+              },
+              {
+                "x": 63,
+                "y": 35,
+                "type": 1,
+                "name": "Helium",
+                "amount": 5,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIb",
+          "type": "Infrared",
+          "typeId": 26,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 95,
+          "x": -95,
+          "y": -10,
+          "temperature": -238,
+          "ringClass": 0,
+          "seed": 4294377377,
+          "surface": {
+            "gravity": 32,
+            "atmosphere": 206,
+            "radius": 32,
+            "mass": 3,
+            "distance": 566,
+            "temperature": -238,
+            "tilt": 23,
+            "rotation": 249,
+            "weather": 2,
+            "tectonics": 3,
+            "minerals": [
+              {
+                "x": 8,
+                "y": 8,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 19,
+                "category": 2
+              },
+              {
+                "x": 119,
+                "y": 44,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 47,
+                "y": 32,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 17,
+                "category": 2
+              },
+              {
+                "x": 61,
+                "y": 48,
+                "type": 79,
+                "name": "Mercury",
+                "amount": 11,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 108,
+        "atmosphere": 65535,
+        "radius": 541,
+        "mass": 3167,
+        "distance": 566,
+        "temperature": -238,
+        "tilt": -23,
+        "rotation": 83,
+        "weather": 7,
+        "tectonics": 2,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 433.05
+    }
+  ]
+}

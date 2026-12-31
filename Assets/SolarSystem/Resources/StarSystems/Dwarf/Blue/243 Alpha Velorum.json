@@ -1,0 +1,450 @@
+{
+  "id": 243,
+  "name": "Alpha Velorum",
+  "x": 860,
+  "y": 4065,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Purple Gas Giant",
+      "typeId": 55,
+      "size": 2,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 1004,
+      "x": 473,
+      "y": -886,
+      "temperature": 23,
+      "ringClass": 2,
+      "seed": 4236902873,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Treasure",
+          "typeId": 4,
+          "size": 0,
+          "color": "Yellow",
+          "shielded": false,
+          "radius": 55,
+          "x": -43,
+          "y": 34,
+          "temperature": 23,
+          "ringClass": 2,
+          "seed": 2293717,
+          "surface": {
+            "gravity": 57,
+            "atmosphere": 26,
+            "radius": 30,
+            "mass": 5,
+            "distance": 196,
+            "temperature": 46,
+            "tilt": -19,
+            "rotation": 231,
+            "weather": 2,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 12,
+                "y": 19,
+                "type": 45,
+                "name": "Palladium",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 131,
+                "y": 10,
+                "type": 46,
+                "name": "Silver",
+                "amount": 19,
+                "category": 5
+              },
+              {
+                "x": 59,
+                "y": 9,
+                "type": 46,
+                "name": "Silver",
+                "amount": 15,
+                "category": 5
+              },
+              {
+                "x": 169,
+                "y": 10,
+                "type": 46,
+                "name": "Silver",
+                "amount": 11,
+                "category": 5
+              },
+              {
+                "x": 36,
+                "y": 31,
+                "type": 46,
+                "name": "Silver",
+                "amount": 20,
+                "category": 5
+              },
+              {
+                "x": 201,
+                "y": 35,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 12,
+                "category": 5
+              },
+              {
+                "x": 18,
+                "y": 48,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 13,
+                "category": 5
+              },
+              {
+                "x": 213,
+                "y": 53,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 14,
+                "category": 5
+              },
+              {
+                "x": 29,
+                "y": 22,
+                "type": 76,
+                "name": "Iridium",
+                "amount": 13,
+                "category": 5
+              },
+              {
+                "x": 103,
+                "y": 34,
+                "type": 78,
+                "name": "Gold",
+                "amount": 13,
+                "category": 5
+              },
+              {
+                "x": 125,
+                "y": 40,
+                "type": 78,
+                "name": "Gold",
+                "amount": 14,
+                "category": 5
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        }
+      ],
+      "surface": {
+        "gravity": 250,
+        "atmosphere": 65535,
+        "radius": 1253,
+        "mass": 39344,
+        "distance": 196,
+        "temperature": 104,
+        "tilt": 15,
+        "rotation": 119,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 189.38
+    },
+    {
+      "name": "Planet II",
+      "type": "Metal",
+      "typeId": 6,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 2865,
+      "x": 1350,
+      "y": 2526,
+      "temperature": -97,
+      "ringClass": 1,
+      "seed": 165545286,
+      "moons": [],
+      "surface": {
+        "gravity": 54,
+        "atmosphere": 154,
+        "radius": 36,
+        "mass": 7,
+        "distance": 560,
+        "temperature": -97,
+        "tilt": 20,
+        "rotation": 236,
+        "weather": 2,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 104,
+            "y": 42,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 17,
+            "y": 8,
+            "type": 46,
+            "name": "Silver",
+            "amount": 10,
+            "category": 5
+          },
+          {
+            "x": 33,
+            "y": 20,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 20,
+            "category": 6
+          },
+          {
+            "x": 46,
+            "y": 26,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 18,
+            "category": 6
+          },
+          {
+            "x": 46,
+            "y": 53,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 126,
+            "y": 22,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 219,
+            "y": 41,
+            "type": 15,
+            "name": "Sulfur",
+            "amount": 14,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 429.09
+    },
+    {
+      "name": "Planet III",
+      "type": "Sapphire",
+      "typeId": 34,
+      "size": 1,
+      "color": "Cyan",
+      "shielded": false,
+      "radius": 4687,
+      "x": -2974,
+      "y": 3622,
+      "temperature": -136,
+      "ringClass": 1,
+      "seed": 237433954,
+      "moons": [],
+      "surface": {
+        "gravity": 61,
+        "atmosphere": 0,
+        "radius": 104,
+        "mass": 66,
+        "distance": 915,
+        "temperature": -136,
+        "tilt": 23,
+        "rotation": 258,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 222,
+            "y": 18,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 19,
+            "category": 7
+          },
+          {
+            "x": 13,
+            "y": 45,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 95,
+            "y": 53,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 19,
+            "category": 7
+          },
+          {
+            "x": 160,
+            "y": 65,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 11,
+            "category": 7
+          },
+          {
+            "x": 167,
+            "y": 44,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 15,
+            "category": 7
+          },
+          {
+            "x": 219,
+            "y": 21,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 220,
+            "y": 65,
+            "type": 129,
+            "name": "Reisburg Helices",
+            "amount": 17,
+            "category": 7
+          },
+          {
+            "x": 232,
+            "y": 25,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 14,
+            "category": 7
+          },
+          {
+            "x": 116,
+            "y": 20,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 13,
+            "category": 7
+          },
+          {
+            "x": 201,
+            "y": 50,
+            "type": 119,
+            "name": "Super Fluids",
+            "amount": 6,
+            "category": 7
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 629.92
+    },
+    {
+      "name": "Planet IV",
+      "type": "Yttric",
+      "typeId": 1,
+      "size": 0,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 7435,
+      "x": 4130,
+      "y": 6181,
+      "temperature": -164,
+      "ringClass": 0,
+      "seed": 405082146,
+      "moons": [],
+      "surface": {
+        "gravity": 43,
+        "atmosphere": 24,
+        "radius": 30,
+        "mass": 4,
+        "distance": 1452,
+        "temperature": -164,
+        "tilt": -45,
+        "rotation": 277,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 24,
+            "y": 38,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 116,
+            "y": 15,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 12,
+            "category": 4
+          },
+          {
+            "x": 179,
+            "y": 50,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 21,
+            "y": 30,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 14,
+            "category": 4
+          },
+          {
+            "x": 144,
+            "y": 8,
+            "type": 69,
+            "name": "Ytterbium",
+            "amount": 11,
+            "category": 4
+          },
+          {
+            "x": 29,
+            "y": 26,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 97,
+            "y": 39,
+            "type": 38,
+            "name": "Yttrium",
+            "amount": 14,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 902.79
+    }
+  ]
+}

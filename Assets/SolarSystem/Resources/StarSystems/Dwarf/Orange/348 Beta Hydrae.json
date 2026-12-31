@@ -1,0 +1,225 @@
+{
+  "id": 348,
+  "name": "Beta Hydrae",
+  "x": 7812,
+  "y": 6562,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Red Gas Giant",
+      "typeId": 56,
+      "size": 2,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4877,
+      "x": -4055,
+      "y": -2710,
+      "temperature": -220,
+      "ringClass": 0,
+      "seed": 4117426217,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 35,
+          "x": 27,
+          "y": 22,
+          "temperature": -220,
+          "ringClass": 0,
+          "seed": 1441819,
+          "surface": {
+            "gravity": 31,
+            "atmosphere": 0,
+            "radius": 31,
+            "mass": 3,
+            "distance": 953,
+            "temperature": -220,
+            "tilt": 48,
+            "rotation": 293,
+            "weather": 0,
+            "tectonics": 1,
+            "minerals": [
+              {
+                "x": 90,
+                "y": 60,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 204,
+                "y": 56,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 224,
+                "y": 41,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 11,
+                "category": 0
+              },
+              {
+                "x": 69,
+                "y": 62,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 53,
+                "y": 39,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 188,
+                "y": 45,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 137,
+                "y": 50,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 150,
+                "y": 66,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 102,
+                "y": 51,
+                "type": 132,
+                "name": "Nitric Acid",
+                "amount": 13,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Carbide",
+          "typeId": 15,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 75,
+          "x": -54,
+          "y": 53,
+          "temperature": -220,
+          "ringClass": 0,
+          "seed": 3538890,
+          "surface": {
+            "gravity": 26,
+            "atmosphere": 0,
+            "radius": 27,
+            "mass": 2,
+            "distance": 953,
+            "temperature": -220,
+            "tilt": -14,
+            "rotation": 202,
+            "weather": 0,
+            "tectonics": 4,
+            "minerals": [
+              {
+                "x": 83,
+                "y": 44,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 63,
+                "y": 8,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 34,
+                "y": 66,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 195,
+                "y": 60,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 170,
+                "y": 20,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 179,
+                "y": 25,
+                "type": 5,
+                "name": "Carbon",
+                "amount": 20,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 240,
+        "atmosphere": 65535,
+        "radius": 1144,
+        "mass": 31441,
+        "distance": 953,
+        "temperature": -220,
+        "tilt": 7,
+        "rotation": 135,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 649.75
+    }
+  ]
+}

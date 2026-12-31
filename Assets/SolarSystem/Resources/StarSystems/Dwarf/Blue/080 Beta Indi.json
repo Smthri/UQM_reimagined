@@ -1,0 +1,163 @@
+{
+  "id": 80,
+  "name": "Beta Indi",
+  "x": 3958,
+  "y": 1354,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5653,
+      "x": 0,
+      "y": 5653,
+      "temperature": -148,
+      "ringClass": 1,
+      "seed": 370475008,
+      "moons": [],
+      "surface": {
+        "gravity": 18,
+        "atmosphere": 0,
+        "radius": 30,
+        "mass": 2,
+        "distance": 1104,
+        "temperature": -148,
+        "tilt": -5,
+        "rotation": 200,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 134,
+            "y": 32,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 11,
+            "category": 1
+          },
+          {
+            "x": 17,
+            "y": 24,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 14,
+            "category": 1
+          },
+          {
+            "x": 160,
+            "y": 44,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 159,
+            "y": 43,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 8,
+            "category": 1
+          },
+          {
+            "x": 164,
+            "y": 11,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 12,
+            "category": 1
+          },
+          {
+            "x": 40,
+            "y": 30,
+            "type": 52,
+            "name": "Iodine",
+            "amount": 14,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 729.06
+    },
+    {
+      "name": "Planet II",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7320,
+      "x": 7284,
+      "y": 717,
+      "temperature": -164,
+      "ringClass": 0,
+      "seed": 46996596,
+      "moons": [],
+      "surface": {
+        "gravity": 28,
+        "atmosphere": 0,
+        "radius": 29,
+        "mass": 2,
+        "distance": 1430,
+        "temperature": -164,
+        "tilt": 33,
+        "rotation": 190,
+        "weather": 0,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 156,
+            "y": 57,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 181,
+            "y": 63,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 34,
+            "y": 44,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 169,
+            "y": 14,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 219,
+            "y": 9,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 891.88
+    }
+  ]
+}

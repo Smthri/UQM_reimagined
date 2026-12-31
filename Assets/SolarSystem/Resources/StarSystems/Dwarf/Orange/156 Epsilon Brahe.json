@@ -1,0 +1,428 @@
+{
+  "id": 156,
+  "name": "Epsilon Brahe",
+  "x": 6416,
+  "y": 2625,
+  "starColor": "Orange",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Azure",
+      "typeId": 18,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 1125,
+      "x": 326,
+      "y": 1076,
+      "temperature": -161,
+      "ringClass": 0,
+      "seed": 70517062,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 20,
+        "radius": 36,
+        "mass": 3,
+        "distance": 220,
+        "temperature": -161,
+        "tilt": -26,
+        "rotation": 192,
+        "weather": 1,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 95,
+            "y": 13,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 2,
+            "category": 2
+          },
+          {
+            "x": 215,
+            "y": 66,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 199,
+            "y": 17,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 16,
+            "y": 55,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 8,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 110,
+            "y": 15,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 55,
+            "y": 39,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 60,
+            "y": 23,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 229,
+            "y": 55,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 9,
+            "y": 40,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 99,
+            "y": 30,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 175,
+            "y": 25,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 72,
+            "y": 47,
+            "type": 15,
+            "name": "Crazy Weasel",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 120
+          },
+          {
+            "x": 28,
+            "y": 63,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 92,
+            "y": 47,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 16,
+            "y": 26,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          },
+          {
+            "x": 78,
+            "y": 51,
+            "type": 14,
+            "name": "Amorphous Trandicula",
+            "amount": 9,
+            "hp": 12,
+            "attributes": 226
+          }
+        ]
+      },
+      "periodSeconds": 206.96
+    },
+    {
+      "name": "Planet II",
+      "type": "Blue Gas Giant",
+      "typeId": 50,
+      "size": 2,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 2163,
+      "x": -212,
+      "y": -2153,
+      "temperature": -192,
+      "ringClass": 0,
+      "seed": 4153933612,
+      "moons": [],
+      "surface": {
+        "gravity": 291,
+        "atmosphere": 65535,
+        "radius": 1457,
+        "mass": 61860,
+        "distance": 422,
+        "temperature": -192,
+        "tilt": 0,
+        "rotation": 95,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 344.61
+    },
+    {
+      "name": "Planet III",
+      "type": "Azure",
+      "typeId": 18,
+      "size": 0,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 3074,
+      "x": 3059,
+      "y": -302,
+      "temperature": -206,
+      "ringClass": 0,
+      "seed": 4275178483,
+      "moons": [],
+      "surface": {
+        "gravity": 22,
+        "atmosphere": 28,
+        "radius": 35,
+        "mass": 3,
+        "distance": 600,
+        "temperature": -206,
+        "tilt": 28,
+        "rotation": 239,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 89,
+            "y": 41,
+            "type": 48,
+            "name": "Indium",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 10,
+            "y": 43,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 187,
+            "y": 55,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 133,
+            "y": 28,
+            "type": 22,
+            "name": "Vanadium",
+            "amount": 4,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 453.31
+    },
+    {
+      "name": "Planet IV",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 7332,
+      "x": -7297,
+      "y": 718,
+      "temperature": -230,
+      "ringClass": 0,
+      "seed": 47113087,
+      "moons": [
+        {
+          "name": "Planet IVa",
+          "type": "Dust",
+          "typeId": 23,
+          "size": 0,
+          "color": "Red",
+          "shielded": false,
+          "radius": 75,
+          "x": 41,
+          "y": 62,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 4063273,
+          "surface": {
+            "gravity": 14,
+            "atmosphere": 24,
+            "radius": 25,
+            "mass": 1,
+            "distance": 1432,
+            "temperature": -230,
+            "tilt": 10,
+            "rotation": 194,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 82,
+                "y": 12,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 2,
+                "category": 2
+              },
+              {
+                "x": 222,
+                "y": 15,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 196,
+                "y": 48,
+                "type": 12,
+                "name": "Aluminum",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 158,
+                "y": 11,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 6,
+                "category": 2
+              },
+              {
+                "x": 75,
+                "y": 31,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 4,
+                "category": 2
+              },
+              {
+                "x": 66,
+                "y": 15,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 5,
+                "category": 2
+              },
+              {
+                "x": 13,
+                "y": 39,
+                "type": 18,
+                "name": "Potassium",
+                "amount": 9,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        },
+        {
+          "name": "Planet IVb",
+          "type": "Pellucid",
+          "typeId": 22,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 95,
+          "x": -45,
+          "y": -84,
+          "temperature": -230,
+          "ringClass": 0,
+          "seed": 4289527763,
+          "surface": {
+            "gravity": 19,
+            "atmosphere": 0,
+            "radius": 33,
+            "mass": 2,
+            "distance": 1432,
+            "temperature": -230,
+            "tilt": 19,
+            "rotation": 26678,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 83.61
+        }
+      ],
+      "surface": {
+        "gravity": 266,
+        "atmosphere": 65535,
+        "radius": 1270,
+        "mass": 43016,
+        "distance": 1432,
+        "temperature": -230,
+        "tilt": -7,
+        "rotation": 93,
+        "weather": 7,
+        "tectonics": 1,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 893.02
+    }
+  ]
+}

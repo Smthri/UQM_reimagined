@@ -1,0 +1,308 @@
+{
+  "id": 96,
+  "name": "Delta Arietis",
+  "x": 9541,
+  "y": 1687,
+  "starColor": "Red",
+  "starSize": "Giant",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Chondrite",
+      "typeId": 19,
+      "size": 0,
+      "color": "Purple",
+      "shielded": false,
+      "radius": 3472,
+      "x": -1637,
+      "y": 3061,
+      "temperature": -114,
+      "ringClass": 1,
+      "seed": 200669595,
+      "moons": [],
+      "surface": {
+        "gravity": 30,
+        "atmosphere": 0,
+        "radius": 29,
+        "mass": 3,
+        "distance": 678,
+        "temperature": -114,
+        "tilt": -18,
+        "rotation": 232,
+        "weather": 0,
+        "tectonics": 5,
+        "minerals": [
+          {
+            "x": 103,
+            "y": 20,
+            "type": 108,
+            "name": "Ethanol",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 213,
+            "y": 15,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 57,
+            "y": 10,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 25,
+            "category": 0
+          },
+          {
+            "x": 183,
+            "y": 28,
+            "type": 95,
+            "name": "Free Radicals",
+            "amount": 18,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 498.47
+    },
+    {
+      "name": "Planet II",
+      "type": "Dust",
+      "typeId": 23,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4972,
+      "x": -3154,
+      "y": -3844,
+      "temperature": -140,
+      "ringClass": 1,
+      "seed": 4043109294,
+      "moons": [],
+      "surface": {
+        "gravity": 21,
+        "atmosphere": 28,
+        "radius": 35,
+        "mass": 3,
+        "distance": 971,
+        "temperature": -140,
+        "tilt": -4,
+        "rotation": 155,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 61,
+            "y": 50,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 230,
+            "y": 13,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 129,
+            "y": 33,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 212,
+            "y": 24,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 12,
+            "category": 2
+          },
+          {
+            "x": 148,
+            "y": 31,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 52,
+            "y": 34,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 90,
+            "y": 48,
+            "type": 18,
+            "name": "Potassium",
+            "amount": 7,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 41,
+            "y": 14,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 198,
+            "y": 62,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 200,
+            "y": 16,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 37,
+            "y": 46,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 91,
+            "y": 21,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 59,
+            "y": 33,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 170,
+            "y": 37,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 103,
+            "y": 44,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 57,
+            "y": 28,
+            "type": 2,
+            "name": "Splort Wort",
+            "amount": 3,
+            "hp": 1,
+            "attributes": 64
+          },
+          {
+            "x": 174,
+            "y": 34,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 134,
+            "y": 10,
+            "type": 0,
+            "name": "Roto-Dendron",
+            "amount": 1,
+            "hp": 1,
+            "attributes": 0
+          },
+          {
+            "x": 32,
+            "y": 20,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 89,
+            "y": 12,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 229,
+            "y": 50,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 14,
+            "y": 22,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          },
+          {
+            "x": 27,
+            "y": 51,
+            "type": 21,
+            "name": "Bug-Eyed Bait",
+            "amount": 4,
+            "hp": 2,
+            "attributes": 89
+          }
+        ]
+      },
+      "periodSeconds": 659.6
+    }
+  ]
+}

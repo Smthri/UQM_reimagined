@@ -1,0 +1,384 @@
+{
+  "id": 392,
+  "name": "Alpha Eridani",
+  "x": 5875,
+  "y": 7729,
+  "starColor": "Yellow",
+  "starSize": "Supergiant",
+  "special": "MELNORME6",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Orange Gas Giant",
+      "typeId": 54,
+      "size": 2,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 5623,
+      "x": -5381,
+      "y": -1633,
+      "temperature": 1233,
+      "ringClass": 4,
+      "seed": 4188007163,
+      "moons": [
+        {
+          "name": "Planet Ia",
+          "type": "Ultramarine",
+          "typeId": 16,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 35,
+          "x": -25,
+          "y": 24,
+          "temperature": 1233,
+          "ringClass": 4,
+          "seed": 1638375,
+          "surface": {
+            "gravity": 9,
+            "atmosphere": 6626,
+            "radius": 29,
+            "mass": 1,
+            "distance": 1098,
+            "temperature": 2126,
+            "tilt": -26,
+            "rotation": 152,
+            "weather": 6,
+            "tectonics": 0,
+            "minerals": [
+              {
+                "x": 166,
+                "y": 18,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 20,
+                "category": 2
+              },
+              {
+                "x": 62,
+                "y": 65,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 19,
+                "category": 2
+              },
+              {
+                "x": 101,
+                "y": 38,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 22,
+                "category": 2
+              },
+              {
+                "x": 26,
+                "y": 17,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 17,
+                "category": 4
+              },
+              {
+                "x": 13,
+                "y": 11,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 22,
+                "category": 4
+              },
+              {
+                "x": 172,
+                "y": 25,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 24,
+                "category": 4
+              },
+              {
+                "x": 80,
+                "y": 39,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 20,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 24.0
+        },
+        {
+          "name": "Planet Ib",
+          "type": "Ultramarine",
+          "typeId": 16,
+          "size": 0,
+          "color": "Blue",
+          "shielded": false,
+          "radius": 55,
+          "x": -39,
+          "y": -39,
+          "temperature": 1233,
+          "ringClass": 4,
+          "seed": 4292476889,
+          "surface": {
+            "gravity": 11,
+            "atmosphere": 6720,
+            "radius": 37,
+            "mass": 2,
+            "distance": 1098,
+            "temperature": 2231,
+            "tilt": -19,
+            "rotation": 199,
+            "weather": 6,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 228,
+                "y": 59,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 16,
+                "category": 3
+              },
+              {
+                "x": 144,
+                "y": 15,
+                "type": 35,
+                "name": "Krypton",
+                "amount": 22,
+                "category": 3
+              },
+              {
+                "x": 48,
+                "y": 41,
+                "type": 26,
+                "name": "Cobalt",
+                "amount": 24,
+                "category": 2
+              },
+              {
+                "x": 224,
+                "y": 36,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 23,
+                "category": 4
+              },
+              {
+                "x": 73,
+                "y": 56,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 23,
+                "category": 4
+              },
+              {
+                "x": 166,
+                "y": 9,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 22,
+                "category": 4
+              },
+              {
+                "x": 8,
+                "y": 64,
+                "type": 66,
+                "name": "Holmium",
+                "amount": 19,
+                "category": 4
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet Ic",
+          "type": "Opalescent",
+          "typeId": 8,
+          "size": 0,
+          "color": "Cyan",
+          "shielded": false,
+          "radius": 75,
+          "x": 62,
+          "y": 41,
+          "temperature": 1233,
+          "ringClass": 4,
+          "seed": 2687038,
+          "surface": {
+            "gravity": 20,
+            "atmosphere": 0,
+            "radius": 35,
+            "mass": 2,
+            "distance": 1098,
+            "temperature": 1233,
+            "tilt": 14,
+            "rotation": 172,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 68,
+                "y": 31,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 15,
+                "category": 4
+              },
+              {
+                "x": 114,
+                "y": 26,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 16,
+                "category": 4
+              },
+              {
+                "x": 22,
+                "y": 22,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 17,
+                "category": 4
+              },
+              {
+                "x": 8,
+                "y": 57,
+                "type": 61,
+                "name": "Samarium",
+                "amount": 19,
+                "category": 4
+              },
+              {
+                "x": 141,
+                "y": 17,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 18,
+                "category": 4
+              },
+              {
+                "x": 151,
+                "y": 30,
+                "type": 63,
+                "name": "Gadolinium",
+                "amount": 16,
+                "category": 4
+              },
+              {
+                "x": 148,
+                "y": 46,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 77,
+                "y": 55,
+                "type": 2,
+                "name": "Lithium",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 32,
+                "y": 42,
+                "type": 13,
+                "name": "Silicon",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 110,
+                "y": 21,
+                "type": 32,
+                "name": "Arsenic",
+                "amount": 11,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 212,
+        "atmosphere": 65535,
+        "radius": 1060,
+        "mass": 23820,
+        "distance": 1098,
+        "temperature": 2338,
+        "tilt": 19,
+        "rotation": 115,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 726.04
+    },
+    {
+      "name": "Planet II",
+      "type": "Telluric",
+      "typeId": 43,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 7821,
+      "x": -6503,
+      "y": 4344,
+      "temperature": 1005,
+      "ringClass": 4,
+      "seed": 284747417,
+      "moons": [],
+      "surface": {
+        "gravity": 75,
+        "atmosphere": 5346,
+        "radius": 75,
+        "mass": 43,
+        "distance": 1528,
+        "temperature": 2110,
+        "tilt": 5,
+        "rotation": 252,
+        "weather": 5,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 196,
+            "y": 20,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 20,
+            "category": 2
+          },
+          {
+            "x": 129,
+            "y": 8,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 21,
+            "category": 2
+          },
+          {
+            "x": 125,
+            "y": 34,
+            "type": 43,
+            "name": "Ruthenium",
+            "amount": 24,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 939.14
+    }
+  ]
+}

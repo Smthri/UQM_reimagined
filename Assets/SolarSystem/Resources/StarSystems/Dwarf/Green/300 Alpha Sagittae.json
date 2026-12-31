@@ -1,0 +1,42 @@
+{
+  "id": 300,
+  "name": "Alpha Sagittae",
+  "x": 250,
+  "y": 5687,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Violet Gas Giant",
+      "typeId": 57,
+      "size": 2,
+      "color": "Violet",
+      "shielded": false,
+      "radius": 4448,
+      "x": 4256,
+      "y": 1291,
+      "temperature": -160,
+      "ringClass": 0,
+      "seed": 84611232,
+      "moons": [],
+      "surface": {
+        "gravity": 310,
+        "atmosphere": 65535,
+        "radius": 1477,
+        "mass": 67664,
+        "distance": 869,
+        "temperature": -160,
+        "tilt": 7,
+        "rotation": 152,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 604.72
+    }
+  ]
+}

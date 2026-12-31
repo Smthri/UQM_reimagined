@@ -1,0 +1,1178 @@
+{
+  "id": 337,
+  "name": "Theta Orionis",
+  "x": 1881,
+  "y": 6308,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Radioactive",
+      "typeId": 7,
+      "size": 0,
+      "color": "Orange",
+      "shielded": false,
+      "radius": 391,
+      "x": 302,
+      "y": -249,
+      "temperature": 109,
+      "ringClass": 3,
+      "seed": 4278649134,
+      "moons": [],
+      "surface": {
+        "gravity": 64,
+        "atmosphere": 198,
+        "radius": 32,
+        "mass": 7,
+        "distance": 76,
+        "temperature": 314,
+        "tilt": 7,
+        "rotation": 170,
+        "weather": 3,
+        "tectonics": 0,
+        "minerals": [
+          {
+            "x": 100,
+            "y": 43,
+            "type": 86,
+            "name": "Francium",
+            "amount": 14,
+            "category": 6
+          },
+          {
+            "x": 84,
+            "y": 54,
+            "type": 86,
+            "name": "Francium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 11,
+            "y": 23,
+            "type": 86,
+            "name": "Francium",
+            "amount": 6,
+            "category": 6
+          },
+          {
+            "x": 133,
+            "y": 45,
+            "type": 86,
+            "name": "Francium",
+            "amount": 10,
+            "category": 6
+          },
+          {
+            "x": 10,
+            "y": 35,
+            "type": 89,
+            "name": "Thorium",
+            "amount": 13,
+            "category": 6
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 90.76
+    },
+    {
+      "name": "Planet II",
+      "type": "Cyanic",
+      "typeId": 9,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 1183,
+      "x": -658,
+      "y": -984,
+      "temperature": -55,
+      "ringClass": 1,
+      "seed": 4230544750,
+      "moons": [],
+      "surface": {
+        "gravity": 9,
+        "atmosphere": 0,
+        "radius": 27,
+        "mass": 1,
+        "distance": 231,
+        "temperature": -55,
+        "tilt": -12,
+        "rotation": 295,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 229,
+            "y": 48,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 186,
+            "y": 27,
+            "type": 106,
+            "name": "Cyanoacetylene",
+            "amount": 15,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 215.24
+    },
+    {
+      "name": "Planet III",
+      "type": "Gray Gas Giant",
+      "typeId": 53,
+      "size": 2,
+      "color": "White",
+      "shielded": false,
+      "radius": 2105,
+      "x": 992,
+      "y": 1856,
+      "temperature": -109,
+      "ringClass": 1,
+      "seed": 121635808,
+      "moons": [
+        {
+          "name": "Planet IIIa",
+          "type": "Chondrite",
+          "typeId": 19,
+          "size": 0,
+          "color": "Purple",
+          "shielded": false,
+          "radius": 55,
+          "x": 42,
+          "y": 34,
+          "temperature": -109,
+          "ringClass": 1,
+          "seed": 2228266,
+          "surface": {
+            "gravity": 27,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 2,
+            "distance": 411,
+            "temperature": -109,
+            "tilt": -14,
+            "rotation": 270,
+            "weather": 0,
+            "tectonics": 5,
+            "minerals": [
+              {
+                "x": 158,
+                "y": 26,
+                "type": 95,
+                "name": "Free Radicals",
+                "amount": 16,
+                "category": 0
+              },
+              {
+                "x": 154,
+                "y": 55,
+                "type": 95,
+                "name": "Free Radicals",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 134,
+                "y": 62,
+                "type": 95,
+                "name": "Free Radicals",
+                "amount": 11,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 42.23
+        },
+        {
+          "name": "Planet IIIb",
+          "type": "Copper",
+          "typeId": 14,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": -75,
+          "y": 7,
+          "temperature": -109,
+          "ringClass": 1,
+          "seed": 524213,
+          "surface": {
+            "gravity": 54,
+            "atmosphere": 20,
+            "radius": 35,
+            "mass": 7,
+            "distance": 411,
+            "temperature": -109,
+            "tilt": -16,
+            "rotation": 183,
+            "weather": 1,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 38,
+                "y": 38,
+                "type": 28,
+                "name": "Copper",
+                "amount": 20,
+                "category": 2
+              },
+              {
+                "x": 230,
+                "y": 13,
+                "type": 28,
+                "name": "Copper",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 17,
+                "y": 12,
+                "type": 28,
+                "name": "Copper",
+                "amount": 20,
+                "category": 2
+              },
+              {
+                "x": 30,
+                "y": 40,
+                "type": 28,
+                "name": "Copper",
+                "amount": 19,
+                "category": 2
+              },
+              {
+                "x": 8,
+                "y": 28,
+                "type": 28,
+                "name": "Copper",
+                "amount": 16,
+                "category": 2
+              },
+              {
+                "x": 71,
+                "y": 38,
+                "type": 28,
+                "name": "Copper",
+                "amount": 13,
+                "category": 2
+              },
+              {
+                "x": 93,
+                "y": 49,
+                "type": 28,
+                "name": "Copper",
+                "amount": 20,
+                "category": 2
+              },
+              {
+                "x": 29,
+                "y": 57,
+                "type": 28,
+                "name": "Copper",
+                "amount": 12,
+                "category": 2
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 275,
+        "atmosphere": 65535,
+        "radius": 1379,
+        "mass": 52447,
+        "distance": 411,
+        "temperature": -109,
+        "tilt": -32,
+        "rotation": 119,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 337.38
+    },
+    {
+      "name": "Planet IV",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 2609,
+      "x": -2559,
+      "y": 508,
+      "temperature": -126,
+      "ringClass": 1,
+      "seed": 33355265,
+      "moons": [],
+      "surface": {
+        "gravity": 37,
+        "atmosphere": 0,
+        "radius": 37,
+        "mass": 5,
+        "distance": 510,
+        "temperature": -126,
+        "tilt": 6,
+        "rotation": 294,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 128,
+            "y": 14,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 18,
+            "category": 0
+          },
+          {
+            "x": 118,
+            "y": 19,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 88,
+            "y": 62,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 166,
+            "y": 12,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 200,
+            "y": 56,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 23,
+            "y": 18,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 93,
+            "y": 42,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 60,
+            "y": 33,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 213,
+            "y": 26,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 93,
+            "y": 55,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 13,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 398.88
+    },
+    {
+      "name": "Planet V",
+      "type": "Red Gas Giant",
+      "typeId": 56,
+      "size": 2,
+      "color": "Red",
+      "shielded": false,
+      "radius": 4007,
+      "x": 3331,
+      "y": 2226,
+      "temperature": -154,
+      "ringClass": 0,
+      "seed": 145886467,
+      "moons": [
+        {
+          "name": "Planet Va",
+          "type": "Acid",
+          "typeId": 10,
+          "size": 0,
+          "color": "Green",
+          "shielded": false,
+          "radius": 75,
+          "x": 47,
+          "y": 57,
+          "temperature": -154,
+          "ringClass": 0,
+          "seed": 3735599,
+          "surface": {
+            "gravity": 25,
+            "atmosphere": 0,
+            "radius": 26,
+            "mass": 2,
+            "distance": 783,
+            "temperature": -154,
+            "tilt": -2,
+            "rotation": 266,
+            "weather": 0,
+            "tectonics": 2,
+            "minerals": [
+              {
+                "x": 211,
+                "y": 18,
+                "type": 100,
+                "name": "Sulfuric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 191,
+                "y": 44,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 20,
+                "category": 0
+              },
+              {
+                "x": 156,
+                "y": 11,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 164,
+                "y": 8,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 15,
+                "category": 0
+              },
+              {
+                "x": 86,
+                "y": 58,
+                "type": 101,
+                "name": "Hydrochloric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 22,
+                "y": 42,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 17,
+                "category": 0
+              },
+              {
+                "x": 31,
+                "y": 46,
+                "type": 103,
+                "name": "Formic Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 57,
+                "y": 56,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 13,
+                "category": 0
+              },
+              {
+                "x": 219,
+                "y": 59,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 12,
+                "category": 0
+              },
+              {
+                "x": 79,
+                "y": 64,
+                "type": 102,
+                "name": "Hydrocyanic Acid",
+                "amount": 18,
+                "category": 0
+              },
+              {
+                "x": 219,
+                "y": 12,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 19,
+                "category": 0
+              },
+              {
+                "x": 124,
+                "y": 46,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 14,
+                "category": 0
+              },
+              {
+                "x": 156,
+                "y": 35,
+                "type": 104,
+                "name": "Phosphoric Acid",
+                "amount": 15,
+                "category": 0
+              }
+            ],
+            "energy": [],
+            "life": []
+          },
+          "periodSeconds": 62.22
+        }
+      ],
+      "surface": {
+        "gravity": 145,
+        "atmosphere": 65535,
+        "radius": 693,
+        "mass": 6989,
+        "distance": 783,
+        "temperature": -154,
+        "tilt": -11,
+        "rotation": 157,
+        "weather": 7,
+        "tectonics": 0,
+        "minerals": [],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 557.43
+    },
+    {
+      "name": "Planet VI",
+      "type": "Primordial",
+      "typeId": 38,
+      "size": 1,
+      "color": "Green",
+      "shielded": false,
+      "radius": 5334,
+      "x": -2041,
+      "y": 4927,
+      "temperature": -170,
+      "ringClass": 0,
+      "seed": 322959367,
+      "moons": [],
+      "surface": {
+        "gravity": 81,
+        "atmosphere": 188,
+        "radius": 80,
+        "mass": 52,
+        "distance": 1042,
+        "temperature": -170,
+        "tilt": 14,
+        "rotation": 39239,
+        "weather": 2,
+        "tectonics": 6,
+        "minerals": [
+          {
+            "x": 13,
+            "y": 46,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 166,
+            "y": 48,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 13,
+            "category": 2
+          },
+          {
+            "x": 195,
+            "y": 20,
+            "type": 54,
+            "name": "Cesium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 232,
+            "y": 38,
+            "type": 55,
+            "name": "Barium",
+            "amount": 15,
+            "category": 2
+          },
+          {
+            "x": 150,
+            "y": 8,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 6,
+            "category": 2
+          },
+          {
+            "x": 52,
+            "y": 25,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 11,
+            "category": 2
+          },
+          {
+            "x": 49,
+            "y": 47,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 10,
+            "category": 2
+          },
+          {
+            "x": 52,
+            "y": 42,
+            "type": 36,
+            "name": "Rubidium",
+            "amount": 14,
+            "category": 2
+          },
+          {
+            "x": 18,
+            "y": 44,
+            "type": 99,
+            "name": "Methane",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 130,
+            "y": 10,
+            "type": 99,
+            "name": "Methane",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 27,
+            "y": 11,
+            "type": 99,
+            "name": "Methane",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 73,
+            "y": 33,
+            "type": 99,
+            "name": "Methane",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 59,
+            "y": 20,
+            "type": 99,
+            "name": "Methane",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 170,
+            "y": 17,
+            "type": 99,
+            "name": "Methane",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 43,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 8,
+            "y": 39,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 46,
+            "y": 28,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 13,
+            "category": 0
+          },
+          {
+            "x": 22,
+            "y": 14,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 92,
+            "y": 17,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 17,
+            "category": 0
+          },
+          {
+            "x": 152,
+            "y": 33,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 19,
+            "category": 0
+          },
+          {
+            "x": 166,
+            "y": 56,
+            "type": 98,
+            "name": "Ammonia",
+            "amount": 17,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 696.77
+    },
+    {
+      "name": "Planet VII",
+      "type": "Hydrocarbon",
+      "typeId": 44,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 5944,
+      "x": -4595,
+      "y": -3771,
+      "temperature": -176,
+      "ringClass": 0,
+      "seed": 4047891981,
+      "moons": [],
+      "surface": {
+        "gravity": 110,
+        "atmosphere": 0,
+        "radius": 112,
+        "mass": 139,
+        "distance": 1161,
+        "temperature": -176,
+        "tilt": -7,
+        "rotation": 200,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 23,
+            "y": 48,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 160,
+            "y": 45,
+            "type": 125,
+            "name": "Hydrocarbons",
+            "amount": 20,
+            "category": 0
+          },
+          {
+            "x": 106,
+            "y": 57,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 5,
+            "category": 2
+          },
+          {
+            "x": 126,
+            "y": 37,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 60,
+            "y": 32,
+            "type": 82,
+            "name": "Bismuth",
+            "amount": 4,
+            "category": 2
+          },
+          {
+            "x": 86,
+            "y": 29,
+            "type": 72,
+            "name": "Tantalum",
+            "amount": 10,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 758.17
+    },
+    {
+      "name": "Planet VIII",
+      "type": "Halide",
+      "typeId": 12,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 6428,
+      "x": 4968,
+      "y": 4077,
+      "temperature": -180,
+      "ringClass": 0,
+      "seed": 267195240,
+      "moons": [],
+      "surface": {
+        "gravity": 19,
+        "atmosphere": 0,
+        "radius": 33,
+        "mass": 2,
+        "distance": 1255,
+        "temperature": -180,
+        "tilt": -27,
+        "rotation": 235,
+        "weather": 0,
+        "tectonics": 1,
+        "minerals": [
+          {
+            "x": 47,
+            "y": 31,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 6,
+            "category": 1
+          },
+          {
+            "x": 218,
+            "y": 27,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 13,
+            "category": 1
+          },
+          {
+            "x": 173,
+            "y": 35,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 7,
+            "category": 1
+          },
+          {
+            "x": 186,
+            "y": 28,
+            "type": 34,
+            "name": "Bromine",
+            "amount": 15,
+            "category": 1
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 805.91
+    },
+    {
+      "name": "Planet IX",
+      "type": "Carbide",
+      "typeId": 15,
+      "size": 0,
+      "color": "Red",
+      "shielded": false,
+      "radius": 7211,
+      "x": 1406,
+      "y": 7072,
+      "temperature": -185,
+      "ringClass": 0,
+      "seed": 463471998,
+      "moons": [],
+      "surface": {
+        "gravity": 35,
+        "atmosphere": 0,
+        "radius": 36,
+        "mass": 5,
+        "distance": 1408,
+        "temperature": -185,
+        "tilt": 5,
+        "rotation": 213,
+        "weather": 0,
+        "tectonics": 3,
+        "minerals": [
+          {
+            "x": 85,
+            "y": 54,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 16,
+            "category": 0
+          },
+          {
+            "x": 71,
+            "y": 34,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 15,
+            "category": 0
+          },
+          {
+            "x": 56,
+            "y": 39,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 137,
+            "y": 33,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 14,
+            "category": 0
+          },
+          {
+            "x": 171,
+            "y": 40,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 12,
+            "category": 0
+          },
+          {
+            "x": 129,
+            "y": 8,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 11,
+            "category": 0
+          },
+          {
+            "x": 20,
+            "y": 65,
+            "type": 5,
+            "name": "Carbon",
+            "amount": 18,
+            "category": 0
+          }
+        ],
+        "energy": [],
+        "life": [
+          {
+            "x": 173,
+            "y": 11,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 157,
+            "y": 28,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 34,
+            "y": 54,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 173,
+            "y": 57,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 31,
+            "y": 17,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 202,
+            "y": 36,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 145,
+            "y": 46,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 230,
+            "y": 61,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 27,
+            "y": 20,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 223,
+            "y": 43,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 170,
+            "y": 61,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 13,
+            "y": 36,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 144,
+            "y": 52,
+            "type": 18,
+            "name": "Penguin Cyclops",
+            "amount": 15,
+            "hp": 2,
+            "attributes": 121
+          },
+          {
+            "x": 51,
+            "y": 65,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 125,
+            "y": 31,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 13,
+            "y": 60,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          },
+          {
+            "x": 32,
+            "y": 11,
+            "type": 13,
+            "name": "Yompin Yiminy",
+            "amount": 4,
+            "hp": 6,
+            "attributes": 168
+          }
+        ]
+      },
+      "periodSeconds": 881.5
+    }
+  ]
+}

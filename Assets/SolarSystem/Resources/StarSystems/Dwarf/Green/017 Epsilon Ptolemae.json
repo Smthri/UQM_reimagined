@@ -1,0 +1,59 @@
+{
+  "id": 17,
+  "name": "Epsilon Ptolemae",
+  "x": 1855,
+  "y": 270,
+  "starColor": "Green",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Alkali",
+      "typeId": 11,
+      "size": 0,
+      "color": "Green",
+      "shielded": false,
+      "radius": 3726,
+      "x": -2364,
+      "y": -2881,
+      "temperature": -150,
+      "ringClass": 1,
+      "seed": 4106221252,
+      "moons": [],
+      "surface": {
+        "gravity": 29,
+        "atmosphere": 20,
+        "radius": 29,
+        "mass": 2,
+        "distance": 728,
+        "temperature": -150,
+        "tilt": -16,
+        "rotation": 164,
+        "weather": 1,
+        "tectonics": 4,
+        "minerals": [
+          {
+            "x": 190,
+            "y": 43,
+            "type": 55,
+            "name": "Barium",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 159,
+            "y": 9,
+            "type": 55,
+            "name": "Barium",
+            "amount": 12,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 526.69
+    }
+  ]
+}

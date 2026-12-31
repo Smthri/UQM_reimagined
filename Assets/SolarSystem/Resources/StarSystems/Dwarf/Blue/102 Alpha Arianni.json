@@ -1,0 +1,123 @@
+{
+  "id": 102,
+  "name": "Alpha Arianni",
+  "x": 7395,
+  "y": 1750,
+  "starColor": "Blue",
+  "starSize": "Dwarf",
+  "special": "",
+  "planets": [
+    {
+      "name": "Planet I",
+      "type": "Water",
+      "typeId": 42,
+      "size": 1,
+      "color": "Blue",
+      "shielded": false,
+      "radius": 4800,
+      "x": -937,
+      "y": 4707,
+      "temperature": -138,
+      "ringClass": 1,
+      "seed": 308542551,
+      "moons": [],
+      "surface": {
+        "gravity": 88,
+        "atmosphere": 24,
+        "radius": 87,
+        "mass": 67,
+        "distance": 938,
+        "temperature": -138,
+        "tilt": 3,
+        "rotation": 180,
+        "weather": 1,
+        "tectonics": 2,
+        "minerals": [
+          {
+            "x": 187,
+            "y": 65,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 12,
+            "y": 56,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 56,
+            "y": 11,
+            "type": 12,
+            "name": "Aluminum",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 31,
+            "y": 11,
+            "type": 49,
+            "name": "Tin",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 138,
+            "y": 11,
+            "type": 81,
+            "name": "Lead",
+            "amount": 7,
+            "category": 2
+          },
+          {
+            "x": 99,
+            "y": 45,
+            "type": 81,
+            "name": "Lead",
+            "amount": 8,
+            "category": 2
+          },
+          {
+            "x": 23,
+            "y": 23,
+            "type": 81,
+            "name": "Lead",
+            "amount": 9,
+            "category": 2
+          },
+          {
+            "x": 24,
+            "y": 19,
+            "type": 81,
+            "name": "Lead",
+            "amount": 1,
+            "category": 2
+          },
+          {
+            "x": 77,
+            "y": 9,
+            "type": 91,
+            "name": "Uranium",
+            "amount": 2,
+            "category": 6
+          },
+          {
+            "x": 10,
+            "y": 22,
+            "type": 41,
+            "name": "Molybdenum",
+            "amount": 1,
+            "category": 2
+          }
+        ],
+        "energy": [],
+        "life": []
+      },
+      "periodSeconds": 641.73
+    }
+  ]
+}
